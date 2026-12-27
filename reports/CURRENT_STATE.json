@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-27T15:38:03-05:00",
+ "updated_at": "2026-12-27T17:15:20-05:00",
  "current_stage": "ETAPA_3",
- "current_task": "HMA-07R auditoria integral y correcciones previas al piloto real",
- "status": "IN_PROGRESS",
+ "current_task": "HMA-07R: auditoria posterior completada localmente; rama con commit de implementacion pendiente de push; 4 requisitos FAIL (fail-open F01-F04) a la espera de autorizacion de revision de codigo",
+ "status": "AUDIT_PARTIAL",
  "completed_stages": [
   "ETAPA_1",
   "ETAPA_2"
@@ -46,6 +46,22 @@
     "HMA-08B"
    ],
    "causa": "NETWORK: sin aislamiento de red del SO, WARN sin exencion del titular; ademas el titular no autorizo ejecutar hma_real.py"
+  },
+  {
+   "id": "F01-F04",
+   "descripcion": "fail-open y ligadura de la exencion: requiere revision de codigo autorizada",
+   "ops": [
+    "HMA-08A",
+    "HMA-08B"
+   ]
+  },
+  {
+   "id": "G01",
+   "descripcion": "gen_caso.py (referencia HMA-08) sigue en main; generar caso nuevo antes de HMA-08B",
+   "ops": [
+    "HMA-08A",
+    "HMA-08B"
+   ]
   }
  ],
  "pending_decisions": [
@@ -83,7 +99,7 @@
    "proyecto": "papers"
   }
  ],
- "next_authorized_action": "completar HMA-07R (auditoria, correcciones, pruebas locales); NO ejecutar hma_real.py ni Hermes con modelo real",
+ "next_authorized_action": "1) push de la rama review/hma07r-preflight-safety cuando el titular lo confirme; 2) commit documental y su push; 3) esperar revision de Monica y decision del titular sobre F01-F07/G01. NO ejecutar hma_real.py, HMA-08A/B/09 ni crear exenciones",
  "last_verified_checkpoint": "reports/06_CHECKPOINT_REANUDACION.md",
  "references": {
   "incidente": "multiagent_research/INCIDENTE_HMA07.md",
@@ -134,5 +150,16 @@
    "matriz": "plans/MATRIZ_PAPERS_NO_TERMINALES_20261226.csv",
    "nota": "no equivale a 16 trabajos ejecutables"
   }
+ },
+ "audit_state": {
+  "IMPLEMENTATION_COMPLETE": true,
+  "UNIT_TESTS_PASS": "97/97 re-ejecutadas",
+  "AUDIT_PARTIAL": true,
+  "AUDIT_PASS": false,
+  "RUNTIME_NOT_TESTED": true,
+  "NETWORK_BLOCKED": true,
+  "USER_AUTHORIZATION_PENDING": true,
+  "INDEPENDENT_HUMAN_OR_MODEL_REVIEW_PENDING": true,
+  "requisitos": "99: PASS 68, PARTIAL 25, FAIL 4, BLOCKED 2"
  }
 }
