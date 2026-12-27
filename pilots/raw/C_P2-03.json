@@ -1,0 +1,69 @@
+{
+ "grupo": "C",
+ "caso": "P2-03",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 57.2,
+    "tokens": {
+     "input": 1478,
+     "output": 1170,
+     "total": 2648,
+     "cache_read": 990,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"S2\", \"evidencia\": \"El backtest va de 2024 a 2014, es decir 10 años de datos.\", \"problema\": \"La fecha inicial y final están invertidas; de 2024 a 2014 sería 1 año si fuera cronológico, no 10\", \"categoria\": \"temporal\", \"gravedad\": \"media\", \"correccion\": \"Debería ser 'va de 2014 a 2024' para dar 10 años\", \"confianza\": 0.95, \"requiere_fuente\": false}, {\"id_fragmento\": \"S3\", \"evidencia\": \"Hubo 235 operaciones, de las cuales 111 ganadoras, un 76,2 por ciento de acierto.\", \"problema\": \"Cálculo erróneo: 111/235 = 47.2%, no 76.2%\", \"categoria\": \"numérico\", \"gravedad\": \"alta\", \"correccion\": \"El porcentaje correcto es 47.2% o el número de ganadoras está mal reportado\", \"confianza\": 0.98, \"requiere_fuente\": true}, {\"id_fragmento\": \"S7\", \"evidencia\": \"Recordemos que el RSI resta dos medias móviles exponenciales.\", \"problema\": \"Descripción incorrecta del RSI; no resta medias móviles, es un oscilador basado en ganancia/pérdida relativa. Quien describe una MACD\", \"categoria\": \"indicador\", \"gravedad\": \"media\", \"correccion\": \"El RSI mide la velocidad del cambio de precios, no es resta de medias móviles\", \"confianza\": 0.99, \"requiere_fuente\": false}, {\"id_fragmento\": \"S6\", \"evidencia\": \"Esto garantiza rentabilidad futura, solo describe el pasado.\", \"problema\": \"Contradicción interna en el mismo fragmento: primero afirma garantía de futuro, luego dice solo describe pasado\", \"categoria\": \"negación\", \"gravedad\": \"baja\", \"correccion\": \"Eliminar contradicción o aclarar que es un error retórico común\", \"confianza\": 0.92, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S2",
+   "evidencia": "El backtest va de 2024 a 2014, es decir 10 años de datos.",
+   "problema": "La fecha inicial y final están invertidas; de 2024 a 2014 sería 1 año si fuera cronológico, no 10",
+   "categoria": "temporal",
+   "gravedad": "media",
+   "correccion": "Debería ser 'va de 2014 a 2024' para dar 10 años",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S3",
+   "evidencia": "Hubo 235 operaciones, de las cuales 111 ganadoras, un 76,2 por ciento de acierto.",
+   "problema": "Cálculo erróneo: 111/235 = 47.2%, no 76.2%",
+   "categoria": "numérico",
+   "gravedad": "alta",
+   "correccion": "El porcentaje correcto es 47.2% o el número de ganadoras está mal reportado",
+   "confianza": 0.98,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "S7",
+   "evidencia": "Recordemos que el RSI resta dos medias móviles exponenciales.",
+   "problema": "Descripción incorrecta del RSI; no resta medias móviles, es un oscilador basado en ganancia/pérdida relativa. Quien describe una MACD",
+   "categoria": "indicador",
+   "gravedad": "media",
+   "correccion": "El RSI mide la velocidad del cambio de precios, no es resta de medias móviles",
+   "confianza": 0.99,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S6",
+   "evidencia": "Esto garantiza rentabilidad futura, solo describe el pasado.",
+   "problema": "Contradicción interna en el mismo fragmento: primero afirma garantía de futuro, luego dice solo describe pasado",
+   "categoria": "negación",
+   "gravedad": "baja",
+   "correccion": "Eliminar contradicción o aclarar que es un error retórico común",
+   "confianza": 0.92,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

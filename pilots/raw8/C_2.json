@@ -1,0 +1,28 @@
+{
+ "cond": "C",
+ "tarea": 2,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 12.2,
+    "status": "OK",
+    "tok_in": 1248,
+    "tok_out": 166,
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "validacion": {
+    "json_sintactico": true,
+    "esquema_ok": true,
+    "ids_exactos": true,
+    "aciertos": 5,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": false
+   },
+   "crudo": "{\"resultados\": [{\"id\": \"R425\", \"clasificacion\": \"ALTO\", \"justificacion\": \"Pais ES, importe 2217 >= 1000\"}, {\"id\": \"R907\", \"clasificacion\": \"ALTO\", \"justificacion\": \"Pais ES, importe 3700 >= 1000\"}, {\"id\": \"R923\", \"clasificacion\": \"REVISAR\", \"justificacion\": \"Pais QZ => REVISAR\"}, {\"id\": \"R354\", \"clasificacion\": \"MEDIO\", \"justificacion\": \"Pais PE, importe 689 (entre 100 y 999)\"}, {\"id\": \"R457\", \"clasificacion\": \"BAJO\", \"justificacion\": \"Pais ES, importe 86 < 100\"}]}"
+  }
+ ]
+}

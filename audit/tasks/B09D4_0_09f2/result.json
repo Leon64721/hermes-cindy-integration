@@ -1,0 +1,61 @@
+{
+ "task_id": "B09D4_0_09f2",
+ "status": "OK",
+ "findings": {
+  "registros": [
+   {
+    "id": "T69A",
+    "resultado": "NO_SIGNIFICATIVO",
+    "justificacion": "p_valor=0.7 >= 0.05 y n_operaciones=30"
+   },
+   {
+    "id": "T27B",
+    "resultado": "INSUFICIENTE",
+    "justificacion": "n_operaciones=12 < 30"
+   },
+   {
+    "id": "T61C",
+    "resultado": "SIGNIFICATIVO",
+    "justificacion": "p_valor=0.001 < 0.05"
+   },
+   {
+    "id": "T14D",
+    "resultado": "NO_SIGNIFICATIVO",
+    "justificacion": "p_valor=0.2 >= 0.05 y n_operaciones=29 < 30"
+   },
+   {
+    "id": "T49E",
+    "resultado": "NO_SIGNIFICATIVO",
+    "justificacion": "p_valor=0.7 >= 0.05 y n_operaciones=45"
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 179,
+  "malformed_lines": 0,
+  "session_id": "local-051a25c39bed9a45156b6da6209fac20ff1cbb72b4be3e0f913c16fcead0bc02",
+  "tokens": {
+   "input": 1276,
+   "output": 184,
+   "total": 1460,
+   "cache_read": 762,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 11017,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 12.761,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

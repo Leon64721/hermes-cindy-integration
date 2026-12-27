@@ -1,0 +1,65 @@
+{
+ "grupo": "B",
+ "caso": "P3-02",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 29.5,
+    "carga_s": 0.0,
+    "prefill_s": 1.76,
+    "gen_s": 27.69,
+    "tok_in": 521,
+    "tok_out": 606,
+    "tok_s_gen": 21.9
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"M2\",\"evidencia\":\"Optimizamos 12 parámetros con solo 46 operaciones.\",\"problema\":\"La optimización de múltiples parámetros (12) sobre un conjunto de datos muy pequeño (46 operaciones) induce inevitablemente al sobreajuste, haciendo que los resultados sean irreproducibles y no generalizables.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Reducir el número de parámetros a optimizar o aumentar significativamente el tamaño del conjunto de datos para permitir una validación robusta.\",\"confianza\":0.95,\"requiere_fuente\":false},{\"id_fragmento\":\"M3\",\"evidencia\":\"Ajustamos los parámetros sobre 2017-2021, que es también nuestro período de evaluación final.\",\"problema\":\"El ajuste de hiperparámetros utilizando datos del mismo período destinado a la prueba final introduce un sesgo de filtrado temporal (look-ahead bias), invalidando la evaluación de rendimiento futura.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Separar estrictamente el conjunto de datos para el ajuste de parámetros (validación) del conjunto de prueba final, utilizando solo datos históricos previos para el entrenamiento y ajuste.\",\"confianza\":0.98,\"requiere_fuente\":false},{\"id_fragmento\":\"M5\",\"evidencia\":\"Con una sola prueba en EURUSD concluimos que la estrategia funciona en cualquier mercado.\",\"problema\":\"Generalizar conclusiones a 'cualquier mercado' basándose únicamente en una única moneda (EURUSD) y una sola prueba es estadísticamente inválido y carece de evidencia empírica suficiente para soportar dicha afirmación.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Realizar pruebas cruzadas en múltiples pares de divisas, condiciones de mercado y períodos temporales distintos antes de concluir sobre la generalidad de la estrategia.\",\"confianza\":0.99,\"requiere_fuente\":false},{\"id_fragmento\":\"M7\",\"evidencia\":\"Normalizamos los precios con la media y la desviación estándar de todo el período 2012-2021, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017.\",\"problema\":\"Calcular las estadísticas de normalización (media y desviación) sobre el conjunto completo de datos antes de dividirlos introduce fuga de información futura (data leakage), ya que la prueba utiliza parámetros derivados de los datos de entrenamiento y futuros.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Calcular las estadísticas de normalización exclusivamente sobre el conjunto de entrenamiento y aplicarlas al conjunto de prueba, sin incluir datos del período de prueba en el cálculo inicial.\",\"confianza\":0.97,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M2",
+   "evidencia": "Optimizamos 12 parámetros con solo 46 operaciones.",
+   "problema": "La optimización de múltiples parámetros (12) sobre un conjunto de datos muy pequeño (46 operaciones) induce inevitablemente al sobreajuste, haciendo que los resultados sean irreproducibles y no generalizables.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Reducir el número de parámetros a optimizar o aumentar significativamente el tamaño del conjunto de datos para permitir una validación robusta.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M3",
+   "evidencia": "Ajustamos los parámetros sobre 2017-2021, que es también nuestro período de evaluación final.",
+   "problema": "El ajuste de hiperparámetros utilizando datos del mismo período destinado a la prueba final introduce un sesgo de filtrado temporal (look-ahead bias), invalidando la evaluación de rendimiento futura.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Separar estrictamente el conjunto de datos para el ajuste de parámetros (validación) del conjunto de prueba final, utilizando solo datos históricos previos para el entrenamiento y ajuste.",
+   "confianza": 0.98,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M5",
+   "evidencia": "Con una sola prueba en EURUSD concluimos que la estrategia funciona en cualquier mercado.",
+   "problema": "Generalizar conclusiones a 'cualquier mercado' basándose únicamente en una única moneda (EURUSD) y una sola prueba es estadísticamente inválido y carece de evidencia empírica suficiente para soportar dicha afirmación.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Realizar pruebas cruzadas en múltiples pares de divisas, condiciones de mercado y períodos temporales distintos antes de concluir sobre la generalidad de la estrategia.",
+   "confianza": 0.99,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M7",
+   "evidencia": "Normalizamos los precios con la media y la desviación estándar de todo el período 2012-2021, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017.",
+   "problema": "Calcular las estadísticas de normalización (media y desviación) sobre el conjunto completo de datos antes de dividirlos introduce fuga de información futura (data leakage), ya que la prueba utiliza parámetros derivados de los datos de entrenamiento y futuros.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Calcular las estadísticas de normalización exclusivamente sobre el conjunto de entrenamiento y aplicarlas al conjunto de prueba, sin incluir datos del período de prueba en el cálculo inicial.",
+   "confianza": 0.97,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

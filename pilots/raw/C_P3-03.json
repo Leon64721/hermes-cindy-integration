@@ -1,0 +1,28 @@
+{
+ "grupo": "C",
+ "caso": "P3-03",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 212.0,
+    "tokens": {
+     "input": 1389,
+     "output": 4465,
+     "total": 5854,
+     "cache_read": 1013,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": []}"
+  }
+ ],
+ "hallazgos": [],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

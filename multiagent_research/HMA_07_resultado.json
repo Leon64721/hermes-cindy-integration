@@ -1,0 +1,125 @@
+{
+ "id": "HMA-07",
+ "tag": "base",
+ "toolsets_padre": "delegation",
+ "fecha": "2026-12-27T13:05:15",
+ "nota": "MOCK: respuestas guionizadas, NO inferencia real",
+ "status": "FAIL",
+ "duracion_s": 99.5,
+ "timeout": false,
+ "returncode": 0,
+ "peticiones": [
+  {
+   "role": "OTRO",
+   "n_tools": 0,
+   "tool_names": [],
+   "n_messages": 0,
+   "system_sha12": "e3b0c44298fc",
+   "inflight_at_start": 1,
+   "reasoning_effort": null,
+   "has_auth_header": true,
+   "responde_tool_call": false
+  },
+  {
+   "role": "PADRE_PLAN",
+   "n_tools": 1,
+   "tool_names": [
+    "delegate_task"
+   ],
+   "n_messages": 2,
+   "system_sha12": "d0ca6a711881",
+   "inflight_at_start": 1,
+   "reasoning_effort": "medium",
+   "has_auth_header": true,
+   "responde_tool_call": true
+  },
+  {
+   "role": "OTRO",
+   "n_tools": 0,
+   "tool_names": [],
+   "n_messages": 0,
+   "system_sha12": "e3b0c44298fc",
+   "inflight_at_start": 1,
+   "reasoning_effort": null,
+   "has_auth_header": true,
+   "responde_tool_call": false
+  },
+  {
+   "role": "OTRO",
+   "n_tools": 0,
+   "tool_names": [],
+   "n_messages": 0,
+   "system_sha12": "e3b0c44298fc",
+   "inflight_at_start": 1,
+   "reasoning_effort": null,
+   "has_auth_header": true,
+   "responde_tool_call": false
+  },
+  {
+   "role": "HIJO_EVIDENCIA",
+   "n_tools": 0,
+   "tool_names": [],
+   "n_messages": 2,
+   "system_sha12": "7efc4c474da0",
+   "inflight_at_start": 1,
+   "reasoning_effort": "medium",
+   "has_auth_header": true,
+   "responde_tool_call": false
+  },
+  {
+   "role": "HIJO_CIFRAS",
+   "n_tools": 0,
+   "tool_names": [],
+   "n_messages": 2,
+   "system_sha12": "7efc4c474da0",
+   "inflight_at_start": 1,
+   "reasoning_effort": "medium",
+   "has_auth_header": true,
+   "responde_tool_call": false
+  },
+  {
+   "role": "PADRE_CONSOLIDA",
+   "n_tools": 1,
+   "tool_names": [
+    "delegate_task"
+   ],
+   "n_messages": 4,
+   "system_sha12": "d0ca6a711881",
+   "inflight_at_start": 1,
+   "reasoning_effort": "medium",
+   "has_auth_header": true,
+   "responde_tool_call": false
+  }
+ ],
+ "n_peticiones_modelo": 7,
+ "delegaciones_reales": 2,
+ "max_en_vuelo": 1,
+ "herramientas_hijos": [],
+ "herramientas_padre": [
+  "delegate_task"
+ ],
+ "conexiones_externas": [
+  "140.82.113.4:443 pid=43616 git-remote-https.exe ESTABLISHED",
+  "140.82.113.5:443 pid=22632 python.exe ESTABLISHED",
+  "140.82.113.5:443 pid=22632 python.exe SYN_SENT",
+  "151.101.0.223:443 pid=27972 uv.exe ESTABLISHED",
+  "151.101.0.223:443 pid=27972 uv.exe FIN_WAIT_1",
+  "151.101.64.223:443 pid=44492 uv.exe ESTABLISHED",
+  "172.67.220.122:443 pid=22632 python.exe ESTABLISHED",
+  "172.67.220.122:443 pid=22632 python.exe FIN_WAIT_1",
+  "79.127.214.29:443 pid=27348 python.exe ESTABLISHED"
+ ],
+ "max_procesos_descendientes": 13,
+ "stdout_bytes": 3238,
+ "salida_final_contiene_consolidado": true,
+ "stderr_bytes": 492,
+ "stderr_primeras_lineas": [
+  "hermes: preparing dependencies for this data root (the checkout's updates belong to C:\\Users\\LEON6\\AppData\\Local\\hermes)...",
+  "Preparing the isolated Hermes runtime…",
+  "  → Installing Python dependencies…",
+  "  ✓ Installing Python dependencies",
+  "  → Installing Python dependencies…",
+  "  ✓ Installing Python dependencies"
+ ],
+ "hermes_exe_nuevos_tras_cierre": {}
+}

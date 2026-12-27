@@ -1,0 +1,14 @@
+{
+ "variante": "T_none",
+ "extra_args": [
+  "-t",
+  "none"
+ ],
+ "fecha": "2026-12-26T21:42:04",
+ "nota": "MOCK: mide la solicitud enviada, no inferencia",
+ "tiempo_total_s": 1.61,
+ "rc": 1,
+ "stderr_cabecera": "Error: invalid_params\r\n\r\nsession_id: \r\n",
+ "error_hermes": "invalid_params",
+ "texto_ok": false
+}

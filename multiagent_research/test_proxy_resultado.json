@@ -1,0 +1,71 @@
+{
+ "fecha": "2026-12-27T14:08:37",
+ "pruebas": {
+  "01_ocho_solicitudes_permitidas": {
+   "estado": "PASS",
+   "detalle": "codigos {200} consumidas 8"
+  },
+  "02_novena_rechazada_sin_llegar_al_upstream": {
+   "estado": "PASS",
+   "detalle": "novena -> 429; el upstream recibio 8 (no la novena)"
+  },
+  "03_contador_global_entre_clientes": {
+   "estado": "PASS",
+   "detalle": "5 clientes simultaneos comparten un unico contador global"
+  },
+  "04_una_sola_inferencia_simultanea": {
+   "estado": "PASS",
+   "detalle": "upstream max concurrente 1; proxy ejecutando_max 1, en_espera_max 3"
+  },
+  "05_modelo_diferente_rechazado": {
+   "estado": "PASS",
+   "detalle": "otro modelo -> 403; no reenviado; presupuesto intacto"
+  },
+  "06_destino_diferente_rechazado_y_sin_fallback_alternativo": {
+   "estado": "PASS",
+   "detalle": "URI absoluta hacia otro destino -> 403; el destino alternativo recibio 0; la ruta normal sigue yendo al upstream fijo"
+  },
+  "07_endpoints_no_autorizados_rechazados": {
+   "estado": "PASS",
+   "detalle": "/api/pull, /api/generate, /api/ps, /v1/embeddings -> [403, 403, 403, 403]"
+  },
+  "08_timeout_controlado_en_curso": {
+   "estado": "PASS",
+   "detalle": "corte por plazo a los 3.0s (cancelada_en_curso); posterior -> 503"
+  },
+  "09_cancelacion_controlada": {
+   "estado": "PASS",
+   "detalle": "con archivo de cancelacion -> 503"
+  },
+  "10_fallos_y_reintentos_contabilizados": {
+   "estado": "PASS",
+   "detalle": "fallo 500, reintento 200, tercero 429: el fallo y el reintento consumieron (2/2)"
+  },
+  "11_streaming_incremental_y_tokens": {
+   "estado": "PASS",
+   "detalle": "primer fragmento a 0.00s, total 3.01s (incremental); tokens registrados 11/7"
+  },
+  "12_respuesta_interrumpida": {
+   "estado": "PASS",
+   "detalle": "estado respuesta_interrumpida; consumida"
+  },
+  "13_proveedor_no_disponible_sin_fallback": {
+   "estado": "PASS",
+   "detalle": "upstream caido -> 502; consumida; el destino alternativo recibio 0 (sin fallback)"
+  },
+  "14a_sondeos_sin_mensajes_no_consumen_inferencia": {
+   "estado": "PASS",
+   "detalle": "3 solicitudes sin mensajes -> probes 3, inferencias 0 (no gastan presupuesto de inferencia)"
+  },
+  "14b_metadatos_contados_aparte": {
+   "estado": "PASS",
+   "detalle": "metadatos [200, 200, 400], contados aparte"
+  },
+  "14c_cierre_del_proceso_y_puerto": {
+   "estado": "PASS",
+   "detalle": "proceso del proxy terminado y puerto liberado"
+  }
+ },
+ "fallos": [],
+ "nota": "Upstream falso local; las pruebas 16-20 (config, instalaciones, Python global, herramientas, red) requieren Hermes y se ejecutan en hma_regresion_hermes.py"
+}

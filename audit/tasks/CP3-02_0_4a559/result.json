@@ -1,0 +1,76 @@
+{
+ "task_id": "CP3-02_0_4a559",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Optimizamos 12 parámetros con solo 46 operaciones.",
+    "problema": "Número de parámetros optimizados (12) representa más del 25% de las muestras totales (46), riesgo extremo de sobreajuste",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Reducir número de parámetros a optimizar o aumentar tamaño muestral para validación externa",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "Ajustamos los parámetros sobre 2017-2021, que es también nuestro período de evaluación final.",
+    "problema": "Sobreajuste confirmado: se ajustan parámetros usando exactamente el mismo periodo para validar (data contamination)",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Usar período distinto para validación o separar entrenamiento/prueba en subperíodos no superpuestos",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Con una sola prueba en EURUSD concluimos que la estrategia funciona en cualquier mercado.",
+    "problema": "Generalización de resultados desde un solo par/divisa a todos los mercados sin validación cruzada de instrumentos",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "media",
+    "correccion": "Prueba en múltiples pares de divisas antes de generalizar conclusiones",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M7",
+    "evidencia": "Normalizamos los precios con la media y la desviación estándar de todo el período 2012-2021, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017.",
+    "problema": "Fuga de datos por normalización usando información del periodo completo antes de división train/test",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "media",
+    "correccion": "Normalizar por separado para cada conjunto (entrenamiento/prueba) sin usar estadísticas del futuro",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 458,
+  "malformed_lines": 0,
+  "session_id": "local-144bf5645c402f3ed83d8f828539e3416d80d791931e0f61d56f60861127a135",
+  "tokens": {
+   "input": 1525,
+   "output": 1516,
+   "total": 3041,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 73705,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 75.322,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

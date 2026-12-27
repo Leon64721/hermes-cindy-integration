@@ -1,0 +1,69 @@
+{
+ "grupo": "C0",
+ "caso": "P3-05",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 66.4,
+    "tokens": {
+     "input": 1480,
+     "output": 504,
+     "total": 1984,
+     "cache_read": 1015,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"M1\", \"evidencia\": \"Normalizamos los precios con la media y la desviación estándar de todo el período 2011-2024, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017.\", \"problema\": \"Fuga de información (data leakage) por normalizar con estadísticas del conjunto total antes de separar train/test.\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Normalizar las pruebas usando la media y desviación estándar estimadas únicamente en el período 2011-2017 (entrenamiento).\", \"confianza\": 1.0, \"requiere_fuente\": false}, {\"id_fragmento\": \"M3\", \"evidencia\": \"Los resultados no incluyen spread, comisiones ni swaps.\", \"problema\": \"Omisión de costos de transacción que invalida la comparación de rentabilidad en mundo real y favorece resultados irreales.\", \"categoria\": \"RIESGO_METODOLOGICO\", \"gravedad\": \"alta\", \"correccion\": \"Incluir spreads bid-ask, comisiones por volumen y costos de swap en el cálculo de retornos.\", \"confianza\": 0.95, \"requiere_fuente\": false}, {\"id_fragmento\": \"M5\", \"evidencia\": \"Probamos 3000 combinaciones de parámetros y reportamos la de mejor Sharpe (1.8) sin ninguna corrección.\", \"problema\": \"Sobreajuste (overfitting) por prueba-exploración excesiva sin penalización o validación cruzada estricta.\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"media\", \"correccion\": \"Reportar el rendimiento esperado de los parámetros en un conjunto de prueba fijo, no ajustando sobre múltiples iteraciones.\", \"confianza\": 1.0, \"requiere_fuente\": false}, {\"id_fragmento\": \"M6\", \"evidencia\": \"El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.\", \"problema\": \"Falacia causal basada en correlación temporal sin prueba estadística de causalidad ni control de confundientes.\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"media\", \"correccion\": \"Reemplazar la conclusión causal con una evaluación de asociación estadística o prueba de Granger/causalidad estructural antes de inferir dirección.\", \"confianza\": 0.9, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M1",
+   "evidencia": "Normalizamos los precios con la media y la desviación estándar de todo el período 2011-2024, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017.",
+   "problema": "Fuga de información (data leakage) por normalizar con estadísticas del conjunto total antes de separar train/test.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Normalizar las pruebas usando la media y desviación estándar estimadas únicamente en el período 2011-2017 (entrenamiento).",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M3",
+   "evidencia": "Los resultados no incluyen spread, comisiones ni swaps.",
+   "problema": "Omisión de costos de transacción que invalida la comparación de rentabilidad en mundo real y favorece resultados irreales.",
+   "categoria": "RIESGO_METODOLOGICO",
+   "gravedad": "alta",
+   "correccion": "Incluir spreads bid-ask, comisiones por volumen y costos de swap en el cálculo de retornos.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M5",
+   "evidencia": "Probamos 3000 combinaciones de parámetros y reportamos la de mejor Sharpe (1.8) sin ninguna corrección.",
+   "problema": "Sobreajuste (overfitting) por prueba-exploración excesiva sin penalización o validación cruzada estricta.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "media",
+   "correccion": "Reportar el rendimiento esperado de los parámetros en un conjunto de prueba fijo, no ajustando sobre múltiples iteraciones.",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M6",
+   "evidencia": "El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.",
+   "problema": "Falacia causal basada en correlación temporal sin prueba estadística de causalidad ni control de confundientes.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "media",
+   "correccion": "Reemplazar la conclusión causal con una evaluación de asociación estadística o prueba de Granger/causalidad estructural antes de inferir dirección.",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

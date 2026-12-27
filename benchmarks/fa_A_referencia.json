@@ -1,0 +1,41 @@
+{
+  "model": "qwen2.5-coder:14b",
+  "num_ctx": 8192,
+  "start_avail_gib": 18.8,
+  "results": [
+    {
+      "position": 0.5,
+      "wall_s": 35.5,
+      "load_duration_s": 7.44,
+      "prompt_eval_duration_s": 22.4,
+      "eval_duration_s": 5.61,
+      "total_duration_s": 35.46,
+      "prompt_tokens": 2295,
+      "output_tokens": 37,
+      "truncated": false,
+      "gen_tok_s": 6.59,
+      "prompt_tok_s": 102.5,
+      "json_valid": true,
+      "exact_match": true,
+      "retrieved_len_ok": true,
+      "min_avail_ram_gib": 9.89,
+      "ps_size_gib": 10.09,
+      "ps_vram_gib": 6.11,
+      "ps_context": 8192,
+      "commit_gib_after": 28.8
+    }
+  ],
+  "status": "OK",
+  "loaded_before": [],
+  "digest_family": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen2",
+    "families": [
+      "qwen2"
+    ],
+    "parameter_size": "14.8B",
+    "quantization_level": "Q4_K_M"
+  },
+  "ended": "2026-12-26 20:02:00"
+}

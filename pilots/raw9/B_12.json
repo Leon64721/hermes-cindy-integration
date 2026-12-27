@@ -1,0 +1,40 @@
+{
+ "cond": "B",
+ "tarea": 12,
+ "familia": "fechas",
+ "esperado": {
+  "T63A": "2024-08-17",
+  "T77B": "2024-02-08",
+  "T86C": "2025-05-02",
+  "T31D": "2024-02-01",
+  "T94E": "2026-02-23"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 9.5,
+    "ttft_s": 0.62,
+    "tok_in": 221,
+    "tok_out": 181
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 4,
+    "incorrectos": 1,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {
+     "T86C": {
+      "esperado": "2025-05-02",
+      "obtenido": "INVALIDA"
+     }
+    }
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T63A\",\"resultado\":\"2024-08-17\",\"justificacion\":\"Formato ISO ya correcto.\"},{\"id\":\"T77B\",\"resultado\":\"2024-02-08\",\"justificacion\":\"Convertido de '8 de febrero de 2024' a ISO.\"},{\"id\":\"T86C\",\"resultado\":\"INVALIDA\",\"justificacion\":\"El día 02 no existe en mayo (31 días máx).\"},{\"id\":\"T31D\",\"resultado\":\"2024-02-01\",\"justificacion\":\"Convertido de '01/02/2024' a ISO.\"},{\"id\":\"T94E\",\"resultado\":\"2026-02-23\",\"justificacion\":\"Formato ISO ya correcto.\"}]}"
+  }
+ ]
+}

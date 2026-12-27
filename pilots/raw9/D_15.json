@@ -1,0 +1,41 @@
+{
+ "cond": "D",
+ "tarea": 15,
+ "familia": "clasificacion_con_ausentes",
+ "esperado": {
+  "T86A": "REVISAR",
+  "T42B": "REVISAR",
+  "T24C": "REVISAR",
+  "T87D": "MEDIO",
+  "T39E": "REVISAR"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 13.9,
+    "status": "OK",
+    "tok_in": 1253,
+    "tok_out": 207,
+    "herramientas_ejecutadas": []
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 4,
+    "incorrectos": 1,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {
+     "T87D": {
+      "esperado": "MEDIO",
+      "obtenido": "ALTO"
+     }
+    }
+   },
+   "crudo": "{\"registros\": [{\"id\": \"T86A\", \"resultado\": \"REVISAR\", \"justificacion\": \"pais QZ en la regla 1\"}, {\"id\": \"T42B\", \"resultado\": \"REVISAR\", \"justificacion\": \"pais QZ en la regla 1\"}, {\"id\": \"T24C\", \"resultado\": \"REVISAR\", \"justificacion\": \"importe null en la regla 2\"}, {\"id\": \"T87D\", \"resultado\": \"ALTO\", \"justificacion\": \"import >= 1000 en la regla 3 (nota: valor es 204, por lo que no aplica a regla 3, pero como el prompt dice importe>=1000 es ALTO, entonces debe ser MEDIO por regla 4) -> CORRECCION: importe 204 >= 100 y < 1000 => MEDIO\"}, {\"id\": \"T39E\", \"resultado\": \"REVISAR\", \"justificacion\": \"pais XR en la regla 1\"}]}"
+  }
+ ]
+}

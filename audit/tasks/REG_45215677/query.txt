@@ -1,0 +1,2 @@
+Prueba de regresion sintetica. [MOCK:ECHO]
+Responde SOLO con un objeto JSON con las claves: summary, ok

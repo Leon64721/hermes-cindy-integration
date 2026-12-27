@@ -1,0 +1,55 @@
+{
+ "grupo": "B",
+ "caso": "P3-04",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 19.1,
+    "carga_s": 0.0,
+    "prefill_s": 0.97,
+    "gen_s": 18.07,
+    "tok_in": 454,
+    "tok_out": 394,
+    "tok_s_gen": 21.8
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"M2\",\"evidencia\":\"Probamos 2000 combinaciones de parámetros y reportamos la de mejor Sharpe (2.1) sin ninguna corrección.\",\"problema\":\"Selección de datos o 'data-dredging' sin ajuste por múltiples hipótesis, lo que infla artificialmente el rendimiento reportado.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Reportar el rendimiento de la combinación pre-especificada antes del análisis o aplicar corrección para múltiples comparaciones (ej. Bonferroni).\",\"confianza\":0.95,\"requiere_fuente\":false},{\"id_fragmento\":\"M3\",\"evidencia\":\"Ajustamos los parámetros sobre 2018-2022, que es también nuestro período de evaluación final.\",\"problema\":\"Sobreajuste (overfitting) extremo al usar el mismo conjunto de datos para calibrar y evaluar el modelo, invalidando la capacidad predictiva.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Utilizar un conjunto de datos exclusivo para ajuste (training) y otro distinto para evaluación (testing).\",\"confianza\":0.98,\"requiere_fuente\":false},{\"id_fragmento\":\"M6\",\"evidencia\":\"El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.\",\"problema\":\"Falacia causal: correlación temporal no implica causalidad; la inferencia directa 'por lo tanto' es inválida sin evidencia mecanística.\",\"categoria\":\"SUPUESTO_SIN_DEMOSTRAR\",\"gravedad\":\"media\",\"correccion\":\"Eliminar la afirmación causal o proporcionar pruebas experimentales/teóricas que establezcan el mecanismo de causa-efecto.\",\"confianza\":0.92,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M2",
+   "evidencia": "Probamos 2000 combinaciones de parámetros y reportamos la de mejor Sharpe (2.1) sin ninguna corrección.",
+   "problema": "Selección de datos o 'data-dredging' sin ajuste por múltiples hipótesis, lo que infla artificialmente el rendimiento reportado.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Reportar el rendimiento de la combinación pre-especificada antes del análisis o aplicar corrección para múltiples comparaciones (ej. Bonferroni).",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M3",
+   "evidencia": "Ajustamos los parámetros sobre 2018-2022, que es también nuestro período de evaluación final.",
+   "problema": "Sobreajuste (overfitting) extremo al usar el mismo conjunto de datos para calibrar y evaluar el modelo, invalidando la capacidad predictiva.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Utilizar un conjunto de datos exclusivo para ajuste (training) y otro distinto para evaluación (testing).",
+   "confianza": 0.98,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M6",
+   "evidencia": "El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.",
+   "problema": "Falacia causal: correlación temporal no implica causalidad; la inferencia directa 'por lo tanto' es inválida sin evidencia mecanística.",
+   "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+   "gravedad": "media",
+   "correccion": "Eliminar la afirmación causal o proporcionar pruebas experimentales/teóricas que establezcan el mecanismo de causa-efecto.",
+   "confianza": 0.92,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

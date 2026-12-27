@@ -1,0 +1,149 @@
+{
+ "id": "B06",
+ "etiqueta": "B_fa_64k",
+ "modelo": "qwen3.5:9b",
+ "num_ctx": 65536,
+ "flash_attention": true,
+ "kv_cache": "f16(defecto)",
+ "num_parallel": 1,
+ "think": false,
+ "fecha": "2026-12-26T21:47:40",
+ "status": "PASS",
+ "repeticiones": [
+  {
+   "rep": 0,
+   "mismo_prompt_que_anterior": false,
+   "tiempo_total_s": 26.81,
+   "ttft_s": 13.73,
+   "load_duration_s": 11.51,
+   "prompt_eval_duration_s": 2.21,
+   "eval_duration_s": 13.09,
+   "total_duration_s": 26.81,
+   "tokens_entrada": 237,
+   "tokens_salida": 160,
+   "prefill_tok_s": 107.4,
+   "gen_tok_s": 12.23,
+   "calidad": {
+    "json_valido": true,
+    "aciertos": 5,
+    "total": 5,
+    "ids_ok": true
+   },
+   "respuesta_inicio": "{\"resultados\":[{\"id\":\"R422\",\"clasificacion\":\"BAJO\",\"justificacion\":\"Pais MX (no es XR/QZ) e importe 72 (<100).\"},{\"id\":\"R131\",\"clasificacion\":\"REVISAR\",\"justifi",
+   "modelo_ps": {
+    "size_gib": 8.18,
+    "size_vram_gib": 5.26,
+    "contexto": 65536,
+    "fraccion_gpu": 0.643
+   },
+   "ram_disponible_gib": 11.11,
+   "gpu_tras_respuesta": {
+    "usage": 0.0
+   }
+  },
+  {
+   "rep": 1,
+   "mismo_prompt_que_anterior": true,
+   "tiempo_total_s": 11.74,
+   "ttft_s": 0.12,
+   "load_duration_s": 0.0,
+   "prompt_eval_duration_s": 0.11,
+   "eval_duration_s": 11.61,
+   "total_duration_s": 11.73,
+   "tokens_entrada": 237,
+   "tokens_salida": 160,
+   "prefill_tok_s": 2077.6,
+   "gen_tok_s": 13.78,
+   "calidad": {
+    "json_valido": true,
+    "aciertos": 5,
+    "total": 5,
+    "ids_ok": true
+   },
+   "respuesta_inicio": "{\"resultados\":[{\"id\":\"R422\",\"clasificacion\":\"BAJO\",\"justificacion\":\"Pais MX (no es XR/QZ) e importe 72 (<100).\"},{\"id\":\"R131\",\"clasificacion\":\"REVISAR\",\"justifi",
+   "modelo_ps": {
+    "size_gib": 8.18,
+    "size_vram_gib": 5.26,
+    "contexto": 65536,
+    "fraccion_gpu": 0.643
+   },
+   "ram_disponible_gib": 11.01,
+   "gpu_tras_respuesta": {
+    "usage": 0.0
+   }
+  }
+ ],
+ "ram_inicial_gib": 17.36,
+ "gpu_antes": {
+  "usage": 0.0
+ },
+ "guardian": {
+  "ram_inicial_gib": 17.35,
+  "minimo_observado_gib": 10.95,
+  "t_minimo_s": 28.238,
+  "t_cancelacion_s": null,
+  "t_liberacion_s": null,
+  "ram_final_gib": 11.02,
+  "memoria_recuperada_gib": 0.06,
+  "comprometida_max_gib": 30.71,
+  "limite_compromiso_gib": 55.93,
+  "muestras": 139,
+  "intervalo_s": 0.3,
+  "paginacion": "NO MUESTREADA por el guardian (sin contador barato en biblioteca estandar)",
+  "eventos": [
+   {
+    "t": 0.0,
+    "evento": "inicio",
+    "ram_disponible_gib": 17.35,
+    "comprometida_gib": 22.5,
+    "limite_gib": 55.93
+   }
+  ]
+ },
+ "gpu_tras_descarga": {
+  "usage": 0.0
+ },
+ "ram_tras_descarga_gib": 17.08,
+ "servidor_log_relevante": [
+  "time=2026-12-26T21:47:40.784-05:00 level=INFO source=routes.go:2533 msg=\"server config\" env=\"map[CUDA_VISIBLE_DEVICES: GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: LLAMA_ARG_FIT: LLAMA_ARG_FIT_TARGET: NO_PROXY: OLLAMA_CONTEXT_LENGTH:0 OLLAMA_CREATE_REMOTE:false OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:true OLLAMA_GO_TEMPLATE:true OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11500 OLLAMA_IGPU_ENABLE: OLLAMA_KEEP_ALIVE:5m0s OLLAMA_KV_CACHE_DIR: OLLAMA_KV_CACHE_DISK_SIZE: OLLAMA_KV_CACHE_DISK_TTL: OLLAMA_KV_CACHE_POLICY: OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:1 OLLAMA_MAX_QUEUE:512 OLLAMA_MAX_TRANSFER_STREAMS:4 OLLAMA_MODELS:E:\\\\Ollama_Models OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:false OLLAMA_NUM_PARALLEL:1 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:true ROCR_VISIBLE_DEVICES:]\"",
+  "time=2026-12-26T21:47:41.991-05:00 level=INFO source=routes.go:2649 msg=\"vram-based default context\" total_vram=\"8.0 GiB\" default_num_ctx=4096",
+  "time=2026-12-26T21:47:43.774-05:00 level=INFO source=llama_server.go:580 msg=\"starting llama-server\" cmd=\"C:\\\\Users\\\\LEON6\\\\AppData\\\\Local\\\\Programs\\\\Ollama\\\\lib\\\\ollama\\\\llama-server.exe --model E:\\\\Ollama_Models\\\\blobs\\\\sha256-02d45dc1cf451ba2475ac33b301c2dd8f985abe4c182ce04a1f2f5bf0260278d --port 63400 --host 127.0.0.1 --no-webui --offline -c 65536 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj E:\\\\Ollama_Models\\\\blobs\\\\sha256-f836f08f921193f4d6b6a6952dba0a6fb116759d26a757bcb395d570d73976ca --flash-attn on -b 512 -ub 512\"",
+  "common_memory_breakdown_print: | memory breakdown [MiB]   | total   free    self   model   context   compute    unaccounted |",
+  "common_params_fit_impl: context size set by user to 65536 -> no change",
+  "common_memory_breakdown_print: | memory breakdown [MiB]   | total   free    self   model   context   compute    unaccounted |",
+  "common_params_fit_impl: filling dense layers back-to-front:",
+  "common_memory_breakdown_print: | memory breakdown [MiB]   | total   free    self   model   context   compute    unaccounted |",
+  "common_memory_breakdown_print: | memory breakdown [MiB]   | total   free    self   model   context   compute    unaccounted |",
+  "common_memory_breakdown_print: | memory breakdown [MiB]   | total   free    self   model   context   compute    unaccounted |",
+  "common_memory_breakdown_print: | memory breakdown [MiB]   | total   free    self   model   context   compute    unaccounted |",
+  "common_params_fit_impl:   - Vulkan0 (AMD Radeon RX 6600 XT): 21 layers,   5127 MiB used,   2217 MiB free",
+  "llama_model_loader: - kv  12:                      qwen35.context_length u32              = 262144",
+  "llama_model_loader: - kv  27:          qwen35.attention.recurrent_layers arr[bool,32]     = [true, true, true, false, true, true,...",
+  "load_tensors: offloading output layer to GPU",
+  "load_tensors: offloading 20 repeating layers to GPU",
+  "load_tensors: offloaded 21/33 layers to GPU",
+  "llama_context: constructing llama_context",
+  "llama_context: n_seq_max             = 1",
+  "llama_context: n_ctx                 = 65536",
+  "llama_context: n_ctx_seq             = 65536",
+  "llama_context: n_batch               = 512",
+  "llama_context: n_ubatch              = 512",
+  "llama_context: causal_attn           = 1",
+  "llama_context: flash_attn            = enabled",
+  "llama_context: kv_unified            = false",
+  "llama_context: freq_base             = 10000000.0",
+  "llama_context: freq_scale            = 1",
+  "llama_context: n_rs_seq              = 0",
+  "llama_context: rs_replay             = false",
+  "llama_context: n_outputs_max         = 1",
+  "llama_context: n_outputs_max_per_seq = 1",
+  "llama_context: n_ctx_seq (65536) < n_ctx_train (262144) -- the full capacity of the model will not be utilized",
+  "llama_context: Vulkan_Host  output buffer size =     0.95 MiB",
+  "llama_kv_cache:        CPU KV buffer size =   768.00 MiB",
+  "llama_kv_cache:    Vulkan0 KV buffer size =  1280.00 MiB",
+  "llama_kv_cache: size = 2048.00 MiB ( 65536 cells,   8 layers,  1/1 seqs), K (f16): 1024.00 MiB, V (f16): 1024.00 MiB",
+  "llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 256",
+  "llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 256",
+  "llama_memory_recurrent: size =   50.25 MiB (     1 cells,  32 layers,  1 seqs  0 rs_seq), R (f32):    2.25 MiB, S (f32):   48.00 MiB, P (f32):    0.00 MiB"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "grupo": "B",
+ "caso": "P4-04",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 24.2,
+    "carga_s": 0.0,
+    "prefill_s": 1.0,
+    "gen_s": 23.17,
+    "tok_in": 506,
+    "tok_out": 486,
+    "tok_s_gen": 21.0
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"desv_muestral\",\"evidencia\":\"return (sum((x - m) ** 2 for x in xs) / len(xs)) ** 0.5\",\"problema\":\"Calcula la desviación estándar poblacional dividiendo por 'len(xs)' en lugar de 'len(xs) - 1' para obtener la desviación muestral no sesgada.\",\"categoria\":\"estadistica\",\"gravedad\":\"media\",\"correccion\":\"Cambiar el denominador a (len(xs) - 1) si se asume que xs es una muestra representativa.\",\"confianza\":0.95,\"requiere_fuente\":false},{\"id_fragmento\":\"senal_compra\",\"evidencia\":\"return 1 if precios[t] > precios[t - 1] else 0\",\"problema\":\"Acceso a índice t-1 sin verificar que t sea mayor o igual a 1 dentro del bloque condicional, aunque la condición 'if t >= 1' lo previene lógicamente, pero si se modifica el código para permitir t=0 en el futuro podría fallar. Sin embargo, el error real es de lógica de trading: compara precio actual con anterior usando datos que ya ocurrieron (look-ahead implícito en la implementación si 't' es el tiempo actual del sistema), lo cual es correcto para backtesting pero peligroso si 't' se interpreta como tiempo futuro. El error funcional principal aquí es la falta de manejo de lista vacía o índice fuera de rango si 'precios' está mal dimensionado.\",\"categoria\":\"indices\",\"gravedad\":\"media\",\"correccion\":\"Añadir una comprobación explícita de que len(precios) > t antes de acceder a precios[t].\",\"confianza\":0.8,\"requiere_fuente\":false},{\"id_fragmento\":\"tasa_acierto\",\"evidencia\":\"return ganadoras / total * 100\",\"problema\":\"División por cero si 'total' es 0, causando un error de ejecución (ZeroDivisionError).\",\"categoria\":\"casos vacios\",\"gravedad\":\"alta\",\"correccion\":\"Añadir una comprobación: if total == 0: return 0.0 antes de la división.\",\"confianza\":1.0,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "desv_muestral",
+   "evidencia": "return (sum((x - m) ** 2 for x in xs) / len(xs)) ** 0.5",
+   "problema": "Calcula la desviación estándar poblacional dividiendo por 'len(xs)' en lugar de 'len(xs) - 1' para obtener la desviación muestral no sesgada.",
+   "categoria": "estadistica",
+   "gravedad": "media",
+   "correccion": "Cambiar el denominador a (len(xs) - 1) si se asume que xs es una muestra representativa.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "senal_compra",
+   "evidencia": "return 1 if precios[t] > precios[t - 1] else 0",
+   "problema": "Acceso a índice t-1 sin verificar que t sea mayor o igual a 1 dentro del bloque condicional, aunque la condición 'if t >= 1' lo previene lógicamente, pero si se modifica el código para permitir t=0 en el futuro podría fallar. Sin embargo, el error real es de lógica de trading: compara precio actual con anterior usando datos que ya ocurrieron (look-ahead implícito en la implementación si 't' es el tiempo actual del sistema), lo cual es correcto para backtesting pero peligroso si 't' se interpreta como tiempo futuro. El error funcional principal aquí es la falta de manejo de lista vacía o índice fuera de rango si 'precios' está mal dimensionado.",
+   "categoria": "indices",
+   "gravedad": "media",
+   "correccion": "Añadir una comprobación explícita de que len(precios) > t antes de acceder a precios[t].",
+   "confianza": 0.8,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "tasa_acierto",
+   "evidencia": "return ganadoras / total * 100",
+   "problema": "División por cero si 'total' es 0, causando un error de ejecución (ZeroDivisionError).",
+   "categoria": "casos vacios",
+   "gravedad": "alta",
+   "correccion": "Añadir una comprobación: if total == 0: return 0.0 antes de la división.",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

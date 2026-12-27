@@ -1,0 +1,59 @@
+{
+ "grupo": "C",
+ "caso": "P4-04",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 163.5,
+    "tokens": {
+     "input": 1929,
+     "output": 3310,
+     "total": 5239,
+     "cache_read": 0,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"varianza_muestral\", \"evidencia\": \"return sum((v - m) ** 2 for v in x) / len(x)\", \"problema\": \"Divide por n (len(x)) en lugar de n-1, violando especificación de varianza muestral.\", \"categoria\": \"estadística\", \"gravedad\": \"alta\", \"correccion\": \"Cambiar divisor a len(x) - 1.\", \"confianza\": 0.98, \"requiere_fuente\": false}, {\"id_fragmento\": \"z_scores\", \"evidencia\": \"desv = statistics.stdev(x) or 1.0\", \"problema\": \"statistics.stdev eleva excepción si todos los datos son idénticos (n>=2); el código crashea en lugar de devolver lista de ceros.\", \"categoria\": \"errores funcionales\", \"gravedad\": \"alta\", \"correccion\": \"Capturar la excepción o calcular varianza manualmente verificando identidad antes de dividir.\", \"confianza\": 0.95, \"requiere_fuente\": false}, {\"id_fragmento\": \"intervalo_confianza_media\", \"evidencia\": \"error = z * s / len(x)\", \"problema\": \"Usa n en lugar de raíz(n) para el error estándar, inflaciendo incorrectamente la estimación de confianza.\", \"categoria\": \"estadística\", \"gravedad\": \"alta\", \"correccion\": \"Cambiar a math.sqrt(len(x)) o math.sqrt(len(ordenados)).\", \"confianza\": 1.0, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "varianza_muestral",
+   "evidencia": "return sum((v - m) ** 2 for v in x) / len(x)",
+   "problema": "Divide por n (len(x)) en lugar de n-1, violando especificación de varianza muestral.",
+   "categoria": "estadística",
+   "gravedad": "alta",
+   "correccion": "Cambiar divisor a len(x) - 1.",
+   "confianza": 0.98,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "z_scores",
+   "evidencia": "desv = statistics.stdev(x) or 1.0",
+   "problema": "statistics.stdev eleva excepción si todos los datos son idénticos (n>=2); el código crashea en lugar de devolver lista de ceros.",
+   "categoria": "errores funcionales",
+   "gravedad": "alta",
+   "correccion": "Capturar la excepción o calcular varianza manualmente verificando identidad antes de dividir.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "intervalo_confianza_media",
+   "evidencia": "error = z * s / len(x)",
+   "problema": "Usa n en lugar de raíz(n) para el error estándar, inflaciendo incorrectamente la estimación de confianza.",
+   "categoria": "estadística",
+   "gravedad": "alta",
+   "correccion": "Cambiar a math.sqrt(len(x)) o math.sqrt(len(ordenados)).",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

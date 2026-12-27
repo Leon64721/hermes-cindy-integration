@@ -1,0 +1,55 @@
+{
+ "grupo": "B",
+ "caso": "P2-02",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 16.7,
+    "carga_s": 0.0,
+    "prefill_s": 1.01,
+    "gen_s": 15.59,
+    "tok_in": 498,
+    "tok_out": 340,
+    "tok_s_gen": 21.8
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"S2\",\"evidencia\":\"El backtest va de 2018 a 2012\",\"problema\":\"Rango temporal inválido: el inicio (2018) es posterior al final (2012), lo que hace imposible la secuencia cronológica.\",\"categoria\":\"temporal\",\"gravedad\":\"alta\",\"correccion\":\"Verificar fechas; probablemente sea de 2012 a 2018 o viceversa dependiendo del contexto, pero el orden actual es contradictorio.\",\"confianza\":0.95,\"requiere_fuente\":true},{\"id_fragmento\":\"S4\",\"evidencia\":\"draw down máximo máximo\",\"problema\":\"Repetición innecesaria de la palabra 'máximo' que sugiere un error de transcripción o dicción.\",\"categoria\":\"termino\",\"gravedad\":\"baja\",\"correccion\":\"Eliminar una repetición para obtener 'draw down máximo'.\",\"confianza\":0.9,\"requiere_fuente\":false},{\"id_fragmento\":\"S9\",\"evidencia\":\"Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo.\",\"problema\":\"Datos ambiguos y falta de precisión: el valor es una estimación verbal ('como') con un rango vago sin unidad monetaria especificada.\",\"categoria\":\"ambiguo\",\"gravedad\":\"media\",\"correccion\":\"Solicitar la fuente original para obtener el valor exacto y la moneda; evitar rangos vagos en reportes técnicos.\",\"confianza\":0.85,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S2",
+   "evidencia": "El backtest va de 2018 a 2012",
+   "problema": "Rango temporal inválido: el inicio (2018) es posterior al final (2012), lo que hace imposible la secuencia cronológica.",
+   "categoria": "temporal",
+   "gravedad": "alta",
+   "correccion": "Verificar fechas; probablemente sea de 2012 a 2018 o viceversa dependiendo del contexto, pero el orden actual es contradictorio.",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "S4",
+   "evidencia": "draw down máximo máximo",
+   "problema": "Repetición innecesaria de la palabra 'máximo' que sugiere un error de transcripción o dicción.",
+   "categoria": "termino",
+   "gravedad": "baja",
+   "correccion": "Eliminar una repetición para obtener 'draw down máximo'.",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S9",
+   "evidencia": "Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo.",
+   "problema": "Datos ambiguos y falta de precisión: el valor es una estimación verbal ('como') con un rango vago sin unidad monetaria especificada.",
+   "categoria": "ambiguo",
+   "gravedad": "media",
+   "correccion": "Solicitar la fuente original para obtener el valor exacto y la moneda; evitar rangos vagos en reportes técnicos.",
+   "confianza": 0.85,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

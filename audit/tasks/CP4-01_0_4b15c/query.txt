@@ -1,0 +1,24 @@
+Eres revisor de codigo Python de un laboratorio de estadistica y trading. NO ejecutes nada. Revisa cada funcion y detecta errores funcionales: indices, desplazamientos temporales (look-ahead), comparaciones, valores predeterminados, inicializacion, unidades, redondeo, estadistica, interpretacion de resultados de una API, casos vacios y errores silenciosos. Usa como id_fragmento el NOMBRE de la funcion con el problema. Reporta solo funciones con error real.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+def mejor_operacion(ops):
+    return max(ops) if ops else None
+
+def registrar_operacion(op, historial=[]):
+    historial.append(op)
+    return historial
+
+def redondear_precio(x):
+    return round(x, 2)
+
+def anualizar(r_diario, dias=252):
+    return (1 + r_diario) ** dias - 1
+
+def senal_compra(precios, t):
+    # decide con la informacion disponible hasta t
+    if t >= 1:
+        return 1 if precios[t] > precios[t - 1] else 0
+    return 0
+
+Responde SOLO con un objeto JSON con las claves: hallazgos

@@ -1,0 +1,86 @@
+{
+ "task_id": "CP3-01_0_60c0b",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "El mejor simbolo obtuvo 120 operaciones con un 55% de acierto, es decir, 60 operaciones ganadoras.",
+    "problema": "Inconsistencia matemática: 120 * 0.55 = 66, no 60. Hay error de cálculo en la reporte de resultados.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Recalcular el número de operaciones ganadoras basándose en el porcentaje o viceversa para asegurar coherencia.",
+    "confianza": 0.99,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "De los 40 simbolos solo se reporta el que obtuvo mayor Sharpe en entrenamiento y en prueba, y se concluye que la estacionalidad existe...",
+    "problema": "Sesgo de selección (data mining): Inferir una propiedad de mercado general basándose en el mejor resultado entre múltiples candidatos sin corrección por pruebas múltiples.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "media",
+    "correccion": "Reportar estadísticas para los 40 simbolos o ajustar la conclusión usando tests de significancia corregidos para múltiples hipótesis.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Se asume que los retornos diarios son independientes e identicamente distribuidos, por lo que se usa el error estandar clasico...",
+    "problema": "Error de suposición: Los retornos financieros muestran autocorrelación y clusterización de volatilidad; usar errores estándar clásicos sobreestima significancia y falsifica intervalos.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Aplicar errores estándar robustos (HAC/Newey-West) o métodos de bootstrap para la construcción de intervalos de confianza.",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M4",
+    "evidencia": "Los costes se modelaron como una comision fija de 2 dolares por lado mas un deslizamiento de un tick por orden, aplicados en todas las pruebas.",
+    "problema": "Riesgo de simplificación excesiva: Costes estáticos no capturan la variabilidad del mercado (ticks más anchos o comisiones escalonadas), sesgando la evaluación de rentabilidad real.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "media",
+    "correccion": "Modelar costes deslizante en función de la volatilidad del periodo y usar comision ponderada por volumen si es posible.",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M6",
+    "evidencia": "La estrategia mejora notablemente cuando se ajusta el filtro de volatilidad.",
+    "problema": "Información insuficiente: Afirma mejora cualitativa sin especificar métricas (Sharpe, retorno) ni pruebas estadísticas para cuantificar la magnitud o robustez del 'ajuste'.",
+    "categoria": "INFO_INSUFICIENTE",
+    "gravedad": "baja",
+    "correccion": "Incluir tablas comparativas de rendimiento con y sin el filtro antes de concluir mejora cualitativa.",
+    "confianza": 0.7,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 683,
+  "malformed_lines": 0,
+  "session_id": "local-b88cd5a3f01b876f565f55191f2c650afb8383e4aa916c604810a67382b67b81",
+  "tokens": {
+   "input": 1549,
+   "output": 5248,
+   "total": 6797,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 254567,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 256.152,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

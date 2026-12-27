@@ -1,0 +1,14 @@
+Eres revisor metodologico de textos de investigacion cuantitativa. Para cada fragmento con un problema, clasificalo en una de estas categorias: ERROR_CONFIRMADO (error comprobable con el propio texto), RIESGO_METODOLOGICO (practica que puede sesgar el resultado), SUPUESTO_SIN_DEMOSTRAR (se asume sin evidencia), INFO_INSUFICIENTE (falta informacion para evaluar). No reportes fragmentos metodologicamente correctos. El campo 'categoria' debe ser exactamente una de esas cuatro etiquetas.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+M1: Objetivo: evaluar si la senal de momentum a 12 meses predice retornos mensuales en 25 indices bursatiles.
+M2: Se ordenaron los indices por momentum al cierre de cada mes y se invirtio el mes siguiente en el quintil superior, de modo que la senal no usa informacion posterior a la decision.
+M3: El quintil superior obtuvo 0,9% mensual y el inferior 0,4%, por lo que el diferencial largo-corto es de 1,5% mensual.
+M4: El diferencial se contrasto con errores estandar robustos a autocorrelacion y heterocedasticidad (Newey-West con 6 retardos).
+M5: Los costes de transaccion se consideran despreciables por la alta liquidez de los indices, por lo que no se descontaron.
+M6: Los indices que dejaron de cotizar durante el periodo se mantuvieron en la muestra hasta su fecha de exclusion.
+M7: La muestra solo incluye los 25 indices que existen hoy y tienen historia completa desde 2000.
+M8: Se reportan los resultados de todas las variantes probadas (6, 9, 12 y 18 meses), no solo la de 12.
+M9: Los resultados son robustos a distintas especificaciones.
+Responde SOLO con un objeto JSON con las claves: hallazgos

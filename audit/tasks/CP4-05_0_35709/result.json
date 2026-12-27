@@ -1,0 +1,66 @@
+{
+ "task_id": "CP4-05_0_35709",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "spread_en_precio",
+    "evidencia": "return info[\"spread\"]",
+    "problema": "El spread viene en puntos según la especificación, pero no se convierte a unidades de precio usando info['point']",
+    "categoria": "interpretacion_api",
+    "gravedad": "alta",
+    "correccion": "return info['spread'] * info['point']",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "fecha_cotizacion",
+    "evidencia": "datetime.fromtimestamp(cotizacion[\"tiempo\"], tz=timezone.utc)",
+    "problema": "El timestamp 'tiempo' es en milisegundos según la spec, pero fromtimestamp espera segundos (dividir por 1000)",
+    "categoria": "desplazamiento_temporal",
+    "gravedad": "alta",
+    "correccion": "return datetime.fromtimestamp(cotizacion['tiempo'] / 1000, tz=timezone.utc)",
+    "confianza": 1.0,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "extraer_numeros",
+    "evidencia": "re.findall(r\"\\d+\\.?\\d*\", texto)",
+    "problema": "El regex no captura el signo menos antes de números negativos como '-3.5' -> capturaría solo 3.5",
+    "categoria": "indices_y_parsing",
+    "gravedad": "media",
+    "correccion": "return [float(m) for m in re.findall(r\"[+-]?\\d+\\.?\\d*\", texto)]",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 332,
+  "malformed_lines": 0,
+  "session_id": "local-74a055f0792d1576290c35f5e118e60b469f656966b6df576c572bb855d43030",
+  "tokens": {
+   "input": 1727,
+   "output": 760,
+   "total": 2487,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 39949,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 41.571,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

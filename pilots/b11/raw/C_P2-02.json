@@ -1,0 +1,39 @@
+{
+ "grupo": "C",
+ "caso": "P2-02",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 231.8,
+    "tokens": {
+     "input": 1510,
+     "output": 4781,
+     "total": 6291,
+     "cache_read": 1023,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"S4\", \"evidencia\": \"Despues suavizamos ambas series con una media exponencial de alfa uno entre catorce, que es el suavizado de Wilder.\", \"problema\": \"El factor de suavizado de Wilder estándar utiliza 2/(N+1) (para N=14 sería 2/15), no 1/N.\", \"categoria\": \"parametro\", \"gravedad\": \"alta\", \"correccion\": \"usar alpha igual a dos entre quince (0.133)\", \"confianza\": 0.98, \"requiere_fuente\": true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S4",
+   "evidencia": "Despues suavizamos ambas series con una media exponencial de alfa uno entre catorce, que es el suavizado de Wilder.",
+   "problema": "El factor de suavizado de Wilder estándar utiliza 2/(N+1) (para N=14 sería 2/15), no 1/N.",
+   "categoria": "parametro",
+   "gravedad": "alta",
+   "correccion": "usar alpha igual a dos entre quince (0.133)",
+   "confianza": 0.98,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

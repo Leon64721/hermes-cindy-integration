@@ -1,0 +1,56 @@
+Eres revisor de codigo Python de un laboratorio de estadistica y trading. NO ejecutes nada. Revisa cada funcion y detecta errores funcionales: indices, desplazamientos temporales (look-ahead), comparaciones, valores predeterminados, inicializacion, unidades, redondeo, estadistica, interpretacion de resultados de una API, casos vacios y errores silenciosos. Usa como id_fragmento el NOMBRE de la funcion con el problema. Reporta SOLO funciones cuyo comportamiento VIOLA su especificacion; las sugerencias opcionales de robustez, estilo o rendimiento NO son defectos y no deben reportarse.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+ESPECIFICACION:
+retornos_simples(precios): lista de n-1 retornos r[i] = precios[i]/precios[i-1] - 1. Con menos de 2 precios -> [].
+desplazar(serie, k): devuelve una lista del mismo largo que serie, retrasada k posiciones: las primeras k posiciones son None y la posicion i (i >= k) contiene serie[i-k]. k == 0 -> copia igual. k < 0 -> ValueError. Si k >= len(serie), todo None.
+drawdown_maximo(equity): maxima caida relativa desde un maximo previo de la curva (lista de valores positivos), como fraccion positiva (0.2 = 20%). Lista vacia -> 0.0.
+ventanas_solapadas(n, tam, paso): lista de tuplas (inicio, fin), fin exclusivo, de todas las ventanas completas de longitud tam sobre n elementos, avanzando de paso en paso. tam <= 0 o paso <= 0 -> ValueError. Si no cabe ninguna ventana -> [].
+acumular(valor, historial=None): devuelve una lista NUEVA con los elementos de historial seguidos de valor. Sin historial se parte de una lista vacia. No debe modificar el historial recibido ni conservar estado entre llamadas.
+ultimo_valido(serie): ultimo elemento de la serie que no sea None; si no hay ninguno (o la serie esta vacia) -> None.
+
+CODIGO:
+def retornos_simples(precios):
+    if len(precios) < 2:
+        return []
+    return [precios[i] / precios[i - 1] - 1 for i in range(1, len(precios))]
+
+
+def desplazar(serie, k):
+    if k < 0:
+        raise ValueError("k no puede ser negativo")
+    if k == 0:
+        return list(serie)
+    return list(serie[k:]) + [None] * min(k, len(serie))
+
+
+def drawdown_maximo(equity):
+    if not equity:
+        return 0.0
+    pico = equity[0]
+    peor = 0.0
+    for v in equity:
+        pico = max(pico, v)
+        peor = max(peor, (pico - v) / pico)
+    return peor
+
+
+def ventanas_solapadas(n, tam, paso):
+    if tam <= 0 or paso <= 0:
+        raise ValueError("tam y paso deben ser positivos")
+    return [(i, i + tam) for i in range(0, n - tam, paso)]
+
+
+def acumular(valor, historial=[]):
+    historial.append(valor)
+    return historial
+
+
+def ultimo_valido(serie):
+    for v in reversed(serie):
+        if v is not None:
+            return v
+    return None
+
+Responde SOLO con un objeto JSON con las claves: hallazgos

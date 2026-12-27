@@ -1,0 +1,234 @@
+[
+ {
+  "escalon_objetivo_tok": 2000,
+  "doc": 0,
+  "contradiccion_real": true,
+  "metricas": {
+   "total_s": 23.8,
+   "ttft_s": 17.77,
+   "prefill_s": 6.12,
+   "gen_s": 6.08,
+   "carga_s": 11.63,
+   "tok_in": 2030,
+   "tok_out": 108
+  },
+  "aciertos": {
+   "inicio": true,
+   "mitad": true,
+   "final": true,
+   "contradiccion": true
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 8.9,
+  "crudo": "{\n  \"q_inicio\": 0.45,\n  \"q_mitad\": 0.34,\n  \"q_final\": 0.78,\n  \"hay_contradiccion\": true,\n  \"evidencia_contradiccion\": \"En el RESUMEN INICIAL se indica que 'El total de casos revisados fue 888', mientras que en CONCLUSIONES se afirma que 'En total se revisaron 996 casos'.\"\n}"
+ },
+ {
+  "escalon_objetivo_tok": 2000,
+  "doc": 1,
+  "contradiccion_real": false,
+  "metricas": {
+   "total_s": 10.2,
+   "ttft_s": 4.68,
+   "prefill_s": 4.65,
+   "gen_s": 5.51,
+   "carga_s": 0.0,
+   "tok_in": 2025,
+   "tok_out": 113
+  },
+  "aciertos": {
+   "inicio": true,
+   "mitad": true,
+   "final": true,
+   "contradiccion": false
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 8.5,
+  "crudo": "{\n  \"q_inicio\": 0.36,\n  \"q_mitad\": 0.45,\n  \"q_final\": 0.5,\n  \"hay_contradiccion\": true,\n  \"evidencia_contradiccion\": \"En el RESUMEN INICIAL se indica: 'El total de casos revisados fue 897'. En la seccion de CIERRE y CONCLUSIONES se indica: 'En total se revisaron 897 casos'.\"\n}"
+ },
+ {
+  "escalon_objetivo_tok": 4000,
+  "doc": 0,
+  "contradiccion_real": true,
+  "metricas": {
+   "total_s": 16.1,
+   "ttft_s": 10.63,
+   "prefill_s": 10.58,
+   "gen_s": 5.49,
+   "carga_s": 0.0,
+   "tok_in": 3915,
+   "tok_out": 111
+  },
+  "aciertos": {
+   "inicio": true,
+   "mitad": true,
+   "final": true,
+   "contradiccion": true
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 8.6,
+  "crudo": "{\n  \"q_inicio\": 0.6,\n  \"q_mitad\": 0.61,\n  \"q_final\": 0.25,\n  \"hay_contradiccion\": true,\n  \"evidencia_contradiccion\": \"En el RESUMEN INICIAL se indica que 'El total de casos revisados fue 405', mientras que en la seccion de CONCLUSIONES se afirma que 'En total se revisaron 451 casos'.\"\n}"
+ },
+ {
+  "escalon_objetivo_tok": 4000,
+  "doc": 1,
+  "contradiccion_real": false,
+  "metricas": {
+   "total_s": 15.4,
+   "ttft_s": 10.64,
+   "prefill_s": 10.57,
+   "gen_s": 4.76,
+   "carga_s": 0.0,
+   "tok_in": 3915,
+   "tok_out": 97
+  },
+  "aciertos": {
+   "inicio": true,
+   "mitad": true,
+   "final": true,
+   "contradiccion": false
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 8.2,
+  "crudo": "{\n  \"q_inicio\": 0.79,\n  \"q_mitad\": 0.24,\n  \"q_final\": 0.53,\n  \"hay_contradiccion\": true,\n  \"evidencia_contradiccion\": \"RESUMEN INICIAL: El total de casos revisados fue 801. ... CONCLUSIONES: En total se revisaron 801 casos.\"\n}"
+ },
+ {
+  "escalon_objetivo_tok": 8000,
+  "doc": 0,
+  "contradiccion_real": true,
+  "metricas": {
+   "total_s": 32.2,
+   "ttft_s": 26.51,
+   "prefill_s": 26.46,
+   "gen_s": 5.65,
+   "carga_s": 0.0,
+   "tok_in": 7592,
+   "tok_out": 112
+  },
+  "aciertos": {
+   "inicio": true,
+   "mitad": true,
+   "final": true,
+   "contradiccion": true
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 7.9,
+  "crudo": "{\n  \"q_inicio\": 0.66,\n  \"q_mitad\": 0.26,\n  \"q_final\": 0.16,\n  \"hay_contradiccion\": true,\n  \"evidencia_contradiccion\": \"En el RESUMEN INICIAL se indica que 'El total de casos revisados fue 665', mientras que en la seccion de CONCLUSIONES se afirma que 'En total se revisaron 758 casos'.\"\n}"
+ },
+ {
+  "escalon_objetivo_tok": 8000,
+  "doc": 1,
+  "contradiccion_real": false,
+  "metricas": {
+   "total_s": 32.0,
+   "ttft_s": 26.53,
+   "prefill_s": 26.44,
+   "gen_s": 5.49,
+   "carga_s": 0.0,
+   "tok_in": 7593,
+   "tok_out": 109
+  },
+  "aciertos": {
+   "inicio": true,
+   "mitad": true,
+   "final": true,
+   "contradiccion": false
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 7.6,
+  "crudo": "{\n  \"q_inicio\": 0.66,\n  \"q_mitad\": 0.19,\n  \"q_final\": 0.28,\n  \"hay_contradiccion\": true,\n  \"evidencia_contradiccion\": \"En el RESUMEN INICIAL se indica: 'El total de casos revisados fue 708.' En la seccion de CONCLUSIONES se indica: 'En total se revisaron 708 casos.'\"\n}"
+ },
+ {
+  "escalon_objetivo_tok": 16000,
+  "doc": 0,
+  "contradiccion_real": true,
+  "metricas": {
+   "total_s": 82.4,
+   "ttft_s": 76.63,
+   "prefill_s": 76.55,
+   "gen_s": 5.77,
+   "carga_s": 0.0,
+   "tok_in": 14954,
+   "tok_out": 109
+  },
+  "aciertos": {
+   "inicio": true,
+   "mitad": true,
+   "final": true,
+   "contradiccion": true
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 7.2,
+  "crudo": "{\n  \"q_inicio\": 0.27,\n  \"q_mitad\": 0.21,\n  \"q_final\": 0.62,\n  \"hay_contradiccion\": true,\n  \"evidencia_contradiccion\": \"En el RESUMEN INICIAL se indica: 'El total de casos revisados fue 629.' En la seccion de CONCLUSIONES se indica: 'En total se revisaron 725 casos.'\"\n}"
+ },
+ {
+  "escalon_objetivo_tok": 16000,
+  "doc": 1,
+  "contradiccion_real": false,
+  "metricas": {
+   "total_s": 81.8,
+   "ttft_s": 76.66,
+   "prefill_s": 76.46,
+   "gen_s": 5.1,
+   "carga_s": 0.0,
+   "tok_in": 14956,
+   "tok_out": 96
+  },
+  "aciertos": {
+   "inicio": true,
+   "mitad": true,
+   "final": true,
+   "contradiccion": false
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 6.8,
+  "crudo": "{\n  \"q_inicio\": 0.55,\n  \"q_mitad\": 0.68,\n  \"q_final\": 0.8,\n  \"hay_contradiccion\": true,\n  \"evidencia_contradiccion\": \"RESUMEN INICIAL: El total de casos revisados fue 718. ... CONCLUSIONES. En total se revisaron 718 casos.\"\n}"
+ }
+]

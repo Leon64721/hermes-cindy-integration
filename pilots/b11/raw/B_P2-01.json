@@ -1,0 +1,35 @@
+{
+ "grupo": "B",
+ "caso": "P2-01",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 25.6,
+    "carga_s": 13.01,
+    "prefill_s": 2.44,
+    "gen_s": 10.17,
+    "tok_in": 531,
+    "tok_out": 202,
+    "tok_s_gen": 19.9
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"S6\",\"evidencia\":\"Recordad que la media rapida era de veinticinco periodos, asi que el cruce ocurre antes que con la lenta.\",\"problema\":\"Contradicción numérica: en S3 se estableció que la media rápida es de 20 periodos y la lenta de 50. En S6 se afirma erróneamente que la rápida era de 25, lo cual contradice el dato anterior y altera la lógica del cruce (un crossover con 25 vs 50 ocurre antes que con 20 vs 50).\",\"categoria\":\"parametro\",\"gravedad\":\"alta\",\"correccion\":\"Debería decir: 'Recordad que la media rápida es de veinte periodos, así que el cruce ocurre antes que con la lenta (de cincuenta)'.\",\"confianza\":0.95,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S6",
+   "evidencia": "Recordad que la media rapida era de veinticinco periodos, asi que el cruce ocurre antes que con la lenta.",
+   "problema": "Contradicción numérica: en S3 se estableció que la media rápida es de 20 periodos y la lenta de 50. En S6 se afirma erróneamente que la rápida era de 25, lo cual contradice el dato anterior y altera la lógica del cruce (un crossover con 25 vs 50 ocurre antes que con 20 vs 50).",
+   "categoria": "parametro",
+   "gravedad": "alta",
+   "correccion": "Debería decir: 'Recordad que la media rápida es de veinte periodos, así que el cruce ocurre antes que con la lenta (de cincuenta)'.",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

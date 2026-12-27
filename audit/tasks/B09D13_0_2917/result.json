@@ -1,0 +1,61 @@
+{
+ "task_id": "B09D13_0_2917",
+ "status": "OK",
+ "findings": {
+  "registros": [
+   {
+    "id": "T21A",
+    "resultado": "NULL",
+    "justificacion": "Texto 'no informado' sin porcentaje numérico."
+   },
+   {
+    "id": "T15B",
+    "resultado": "0.56",
+    "justificacion": "'por ciento' interpretado como fracción decimal directa (56/100)."
+   },
+   {
+    "id": "T57C",
+    "resultado": "0.25",
+    "justificacion": "'por ciento' interpretado como fracción decimal directa (25/100)."
+   },
+   {
+    "id": "T14D",
+    "resultado": "0.222",
+    "justificacion": ">22,2%' convertido a 0.222."
+   },
+   {
+    "id": "T58E",
+    "resultado": "NULL",
+    "justificacion": "Texto 'no informado' sin porcentaje numérico."
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 163,
+  "malformed_lines": 0,
+  "session_id": "local-82d26ad48c2929bf74407a8932502356a4c7272517b0d94ab60e3464bddebf59",
+  "tokens": {
+   "input": 1204,
+   "output": 163,
+   "total": 1367,
+   "cache_read": 766,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 9758,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 11.557,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

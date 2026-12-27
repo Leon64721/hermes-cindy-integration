@@ -1,0 +1,11 @@
+Eres revisor metodologico de textos de investigacion cuantitativa. Para cada fragmento con un problema, clasificalo en una de estas categorias: ERROR_CONFIRMADO (error comprobable con el propio texto), RIESGO_METODOLOGICO (practica que puede sesgar el resultado), SUPUESTO_SIN_DEMOSTRAR (se asume sin evidencia), INFO_INSUFICIENTE (falta informacion para evaluar). No reportes fragmentos metodologicamente correctos. El campo 'categoria' debe ser exactamente una de esas cuatro etiquetas.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+M1: Se simularon 10.000 trayectorias con semilla fija 123, de modo que cualquiera puede reproducir exactamente las cifras de la tabla 2.
+M2: La correlacion entre el volumen de busquedas del termino 'crash' y los retornos negativos de la semana siguiente fue de 0,35 en 8 semanas; por tanto, las busquedas causan las caidas.
+M3: El valor p de 0,03 se interpreta como la probabilidad de observar un resultado igual o mas extremo si la hipotesis nula fuera cierta.
+M4: Se aplico un filtro para eliminar valores atipicos.
+M5: El intervalo de confianza al 95% del Sharpe es [0,2; 1,4], por lo que no se puede descartar que el Sharpe real sea cero.
+M6: El rendimiento anualizado compuesto de un 1% mensual es de aproximadamente 12,7%, algo mayor que el 12% simple.
+Responde SOLO con un objeto JSON con las claves: hallazgos

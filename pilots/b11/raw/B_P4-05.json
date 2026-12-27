@@ -1,0 +1,45 @@
+{
+ "grupo": "B",
+ "caso": "P4-05",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 13.9,
+    "carga_s": 0.0,
+    "prefill_s": 1.49,
+    "gen_s": 12.33,
+    "tok_in": 723,
+    "tok_out": 262,
+    "tok_s_gen": 21.2
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"spread_en_precio\",\"evidencia\":\"return info[\\\"spread\\\"]\",\"problema\":\"La especificación indica que 'spread' está en PUNTOS, pero la función devuelve el valor directamente sin convertirlo a unidades de precio usando 'point'.\",\"categoria\":\"interpretacion de resultados de una API\",\"gravedad\":\"alta\",\"correccion\":\"return info['spread'] * info['point']\",\"confianza\":1.0,\"requiere_fuente\":true},{\"id_fragmento\":\"extraer_numeros\",\"evidencia\":\"re.findall(r\\\"\\\\d+\\\\.?\\\\d*\\\", texto)\",\"problema\":\"El patrón regex no captura números negativos (ej. '-3.5') porque el signo menos está fuera del grupo de captura y el patrón empieza con dígitos. Además, permite decimales sin parte entera (ej. '.5') que podría ser ambiguo dependiendo de la especificación estricta.\",\"categoria\":\"comparaciones\",\"gravedad\":\"media\",\"correccion\":\"return [float(m) for m in re.findall(r\\\"-?\\\\d+\\\\.?\\\\d*\\\", texto)]\",\"confianza\":0.9,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "spread_en_precio",
+   "evidencia": "return info[\"spread\"]",
+   "problema": "La especificación indica que 'spread' está en PUNTOS, pero la función devuelve el valor directamente sin convertirlo a unidades de precio usando 'point'.",
+   "categoria": "interpretacion de resultados de una API",
+   "gravedad": "alta",
+   "correccion": "return info['spread'] * info['point']",
+   "confianza": 1.0,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "extraer_numeros",
+   "evidencia": "re.findall(r\"\\d+\\.?\\d*\", texto)",
+   "problema": "El patrón regex no captura números negativos (ej. '-3.5') porque el signo menos está fuera del grupo de captura y el patrón empieza con dígitos. Además, permite decimales sin parte entera (ej. '.5') que podría ser ambiguo dependiendo de la especificación estricta.",
+   "categoria": "comparaciones",
+   "gravedad": "media",
+   "correccion": "return [float(m) for m in re.findall(r\"-?\\d+\\.?\\d*\", texto)]",
+   "confianza": 0.9,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

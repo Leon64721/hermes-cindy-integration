@@ -1,0 +1,56 @@
+{
+ "task_id": "CP2-05_0_b351e",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "S2",
+    "evidencia": "va de 2019 a 2012",
+    "problema": "Orden cronológico inválido en el rango de fechas.",
+    "categoria": "temporal",
+    "gravedad": "media",
+    "correccion": "de 2012 a 2019",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S8",
+    "evidencia": "descartamos, porque sí superó la prueba fuera de muestra",
+    "problema": "Causalidad invertida en contexto de trading (no se descarta una estrategia por superar OOS).",
+    "categoria": "negacion",
+    "gravedad": "alta",
+    "correccion": "Mantener o revisar la decisión: ¿Se descartó a pesar de pasar, o el texto debería decir 'mantenemos' / 'adoptamos'?",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 199,
+  "malformed_lines": 0,
+  "session_id": "local-a8d60703780a6bda40c6a53cb08ecd29ede5e94778acaa8dd095abe1ad1bf222",
+  "tokens": {
+   "input": 1483,
+   "output": 4616,
+   "total": 6099,
+   "cache_read": 990,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 217479,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 219.042,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

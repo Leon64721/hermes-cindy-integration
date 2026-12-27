@@ -1,0 +1,29 @@
+{
+ "task_id": "CP2-03_0_4971f",
+ "status": "TIMEOUT",
+ "findings": null,
+ "evidence": {
+  "return_code": 1,
+  "events": 1,
+  "malformed_lines": 0,
+  "session_id": "",
+  "tokens": null,
+  "hermes_duration_ms": null,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [
+  "tiempo maximo excedido"
+ ],
+ "duration": 435.219,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

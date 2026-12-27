@@ -1,0 +1,66 @@
+{
+ "task_id": "CP3-05_0_ed39e",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "M3",
+    "evidencia": "El quintil superior obtuvo 0,9% mensual y el inferior 0,4%, por lo que el diferencial largo-corto es de 1,5% mensual.",
+    "problema": "Cálculo aritmético erróneo (la resta da 0.5%, no 1.5%).",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Recalcular el diferencial neto basándose en los rendimientos reportados o verificar si se aplica algún factor de apalancamiento.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M7",
+    "evidencia": "La muestra solo incluye los 25 indices que existen hoy y tienen historia completa desde 2000.",
+    "problema": "Sesgo de supervivencia: la selección por activos existentes actualmente excluye a los que desaparecieron, inflando artificialmente el rendimiento histórico.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "alta",
+    "correccion": "Utilizar una base de datos histórica que incluya los índices o activos retirados/eliminaos (backfill) y ajustar la ponderación.",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Los costes de transaccion se consideran despreciables por la alta liquidez de los indices, por lo que no se descontaron.",
+    "problema": "Simplificación metodológica: ignorar comisiones en estrategias de momentum (alta rotación) subestima el coste real y sobreestima el alfa.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "media",
+    "correccion": "Incluir un estimado conservador de costes de transacción (slippage + comisiones) neto del rendimiento calculado.",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 396,
+  "malformed_lines": 0,
+  "session_id": "local-e2930cf7edc99d9a6887d6132a1f76f4d0e2f88e3dffad7b533da32f234c6e88",
+  "tokens": {
+   "input": 1583,
+   "output": 5896,
+   "total": 7479,
+   "cache_read": 1004,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 283850,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 285.374,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

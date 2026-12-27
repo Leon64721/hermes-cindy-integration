@@ -1,0 +1,584 @@
+{
+ "p002": {
+  "P2-01": {
+   "S1": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S1"
+    ]
+   },
+   "S2": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S2"
+    ]
+   },
+   "S3": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S3"
+    ]
+   },
+   "S4": {
+    "etiqueta": "TERM",
+    "acepta": [
+     "S4"
+    ]
+   },
+   "S5": {
+    "etiqueta": "PARAM",
+    "acepta": [
+     "S5",
+     "S1"
+    ]
+   },
+   "S6": {
+    "etiqueta": "NEG",
+    "acepta": [
+     "S6"
+    ]
+   },
+   "S7": {
+    "etiqueta": "INDIC",
+    "acepta": [
+     "S7"
+    ]
+   },
+   "S8": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S8"
+    ]
+   },
+   "S9": {
+    "etiqueta": "AMBIG",
+    "acepta": [
+     "S9"
+    ]
+   }
+  },
+  "P2-02": {
+   "S1": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S1"
+    ]
+   },
+   "S2": {
+    "etiqueta": "TEMP",
+    "acepta": [
+     "S2"
+    ]
+   },
+   "S3": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S3"
+    ]
+   },
+   "S4": {
+    "etiqueta": "TERM",
+    "acepta": [
+     "S4"
+    ]
+   },
+   "S5": {
+    "etiqueta": "PARAM",
+    "acepta": [
+     "S5",
+     "S1"
+    ]
+   },
+   "S6": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S6"
+    ]
+   },
+   "S7": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S7"
+    ]
+   },
+   "S8": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S8"
+    ]
+   },
+   "S9": {
+    "etiqueta": "AMBIG",
+    "acepta": [
+     "S9"
+    ]
+   }
+  },
+  "P2-03": {
+   "S1": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S1"
+    ]
+   },
+   "S2": {
+    "etiqueta": "TEMP",
+    "acepta": [
+     "S2"
+    ]
+   },
+   "S3": {
+    "etiqueta": "PCT",
+    "acepta": [
+     "S3"
+    ]
+   },
+   "S4": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S4"
+    ]
+   },
+   "S5": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S5"
+    ]
+   },
+   "S6": {
+    "etiqueta": "NEG",
+    "acepta": [
+     "S6"
+    ]
+   },
+   "S7": {
+    "etiqueta": "INDIC",
+    "acepta": [
+     "S7"
+    ]
+   },
+   "S8": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S8"
+    ]
+   }
+  },
+  "P2-04": {
+   "S1": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S1"
+    ]
+   },
+   "S2": {
+    "etiqueta": "NUM",
+    "acepta": [
+     "S2"
+    ]
+   },
+   "S3": {
+    "etiqueta": "PCT",
+    "acepta": [
+     "S3"
+    ]
+   },
+   "S4": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S4"
+    ]
+   },
+   "S5": {
+    "etiqueta": "PARAM",
+    "acepta": [
+     "S5",
+     "S1"
+    ]
+   },
+   "S6": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S6"
+    ]
+   },
+   "S7": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S7"
+    ]
+   },
+   "S8": {
+    "etiqueta": "NEG",
+    "acepta": [
+     "S8"
+    ]
+   }
+  },
+  "P2-05": {
+   "S1": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S1"
+    ]
+   },
+   "S2": {
+    "etiqueta": "TEMP",
+    "acepta": [
+     "S2"
+    ]
+   },
+   "S3": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S3"
+    ]
+   },
+   "S4": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S4"
+    ]
+   },
+   "S5": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S5"
+    ]
+   },
+   "S6": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S6"
+    ]
+   },
+   "S7": {
+    "etiqueta": "INDIC",
+    "acepta": [
+     "S7"
+    ]
+   },
+   "S8": {
+    "etiqueta": "NEG",
+    "acepta": [
+     "S8"
+    ]
+   }
+  },
+  "P2-06": {
+   "S1": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S1"
+    ]
+   },
+   "S2": {
+    "etiqueta": "NUM",
+    "acepta": [
+     "S2"
+    ]
+   },
+   "S3": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S3"
+    ]
+   },
+   "S4": {
+    "etiqueta": "TERM",
+    "acepta": [
+     "S4"
+    ]
+   },
+   "S5": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S5"
+    ]
+   },
+   "S6": {
+    "etiqueta": "NEG",
+    "acepta": [
+     "S6"
+    ]
+   },
+   "S7": {
+    "etiqueta": "INDIC",
+    "acepta": [
+     "S7"
+    ]
+   },
+   "S8": {
+    "etiqueta": "OK",
+    "acepta": [
+     "S8"
+    ]
+   },
+   "S9": {
+    "etiqueta": "AMBIG",
+    "acepta": [
+     "S9"
+    ]
+   }
+  }
+ },
+ "p003": {
+  "P3-01": {
+   "M1": {
+    "etiqueta": "OK"
+   },
+   "M2": {
+    "etiqueta": "RIESGO_METODOLOGICO"
+   },
+   "M3": {
+    "etiqueta": "INFO_INSUFICIENTE"
+   },
+   "M4": {
+    "etiqueta": "OK"
+   },
+   "M5": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   },
+   "M6": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   }
+  },
+  "P3-02": {
+   "M1": {
+    "etiqueta": "OK"
+   },
+   "M2": {
+    "etiqueta": "RIESGO_METODOLOGICO"
+   },
+   "M3": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   },
+   "M4": {
+    "etiqueta": "OK"
+   },
+   "M5": {
+    "etiqueta": "SUPUESTO_SIN_DEMOSTRAR"
+   },
+   "M6": {
+    "etiqueta": "INFO_INSUFICIENTE"
+   },
+   "M7": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   },
+   "M8": {
+    "etiqueta": "OK"
+   }
+  },
+  "P3-03": {
+   "M1": {
+    "etiqueta": "OK"
+   },
+   "M2": {
+    "etiqueta": "OK"
+   },
+   "M3": {
+    "etiqueta": "OK"
+   }
+  },
+  "P3-04": {
+   "M1": {
+    "etiqueta": "OK"
+   },
+   "M2": {
+    "etiqueta": "RIESGO_METODOLOGICO"
+   },
+   "M3": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   },
+   "M4": {
+    "etiqueta": "OK"
+   },
+   "M5": {
+    "etiqueta": "INFO_INSUFICIENTE"
+   },
+   "M6": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   }
+  },
+  "P3-05": {
+   "M1": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   },
+   "M2": {
+    "etiqueta": "OK"
+   },
+   "M3": {
+    "etiqueta": "RIESGO_METODOLOGICO"
+   },
+   "M4": {
+    "etiqueta": "OK"
+   },
+   "M5": {
+    "etiqueta": "RIESGO_METODOLOGICO"
+   },
+   "M6": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   }
+  },
+  "P3-06": {
+   "M1": {
+    "etiqueta": "INFO_INSUFICIENTE"
+   },
+   "M2": {
+    "etiqueta": "SUPUESTO_SIN_DEMOSTRAR"
+   },
+   "M3": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   },
+   "M4": {
+    "etiqueta": "RIESGO_METODOLOGICO"
+   },
+   "M5": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   },
+   "M6": {
+    "etiqueta": "OK"
+   },
+   "M7": {
+    "etiqueta": "OK"
+   },
+   "M8": {
+    "etiqueta": "RIESGO_METODOLOGICO"
+   }
+  }
+ },
+ "p004": {
+  "P4-01": {
+   "mejor_operacion": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "registrar_operacion": {
+    "etiqueta": "ERROR",
+    "descripcion": "valor predeterminado mutable compartido entre llamadas"
+   },
+   "redondear_precio": {
+    "etiqueta": "ERROR",
+    "descripcion": "redondeo: round() usa redondeo al par, no mitad hacia arriba"
+   },
+   "anualizar": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "senal_compra": {
+    "etiqueta": "OK",
+    "descripcion": null
+   }
+  },
+  "P4-02": {
+   "max_drawdown": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "tasa_acierto": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "anualizar": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "media_ultimos": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "pips_a_precio": {
+    "etiqueta": "OK",
+    "descripcion": null
+   }
+  },
+  "P4-03": {
+   "esta_elevado": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "pips_a_precio": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "anualizar": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "desv_muestral": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "registrar_operacion": {
+    "etiqueta": "OK",
+    "descripcion": null
+   }
+  },
+  "P4-04": {
+   "esta_elevado": {
+    "etiqueta": "ERROR",
+    "descripcion": "interpretacion de API: trata un TIPO (1=defecto) como booleano de elevacion"
+   },
+   "acotar": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "senal_compra": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "desv_muestral": {
+    "etiqueta": "ERROR",
+    "descripcion": "estadistica: divide entre n (poblacional) en vez de n-1"
+   },
+   "tasa_acierto": {
+    "etiqueta": "OK",
+    "descripcion": null
+   }
+  },
+  "P4-05": {
+   "variacion_pct": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "media_ultimos": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "registrar_operacion": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "desv_muestral": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "redondear_precio": {
+    "etiqueta": "OK",
+    "descripcion": null
+   }
+  },
+  "P4-06": {
+   "pips_a_precio": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "acotar": {
+    "etiqueta": "OK",
+    "descripcion": null
+   },
+   "registrar_operacion": {
+    "etiqueta": "ERROR",
+    "descripcion": "valor predeterminado mutable compartido entre llamadas"
+   },
+   "senal_compra": {
+    "etiqueta": "ERROR",
+    "descripcion": "desplazamiento temporal: usa el precio futuro"
+   },
+   "media_ultimos": {
+    "etiqueta": "OK",
+    "descripcion": null
+   }
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "task_id": "REG_a508bffb",
+ "status": "OK",
+ "findings": {
+  "summary": "respuesta simulada del MOCK",
+  "ok": true
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 3,
+  "malformed_lines": 0,
+  "session_id": "local-3811bf74b2c9bb13e854c2a3b3a0592407d7bf2e09c7750429dba3fb493b71e9",
+  "tokens": {
+   "input": 1091,
+   "output": 20,
+   "total": 1111,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 11487,
+  "model_reported": "mock-model"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 13.257,
+ "model_used": "mock-model",
+ "provider_used": "custom@http://127.0.0.1:11556/v1",
+ "tools_executed": []
+}

@@ -1,0 +1,25 @@
+Eres revisor de codigo Python de un laboratorio de estadistica y trading. NO ejecutes nada. Revisa cada funcion y detecta errores funcionales: indices, desplazamientos temporales (look-ahead), comparaciones, valores predeterminados, inicializacion, unidades, redondeo, estadistica, interpretacion de resultados de una API, casos vacios y errores silenciosos. Usa como id_fragmento el NOMBRE de la funcion con el problema. Reporta solo funciones con error real.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+def variacion_pct(a, b):
+    return (b - a) / a * 100
+
+def media_ultimos(xs, n):
+    return sum(xs[-n:]) / n
+
+def registrar_operacion(op, historial=None):
+    if historial is None:
+        historial = []
+    historial.append(op)
+    return historial
+
+def desv_muestral(xs):
+    m = sum(xs) / len(xs)
+    return (sum((x - m) ** 2 for x in xs) / (len(xs) - 1)) ** 0.5
+
+from decimal import Decimal, ROUND_HALF_UP
+def redondear_precio(x):
+    return float(Decimal(str(x)).quantize(Decimal('0.01'), rounding=ROUND_HALF_UP))
+
+Responde SOLO con un objeto JSON con las claves: hallazgos

@@ -1,0 +1,5 @@
+﻿load_s 10.5 prompt_tokens 33
+ps size GiB [10.09] vram [6.11]
+(0.0, 'baseline', 18.9, [])
+(14.6, 'liberando', 18.88, [])
+RESUMEN: baseline 18.90 GiB | minimo 10.04 | caida maxima 8.86 GiB | recuperado a 18.88 en 2.4 s tras unload

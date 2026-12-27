@@ -1,0 +1,55 @@
+{
+ "grupo": "B",
+ "caso": "P3-03",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 23.3,
+    "carga_s": 0.0,
+    "prefill_s": 1.0,
+    "gen_s": 22.19,
+    "tok_in": 512,
+    "tok_out": 477,
+    "tok_s_gen": 21.5
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"M2\",\"evidencia\":\"Las variables se normalizaron usando la media y la desviacion tipica de toda la serie 2015-2024, antes de dividir en entrenamiento y prueba.\",\"problema\":\"Fuga de informacion (data leakage): la normalizacion utiliza estadisticos calculados sobre los datos completos (train+test) en lugar de solo el conjunto de entrenamiento, contaminando las pruebas futuras.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Calcular media y desviacion tipica exclusivamente con los datos del conjunto de entrenamiento y aplicar esas mismas transformaciones al conjunto de prueba.\",\"confianza\":1.0,\"requiere_fuente\":false},{\"id_fragmento\":\"M4\",\"evidencia\":\"La precision en prueba fue 54% sobre 1.000 muestras, lo que corresponde a 640 aciertos.\",\"problema\":\"Cálculo matemático incorrecto: el 54% de 1000 es 540, no 640. Además, la precisión bruta sin costes no implica rentabilidad por sí sola.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"media\",\"correccion\":\"Corregir el cálculo a 540 aciertos o ajustar el porcentaje si los aciertos son realmente 640 (lo que implicaría un 64% de precisión).\",\"confianza\":1.0,\"requiere_fuente\":false},{\"id_fragmento\":\"M5\",\"evidencia\":\"Como la precision supera el 50%, el modelo capta una ventaja explotable tras costes.\",\"problema\":\"Suposición no demostrada: asumir que superar el 50% de precisión implica rentabilidad es incorrecto sin conocer los costes de transacción, slippage o asimetría de las clases. Además, la conclusión se basa en un dato ya calculado erróneamente.\",\"categoria\":\"SUPUESTO_SIN_DEMOSTRAR\",\"gravedad\":\"alta\",\"correccion\":\"Reportar métricas de rentabilidad reales (Sharpe, CAGR) o costes netos antes de concluir que hay una ventaja explotable.\",\"confianza\":0.9,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M2",
+   "evidencia": "Las variables se normalizaron usando la media y la desviacion tipica de toda la serie 2015-2024, antes de dividir en entrenamiento y prueba.",
+   "problema": "Fuga de informacion (data leakage): la normalizacion utiliza estadisticos calculados sobre los datos completos (train+test) en lugar de solo el conjunto de entrenamiento, contaminando las pruebas futuras.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Calcular media y desviacion tipica exclusivamente con los datos del conjunto de entrenamiento y aplicar esas mismas transformaciones al conjunto de prueba.",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M4",
+   "evidencia": "La precision en prueba fue 54% sobre 1.000 muestras, lo que corresponde a 640 aciertos.",
+   "problema": "Cálculo matemático incorrecto: el 54% de 1000 es 540, no 640. Además, la precisión bruta sin costes no implica rentabilidad por sí sola.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "media",
+   "correccion": "Corregir el cálculo a 540 aciertos o ajustar el porcentaje si los aciertos son realmente 640 (lo que implicaría un 64% de precisión).",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M5",
+   "evidencia": "Como la precision supera el 50%, el modelo capta una ventaja explotable tras costes.",
+   "problema": "Suposición no demostrada: asumir que superar el 50% de precisión implica rentabilidad es incorrecto sin conocer los costes de transacción, slippage o asimetría de las clases. Además, la conclusión se basa en un dato ya calculado erróneamente.",
+   "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+   "gravedad": "alta",
+   "correccion": "Reportar métricas de rentabilidad reales (Sharpe, CAGR) o costes netos antes de concluir que hay una ventaja explotable.",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

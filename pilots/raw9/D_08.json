@@ -1,0 +1,36 @@
+{
+ "cond": "D",
+ "tarea": 8,
+ "familia": "porcentajes",
+ "esperado": {
+  "T46A": "0.3",
+  "T84B": "0.36",
+  "T14C": "0.19",
+  "T30D": "0.07",
+  "T62E": "0.21"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 12.9,
+    "status": "OK",
+    "tok_in": 1203,
+    "tok_out": 189,
+    "herramientas_ejecutadas": []
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\": [{\"id\": \"T46A\", \"resultado\": \"0.3\", \"justificacion\": \"\\\"30 por ciento\\\" significa 30/100 = 0.3\"}, {\"id\": \"T84B\", \"resultado\": \"0.36\", \"justificacion\": \"\\\"36 %\\\" significa 36/100 = 0.36\"}, {\"id\": \"T14C\", \"resultado\": \"0.19\", \"justificacion\": \"\\\"19 %\\\" significa 19/100 = 0.19\"}, {\"id\": \"T30D\", \"resultado\": \"0.07\", \"justificacion\": \"\\\"7 por ciento\\\" significa 7/100 = 0.07\"}, {\"id\": \"T62E\", \"resultado\": \"0.21\", \"justificacion\": \"\\\"21 %\\\" significa 21/100 = 0.21\"}]}"
+  }
+ ]
+}

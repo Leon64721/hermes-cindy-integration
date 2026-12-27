@@ -1,0 +1,12 @@
+Eres revisor metodologico de textos de investigacion cuantitativa. Para cada fragmento con un problema, clasificalo en una de estas categorias: ERROR_CONFIRMADO (error comprobable con el propio texto), RIESGO_METODOLOGICO (practica que puede sesgar el resultado), SUPUESTO_SIN_DEMOSTRAR (se asume sin evidencia), INFO_INSUFICIENTE (falta informacion para evaluar). No reportes fragmentos metodologicamente correctos. El campo 'categoria' debe ser exactamente una de esas cuatro etiquetas.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+M1: Se probaron 40 simbolos de futuros con datos diarios de 2010 a 2023. La muestra de entrenamiento abarca 2010-2019 y la de prueba 2020-2023, sin solape.
+M2: El mejor simbolo obtuvo 120 operaciones con un 55% de acierto, es decir, 60 operaciones ganadoras.
+M3: De los 40 simbolos solo se reporta el que obtuvo mayor Sharpe en entrenamiento y en prueba, y se concluye que la estacionalidad existe en el mercado de futuros.
+M4: Los costes se modelaron como una comision fija de 2 dolares por lado mas un deslizamiento de un tick por orden, aplicados en todas las pruebas.
+M5: Se asume que los retornos diarios son independientes e identicamente distribuidos, por lo que se usa el error estandar clasico para los intervalos de confianza.
+M6: La estrategia mejora notablemente cuando se ajusta el filtro de volatilidad.
+M7: Los resultados de la muestra de prueba se calcularon una sola vez, tras congelar los parametros.
+Responde SOLO con un objeto JSON con las claves: hallazgos

@@ -1,0 +1,35 @@
+{
+ "cond": "B",
+ "tarea": 16,
+ "familia": "extraccion_decimales",
+ "esperado": {
+  "T43A": "2.9",
+  "T34B": "8.76",
+  "T13C": "6.1",
+  "T27D": "2.4",
+  "T52E": "7.39"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 11.3,
+    "ttft_s": 0.65,
+    "tok_in": 255,
+    "tok_out": 217
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T43A\",\"resultado\":\"2,9\",\"justificacion\":\"Se extrae el valor numérico '2,9' que sigue a la palabra 'de' en el contexto de puntos.\"},{\"id\":\"T34B\",\"resultado\":\"8,76\",\"justificacion\":\"Se extrae el valor numérico '8,76' que sigue a la palabra 'de' en el contexto de puntos.\"},{\"id\":\"T13C\",\"resultado\":\"6,1\",\"justificacion\":\"Se extrae el valor numérico '6,1' que aparece inmediatamente después del signo de dos puntos.\"},{\"id\":\"T27D\",\"resultado\":\"2,4\",\"justificacion\":\"Se extrae el valor numérico '2,4' que aparece inmediatamente después del signo de dos puntos.\"},{\"id\":\"T52E\",\"resultado\":\"7,39\",\"justificacion\":\"Se extrae el valor numérico '7,39' que sigue a la palabra 'de' en el contexto de puntos.\"}]}"
+  }
+ ]
+}

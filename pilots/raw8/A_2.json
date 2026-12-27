@@ -1,0 +1,29 @@
+{
+ "cond": "A",
+ "tarea": 2,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 10.2,
+    "ttft_s": 0.62,
+    "carga_s": 0.0,
+    "prefill_s": 0.59,
+    "gen_s": 9.63,
+    "tok_in": 244,
+    "tok_out": 195
+   },
+   "validacion": {
+    "json_sintactico": true,
+    "esquema_ok": true,
+    "ids_exactos": true,
+    "aciertos": 5,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": false
+   },
+   "crudo": "{\"resultados\":[{\"id\":\"R425\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais ES (no es XR/QZ) e importe 2217 >= 1000\"},{\"id\":\"R907\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais ES (no es XR/QZ) e importe 3700 >= 1000\"},{\"id\":\"R923\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais QZ coincide con la regla de revisión\"},{\"id\":\"R354\",\"clasificacion\":\"MEDIO\",\"justificacion\":\"Pais PE (no es XR/QZ), importe 689 < 1000 pero >= 100\"},{\"id\":\"R457\",\"clasificacion\":\"BAJO\",\"justificacion\":\"Pais ES (no es XR/QZ) e importe 86 < 100\"}]}"
+  }
+ ]
+}

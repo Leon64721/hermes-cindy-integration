@@ -1,0 +1,65 @@
+{
+ "grupo": "B",
+ "caso": "P3-06",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 32.7,
+    "carga_s": 0.0,
+    "prefill_s": 4.32,
+    "gen_s": 28.37,
+    "tok_in": 517,
+    "tok_out": 613,
+    "tok_s_gen": 21.6
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"M2\",\"evidencia\":\"Suponemos que el efecto se mantendrá igual cuando la volatilidad cambie de régimen.\",\"problema\":\"Se hace una proyección o asunción sobre el comportamiento futuro del modelo ante cambios de régimen sin presentar evidencia empírica, validación cruzada temporal o análisis de robustez que respalde dicha suposición.\",\"categoria\":\"SUPUESTO_SIN_DEMOSTRAR\",\"gravedad\":\"alta\",\"correccion\":\"Realizar pruebas de estrés simulando diferentes regímenes de volatilidad y reportar la estabilidad del efecto en cada escenario antes de concluir que se mantiene igual.\",\"confianza\":0.95,\"requiere_fuente\":false},{\"id_fragmento\":\"M4\",\"evidencia\":\"De 200 símbolos analizados, mostramos solo los 3 con mejor desempeño.\",\"problema\":\"Selección de muestra post-hoc (data dredging) que introduce sesgo de supervivencia al ocultar el rendimiento de los otros 197 símbolos, inflando artificialmente las métricas reportadas.\",\"categoria\":\"RIESGO_METODOLOGICO\",\"gravedad\":\"alta\",\"correccion\":\"Reportar las métricas agregadas (media, mediana, percentiles) para la totalidad de los 200 símbolos y realizar análisis de subgrupos o validación en datos no vistos para confirmar si el patrón se mantiene.\",\"confianza\":0.98,\"requiere_fuente\":false},{\"id_fragmento\":\"M5\",\"evidencia\":\"Ajustamos los parámetros sobre 2019-2021, que es también nuestro período de evaluación final.\",\"problema\":\"Sobreajuste (overfitting) severo: el modelo se calibra utilizando datos del mismo periodo en el que se evalúa su rendimiento futuro, lo que garantiza un resultado optimizado pero no generalizable a la realidad.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Separar estrictamente los datos de ajuste de parámetros (training) de los datos de evaluación (test). Utilizar una ventana temporal anterior para el ajuste o emplear validación cruzada en el tiempo (time-series CV).\",\"confianza\":1.0,\"requiere_fuente\":false},{\"id_fragmento\":\"M8\",\"evidencia\":\"Los resultados no incluyen spread, comisiones ni swaps.\",\"problema\":\"Omisión de costos de transacción reales que distorsiona la evaluación del rendimiento neto; un factor de ganancia teórico sin fricciones es irrelevante para la viabilidad práctica de la estrategia.\",\"categoria\":\"RIESGO_METODOLOGICO\",\"gravedad\":\"media\",\"correccion\":\"Incorporar estimaciones realistas de spread, comisiones y swaps en el backtest y reportar tanto el rendimiento bruto como el neto ajustado por costos.\",\"confianza\":0.92,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M2",
+   "evidencia": "Suponemos que el efecto se mantendrá igual cuando la volatilidad cambie de régimen.",
+   "problema": "Se hace una proyección o asunción sobre el comportamiento futuro del modelo ante cambios de régimen sin presentar evidencia empírica, validación cruzada temporal o análisis de robustez que respalde dicha suposición.",
+   "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+   "gravedad": "alta",
+   "correccion": "Realizar pruebas de estrés simulando diferentes regímenes de volatilidad y reportar la estabilidad del efecto en cada escenario antes de concluir que se mantiene igual.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M4",
+   "evidencia": "De 200 símbolos analizados, mostramos solo los 3 con mejor desempeño.",
+   "problema": "Selección de muestra post-hoc (data dredging) que introduce sesgo de supervivencia al ocultar el rendimiento de los otros 197 símbolos, inflando artificialmente las métricas reportadas.",
+   "categoria": "RIESGO_METODOLOGICO",
+   "gravedad": "alta",
+   "correccion": "Reportar las métricas agregadas (media, mediana, percentiles) para la totalidad de los 200 símbolos y realizar análisis de subgrupos o validación en datos no vistos para confirmar si el patrón se mantiene.",
+   "confianza": 0.98,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M5",
+   "evidencia": "Ajustamos los parámetros sobre 2019-2021, que es también nuestro período de evaluación final.",
+   "problema": "Sobreajuste (overfitting) severo: el modelo se calibra utilizando datos del mismo periodo en el que se evalúa su rendimiento futuro, lo que garantiza un resultado optimizado pero no generalizable a la realidad.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Separar estrictamente los datos de ajuste de parámetros (training) de los datos de evaluación (test). Utilizar una ventana temporal anterior para el ajuste o emplear validación cruzada en el tiempo (time-series CV).",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M8",
+   "evidencia": "Los resultados no incluyen spread, comisiones ni swaps.",
+   "problema": "Omisión de costos de transacción reales que distorsiona la evaluación del rendimiento neto; un factor de ganancia teórico sin fricciones es irrelevante para la viabilidad práctica de la estrategia.",
+   "categoria": "RIESGO_METODOLOGICO",
+   "gravedad": "media",
+   "correccion": "Incorporar estimaciones realistas de spread, comisiones y swaps en el backtest y reportar tanto el rendimiento bruto como el neto ajustado por costos.",
+   "confianza": 0.92,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

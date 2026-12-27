@@ -1,0 +1,49 @@
+{
+ "grupo": "C",
+ "caso": "P2-05",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 260.4,
+    "tokens": {
+     "input": 1487,
+     "output": 5343,
+     "total": 6830,
+     "cache_read": 0,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"S4\", \"evidencia\": \"con shift de menos uno la serie se mueve hacia atras y entonces no se filtra informacion futura\", \"problema\": \"Terminología incorrecta: en pandas shift(-1) avanza el valor (lead) introduciendo anticipación, mientras que shift(1) retrasa. Describirlo como 'hacia atras' genera confusión técnica respecto al filtrado de datos futuros.\", \"categoria\": \"indicador\", \"gravedad\": \"media\", \"correccion\": \"con shift de menos uno la serie se mueve hacia adelante y utiliza información futura\", \"confianza\": 0.9, \"requiere_fuente\": false}, {\"id_fragmento\": \"S7\", \"evidencia\": \"quitar el sesgo bajo el rendimiento anual de veinte por ciento a doce, una caida del sesenta por ciento\", \"problema\": \"Error numérico: la caída relativa de 20% a 12% es del 40%, no del 60%. La frase 'bajo el rendimiento' también sugiere una transcripción ambigua o error gramatical ('bajamos' vs 'debajo').\", \"categoria\": \"porcentaje\", \"gravedad\": \"alta\", \"correccion\": \"una caída del cuarenta por ciento en términos relativos (o especificar puntos porcentuales)\", \"confianza\": 1.0, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S4",
+   "evidencia": "con shift de menos uno la serie se mueve hacia atras y entonces no se filtra informacion futura",
+   "problema": "Terminología incorrecta: en pandas shift(-1) avanza el valor (lead) introduciendo anticipación, mientras que shift(1) retrasa. Describirlo como 'hacia atras' genera confusión técnica respecto al filtrado de datos futuros.",
+   "categoria": "indicador",
+   "gravedad": "media",
+   "correccion": "con shift de menos uno la serie se mueve hacia adelante y utiliza información futura",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S7",
+   "evidencia": "quitar el sesgo bajo el rendimiento anual de veinte por ciento a doce, una caida del sesenta por ciento",
+   "problema": "Error numérico: la caída relativa de 20% a 12% es del 40%, no del 60%. La frase 'bajo el rendimiento' también sugiere una transcripción ambigua o error gramatical ('bajamos' vs 'debajo').",
+   "categoria": "porcentaje",
+   "gravedad": "alta",
+   "correccion": "una caída del cuarenta por ciento en términos relativos (o especificar puntos porcentuales)",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

@@ -1,0 +1,13 @@
+Eres revisor de transcripciones de videos tecnicos de trading cuantitativo (el texto proviene de subtitulos automaticos). Revisa cada fragmento y detecta errores numericos, porcentajes incorrectos, nombres tecnicos mal transcritos, confusion entre indicadores, negaciones omitidas o invertidas, referencias temporales contradictorias, parametros que cambian respecto a lo dicho antes y datos ambiguos. Categorias permitidas: numerico, porcentaje, termino, indicador, negacion, temporal, parametro, ambiguo.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+S1: Hoy vamos a ver como se hace un analisis walk forward en una estrategia de cruce de medias moviles sobre el euro dolar en grafico de una hora.
+S2: Usamos cinco anos de datos, es decir, unos sesenta meses, y dividimos en ventanas de optimizacion de doce meses.
+S3: La media rapida es de veinte periodos y la lenta de cincuenta.
+S4: Cada ventana de prueba fuera de muestra dura tres meses, asi que con doce de optimizacion y tres de prueba salen unas veinte ventanas en total.
+S5: En cada ventana elegimos los parametros con mejor factor de beneficio dentro de la muestra y los aplicamos sin tocarlos a la ventana siguiente.
+S6: Recordad que la media rapida era de veinticinco periodos, asi que el cruce ocurre antes que con la lenta.
+S7: La eficiencia walk forward se calcula como el rendimiento fuera de muestra dividido entre el rendimiento dentro de muestra, ambos anualizados.
+S8: Obtenemos un rendimiento de ocho por ciento fuera de muestra frente a diez dentro, o sea una eficiencia del ciento veinticinco por ciento, que es muy buena.
+Responde SOLO con un objeto JSON con las claves: hallazgos

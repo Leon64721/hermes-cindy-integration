@@ -1,0 +1,25 @@
+Eres revisor de codigo Python de un laboratorio de estadistica y trading. NO ejecutes nada. Revisa cada funcion y detecta errores funcionales: indices, desplazamientos temporales (look-ahead), comparaciones, valores predeterminados, inicializacion, unidades, redondeo, estadistica, interpretacion de resultados de una API, casos vacios y errores silenciosos. Usa como id_fragmento el NOMBRE de la funcion con el problema. Reporta solo funciones con error real.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+def max_drawdown(equity):
+    peak = equity[0]
+    peor = 0.0
+    for x in equity:
+        peak = max(peak, x)
+        peor = max(peor, (peak - x) / peak)
+    return peor
+
+def tasa_acierto(ganadoras, total):
+    return ganadoras / total * 100
+
+def anualizar(r_diario, dias=252):
+    return (1 + r_diario) ** dias - 1
+
+def media_ultimos(xs, n):
+    return sum(xs[-n:]) / n
+
+def pips_a_precio(pips, simbolo):
+    return pips * (0.01 if simbolo.endswith('JPY') else 0.0001)
+
+Responde SOLO con un objeto JSON con las claves: hallazgos

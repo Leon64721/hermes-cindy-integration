@@ -1,0 +1,36 @@
+{
+ "cond": "D",
+ "tarea": 3,
+ "familia": "porcentajes",
+ "esperado": {
+  "T98A": "0.5",
+  "T89B": "0.84",
+  "T80C": "0.62",
+  "T43D": "0.8",
+  "T51E": "0.06"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 12.3,
+    "status": "OK",
+    "tok_in": 1204,
+    "tok_out": 178,
+    "herramientas_ejecutadas": []
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\": [{\"id\": \"T98A\", \"resultado\": \"0.5\", \"justificacion\": \"50% equivale a 50 sobre 100, o sea 0.5\"}, {\"id\": \"T89B\", \"resultado\": \"0.84\", \"justificacion\": \"84 por ciento equivale a 0.84\"}, {\"id\": \"T80C\", \"resultado\": \"0.62\", \"justificacion\": \"62 por ciento equivale a 0.62\"}, {\"id\": \"T43D\", \"resultado\": \"0.8\", \"justificacion\": \"80 por ciento equivale a 0.8 (0.80 simplificado)\"}, {\"id\": \"T51E\", \"resultado\": \"0.06\", \"justificacion\": \"6% equivale a 6 sobre 100, o sea 0.06\"}]}"
+  }
+ ]
+}

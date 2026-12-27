@@ -1,0 +1,76 @@
+{
+ "task_id": "CP3-04_0_e93d0",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "M1",
+    "evidencia": "volatilidad anual resulta 1,2% x 252 = 302%",
+    "problema": "Annualización incorrecta: la volatilidad debe multiplicarse por √252 (aproximadamente 15.9), no por 252 directo",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Multiplicar por raiz de 252; resultado correcto sería aproximadamente 19%",
+    "confianza": 0.99,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M2",
+    "evidencia": "rentabilidad de 18 en el periodo",
+    "problema": "Unidad de rentabilidad no especificada (¿porcentaje? ¿factor decimal?) imposibilita evaluación del rendimiento real",
+    "categoria": "INFO_INSUFICIENTE",
+    "gravedad": "media",
+    "correccion": "Especificar unidades explícitamente (% o factor puro)",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "M4",
+    "evidencia": "parametros optimos se ajustaron sobre toda la muestra disponible y despues se reporta el rendimiento en esa misma muestra",
+    "problema": "Overfitting: los parámetros fueron seleccionados usando datos de prueba, inflando artificialmente las métricas de rendimiento",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "alta",
+    "correccion": "Realizar backtest out-of-sample con datos no usados para optimización",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "costes de transaccion se incluyeron segun el broker",
+    "problema": "Falta especificación del tipo de costes (comision por operación, slippage, spread) y método de cálculo aplicado",
+    "categoria": "INFO_INSUFICIENTE",
+    "gravedad": "media",
+    "correccion": "Detallar composición exacta de costes y fórmula de aplicación",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 429,
+  "malformed_lines": 0,
+  "session_id": "local-3bb0f0a07dc68b27e8ee9877a1d6c00250a0b3fe6eda8be7e8afec86fb6200e8",
+  "tokens": {
+   "input": 1488,
+   "output": 1419,
+   "total": 2907,
+   "cache_read": 1004,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 68529,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 70.192,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

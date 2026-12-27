@@ -1,0 +1,66 @@
+{
+ "task_id": "CP4-06_0_eb35c",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "registrar_operacion",
+    "evidencia": "def registrar_operacion(op, historial=[]):",
+    "problema": "Argumento mutable por defecto compartido entre invocaciones si no se proporciona una lista nueva",
+    "categoria": "Inicialización",
+    "gravedad": "alta",
+    "correccion": "Cambiar historial=None y asignar nueva lista dentro de la función si es None",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "senal_compra",
+    "evidencia": "return 1 if precios[t + 1] > precios[t] else 0",
+    "problema": "Look-ahead bias: usa valor futuro t+1 para calcular señal en tiempo t",
+    "categoria": "Estadística / Comparaciones",
+    "gravedad": "alta",
+    "correccion": "Comparar precio en t con t-1 o ajustar índice temporal según disponibilidad de datos",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "media_ultimos",
+    "evidencia": "return sum(xs[-n:]) / n",
+    "problema": "División por cero ocurre si el argumento n es igual a 0",
+    "categoria": "Casos vacíos",
+    "gravedad": "media",
+    "correccion": "Agregar validación if n == 0: return None o manejar caso vacío explícitamente",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 286,
+  "malformed_lines": 0,
+  "session_id": "local-ad806d866d7d737df2d2785c1cc04f4a7f99b86beb0c0631ae8281a71f739c5a",
+  "tokens": {
+   "input": 1438,
+   "output": 4336,
+   "total": 5774,
+   "cache_read": 939,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 209684,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 211.269,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

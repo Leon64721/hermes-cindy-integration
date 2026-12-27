@@ -1,0 +1,80 @@
+{
+ "id": "HERMES-PILOT-001",
+ "fecha": "2026-12-26T21:49:09",
+ "perfil": "HERMES-LITE (-t clarify)",
+ "modelo_solicitado": "qwen3.5:9b",
+ "proveedor": "Ollama local 127.0.0.1:11500 (temporal; FA=1, KV=q8_0, ctx=65536, parallel=1)",
+ "ejecuciones": [
+  {
+   "n": 1,
+   "task_id": "PILOT001_214912_03f8ec",
+   "status_adaptador": "OK",
+   "duracion_s": 65.3,
+   "errores": [],
+   "modelo_reportado_hermes": "qwen3.5:9b",
+   "proveedor_usado": "custom@http://127.0.0.1:11500/v1",
+   "tokens": {
+    "input": 1242,
+    "output": 403,
+    "total": 1645,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "eventos": 151,
+   "herramientas_ejecutadas": [],
+   "ram_disp_gib": 10.7,
+   "validacion": {
+    "ids_exactos": true,
+    "aciertos": 5,
+    "total": 5,
+    "con_justificacion": 5,
+    "errores": {}
+   },
+   "resultado": "PASS",
+   "esperado_oculto_hash": null,
+   "ollama_ps": [
+    {
+     "name": "qwen3.5:9b",
+     "size_gib": 7.0,
+     "vram_gib": 5.54,
+     "contexto": 65536
+    }
+   ]
+  }
+ ],
+ "status": "PASS",
+ "gpu_antes": {
+  "usage": 0.0
+ },
+ "gpu_con_modelo": {
+  "usage": 0.0
+ },
+ "guardian": {
+  "ram_inicial_gib": 17.08,
+  "minimo_observado_gib": 10.24,
+  "t_minimo_s": 24.33,
+  "t_cancelacion_s": null,
+  "t_liberacion_s": null,
+  "ram_final_gib": 10.7,
+  "memoria_recuperada_gib": 0.46,
+  "comprometida_max_gib": 31.09,
+  "limite_compromiso_gib": 55.93,
+  "muestras": 229,
+  "intervalo_s": 0.3,
+  "paginacion": "NO MUESTREADA por el guardian (sin contador barato en biblioteca estandar)",
+  "eventos": [
+   {
+    "t": 0.0,
+    "evento": "inicio",
+    "ram_disponible_gib": 17.08,
+    "comprometida_gib": 22.87,
+    "limite_gib": 55.93
+   }
+  ]
+ },
+ "ollama_recibio_solicitudes_chat": 1,
+ "ollama_solicitudes_recibidas_total": 10,
+ "ollama_tokens_log": [
+  "[GIN] 2026/12/26 - 21:50:17 | 200 |     1m0s |       127.0.0.1 | POST     \"/v1/chat/completions\""
+ ]
+}

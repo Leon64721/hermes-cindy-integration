@@ -1,0 +1,13 @@
+Eres revisor de transcripciones de videos tecnicos de trading cuantitativo (el texto proviene de subtitulos automaticos). Revisa cada fragmento y detecta errores numericos, porcentajes incorrectos, nombres tecnicos mal transcritos, confusion entre indicadores, negaciones omitidas o invertidas, referencias temporales contradictorias, parametros que cambian respecto a lo dicho antes y datos ambiguos. Categorias permitidas: numerico, porcentaje, termino, indicador, negacion, temporal, parametro, ambiguo.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+S1: En este video vamos a calcular el RSI de catorce periodos con pandas sin usar ninguna libreria externa de indicadores.
+S2: Primero calculamos la diferencia de precios de cierre consecutivos con el metodo diff.
+S3: Separamos las ganancias, que son los valores positivos, de las perdidas, que tomamos en valor absoluto.
+S4: Despues suavizamos ambas series con una media exponencial de alfa uno entre catorce, que es el suavizado de Wilder.
+S5: El RSI es cien menos cien dividido entre uno mas la fuerza relativa, donde la fuerza relativa es la ganancia media entre la perdida media.
+S6: Si la perdida media es cero el RSI vale cien, y hay que tratar ese caso aparte para evitar una division entre cero.
+S7: Los primeros valores salen vacios porque no hay suficientes datos para llenar la ventana, y eso es normal.
+S8: Recordad que el RSI es un oscilador acotado entre cero y cien.
+Responde SOLO con un objeto JSON con las claves: hallazgos

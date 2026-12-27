@@ -1,0 +1,130 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:9b", "session_id": "", "timestamp": 1798387430897}
+{"type": "text", "text": "{\"", "timestamp": 1798387654486}
+{"type": "text", "text": "hall", "timestamp": 1798387654535}
+{"type": "text", "text": "az", "timestamp": 1798387654584}
+{"type": "text", "text": "gos", "timestamp": 1798387654632}
+{"type": "text", "text": "\":[{\"", "timestamp": 1798387654680}
+{"type": "text", "text": "id", "timestamp": 1798387654778}
+{"type": "text", "text": "_fragment", "timestamp": 1798387654778}
+{"type": "text", "text": "o", "timestamp": 1798387654824}
+{"type": "text", "text": "\":\"", "timestamp": 1798387654875}
+{"type": "text", "text": "S", "timestamp": 1798387654923}
+{"type": "text", "text": "4", "timestamp": 1798387654974}
+{"type": "text", "text": "\",\"", "timestamp": 1798387655022}
+{"type": "text", "text": "e", "timestamp": 1798387655120}
+{"type": "text", "text": "vid", "timestamp": 1798387655120}
+{"type": "text", "text": "encia", "timestamp": 1798387655167}
+{"type": "text", "text": "\":\"", "timestamp": 1798387655216}
+{"type": "text", "text": "Des", "timestamp": 1798387655263}
+{"type": "text", "text": "p", "timestamp": 1798387655312}
+{"type": "text", "text": "ues", "timestamp": 1798387655361}
+{"type": "text", "text": " suav", "timestamp": 1798387655410}
+{"type": "text", "text": "izamos", "timestamp": 1798387655458}
+{"type": "text", "text": " ambas", "timestamp": 1798387655507}
+{"type": "text", "text": " series", "timestamp": 1798387655555}
+{"type": "text", "text": " con", "timestamp": 1798387655603}
+{"type": "text", "text": " una", "timestamp": 1798387655653}
+{"type": "text", "text": " media", "timestamp": 1798387655701}
+{"type": "text", "text": " expon", "timestamp": 1798387655751}
+{"type": "text", "text": "encial", "timestamp": 1798387655798}
+{"type": "text", "text": " de", "timestamp": 1798387655845}
+{"type": "text", "text": " al", "timestamp": 1798387655895}
+{"type": "text", "text": "fa", "timestamp": 1798387655943}
+{"type": "text", "text": " uno", "timestamp": 1798387655991}
+{"type": "text", "text": " entre", "timestamp": 1798387656039}
+{"type": "text", "text": " c", "timestamp": 1798387656090}
+{"type": "text", "text": "ator", "timestamp": 1798387656138}
+{"type": "text", "text": "ce", "timestamp": 1798387656186}
+{"type": "text", "text": ",", "timestamp": 1798387656235}
+{"type": "text", "text": " que", "timestamp": 1798387656281}
+{"type": "text", "text": " es", "timestamp": 1798387656331}
+{"type": "text", "text": " el", "timestamp": 1798387656378}
+{"type": "text", "text": " suav", "timestamp": 1798387656428}
+{"type": "text", "text": "izado", "timestamp": 1798387656475}
+{"type": "text", "text": " de", "timestamp": 1798387656525}
+{"type": "text", "text": " Wild", "timestamp": 1798387656573}
+{"type": "text", "text": "er", "timestamp": 1798387656622}
+{"type": "text", "text": ".\",\"", "timestamp": 1798387656671}
+{"type": "text", "text": "pro", "timestamp": 1798387656718}
+{"type": "text", "text": "ble", "timestamp": 1798387656768}
+{"type": "text", "text": "ma", "timestamp": 1798387656815}
+{"type": "text", "text": "\":\"", "timestamp": 1798387656866}
+{"type": "text", "text": "El", "timestamp": 1798387656912}
+{"type": "text", "text": " factor", "timestamp": 1798387656959}
+{"type": "text", "text": " de", "timestamp": 1798387657009}
+{"type": "text", "text": " suav", "timestamp": 1798387657059}
+{"type": "text", "text": "izado", "timestamp": 1798387657106}
+{"type": "text", "text": " de", "timestamp": 1798387657155}
+{"type": "text", "text": " Wild", "timestamp": 1798387657203}
+{"type": "text", "text": "er", "timestamp": 1798387657250}
+{"type": "text", "text": " estándar", "timestamp": 1798387657297}
+{"type": "text", "text": " utiliza", "timestamp": 1798387657345}
+{"type": "text", "text": " 2", "timestamp": 1798387657443}
+{"type": "text", "text": "/(", "timestamp": 1798387657494}
+{"type": "text", "text": "N", "timestamp": 1798387657543}
+{"type": "text", "text": "+", "timestamp": 1798387657590}
+{"type": "text", "text": "1", "timestamp": 1798387657637}
+{"type": "text", "text": ")", "timestamp": 1798387657687}
+{"type": "text", "text": " (", "timestamp": 1798387657734}
+{"type": "text", "text": "para", "timestamp": 1798387657784}
+{"type": "text", "text": " N", "timestamp": 1798387657830}
+{"type": "text", "text": "=", "timestamp": 1798387657880}
+{"type": "text", "text": "1", "timestamp": 1798387657930}
+{"type": "text", "text": "4", "timestamp": 1798387657978}
+{"type": "text", "text": " sería", "timestamp": 1798387658027}
+{"type": "text", "text": " 2", "timestamp": 1798387658124}
+{"type": "text", "text": "/", "timestamp": 1798387658172}
+{"type": "text", "text": "1", "timestamp": 1798387658220}
+{"type": "text", "text": "5", "timestamp": 1798387658268}
+{"type": "text", "text": "),", "timestamp": 1798387658318}
+{"type": "text", "text": " no", "timestamp": 1798387658367}
+{"type": "text", "text": " 1", "timestamp": 1798387658463}
+{"type": "text", "text": "/N", "timestamp": 1798387658512}
+{"type": "text", "text": ".\",\"", "timestamp": 1798387658558}
+{"type": "text", "text": "categoria", "timestamp": 1798387658608}
+{"type": "text", "text": "\":\"", "timestamp": 1798387658656}
+{"type": "text", "text": "param", "timestamp": 1798387658703}
+{"type": "text", "text": "etro", "timestamp": 1798387658752}
+{"type": "text", "text": "\",\"", "timestamp": 1798387658798}
+{"type": "text", "text": "gr", "timestamp": 1798387658847}
+{"type": "text", "text": "aved", "timestamp": 1798387658897}
+{"type": "text", "text": "ad", "timestamp": 1798387658942}
+{"type": "text", "text": "\":\"", "timestamp": 1798387658991}
+{"type": "text", "text": "alta", "timestamp": 1798387659041}
+{"type": "text", "text": "\",\"", "timestamp": 1798387659090}
+{"type": "text", "text": "corre", "timestamp": 1798387659137}
+{"type": "text", "text": "ccion", "timestamp": 1798387659186}
+{"type": "text", "text": "\":\"", "timestamp": 1798387659234}
+{"type": "text", "text": "us", "timestamp": 1798387659282}
+{"type": "text", "text": "ar", "timestamp": 1798387659331}
+{"type": "text", "text": " alpha", "timestamp": 1798387659380}
+{"type": "text", "text": " igual", "timestamp": 1798387659430}
+{"type": "text", "text": " a", "timestamp": 1798387659481}
+{"type": "text", "text": " dos", "timestamp": 1798387659532}
+{"type": "text", "text": " entre", "timestamp": 1798387659583}
+{"type": "text", "text": " qu", "timestamp": 1798387659631}
+{"type": "text", "text": "ince", "timestamp": 1798387659681}
+{"type": "text", "text": " (", "timestamp": 1798387659731}
+{"type": "text", "text": "0", "timestamp": 1798387659778}
+{"type": "text", "text": ".", "timestamp": 1798387659825}
+{"type": "text", "text": "1", "timestamp": 1798387659874}
+{"type": "text", "text": "3", "timestamp": 1798387659925}
+{"type": "text", "text": "3", "timestamp": 1798387659972}
+{"type": "text", "text": ")\",\"", "timestamp": 1798387660025}
+{"type": "text", "text": "conf", "timestamp": 1798387660078}
+{"type": "text", "text": "ianza", "timestamp": 1798387660124}
+{"type": "text", "text": "\":", "timestamp": 1798387660175}
+{"type": "text", "text": "0", "timestamp": 1798387660223}
+{"type": "text", "text": ".", "timestamp": 1798387660272}
+{"type": "text", "text": "9", "timestamp": 1798387660320}
+{"type": "text", "text": "8", "timestamp": 1798387660368}
+{"type": "text", "text": ",\"", "timestamp": 1798387660417}
+{"type": "text", "text": "requ", "timestamp": 1798387660466}
+{"type": "text", "text": "iere", "timestamp": 1798387660514}
+{"type": "text", "text": "_fu", "timestamp": 1798387660564}
+{"type": "text", "text": "ente", "timestamp": 1798387660611}
+{"type": "text", "text": "\":", "timestamp": 1798387660661}
+{"type": "text", "text": "true", "timestamp": 1798387660709}
+{"type": "text", "text": "}", "timestamp": 1798387660756}
+{"type": "text", "text": "]}", "timestamp": 1798387660805}
+{"type": "result", "session_id": "local-3a0deb0ef6ee5c30ab1c85f24bac6894af6f785adebfc94f1d17a5b5f927e99f", "exit_code": 0, "text": "{\"hallazgos\":[{\"id_fragmento\":\"S4\",\"evidencia\":\"Despues suavizamos ambas series con una media exponencial de alfa uno entre catorce, que es el suavizado de Wilder.\",\"problema\":\"El factor de suavizado de Wilder estándar utiliza 2/(N+1) (para N=14 sería 2/15), no 1/N.\",\"categoria\":\"parametro\",\"gravedad\":\"alta\",\"correccion\":\"usar alpha igual a dos entre quince (0.133)\",\"confianza\":0.98,\"requiere_fuente\":true}]}", "tokens": {"input": 1510, "output": 4781, "total": 6291, "cache_read": 1023, "cache_write": 0}, "duration_ms": 230095, "timestamp": 1798387660992}

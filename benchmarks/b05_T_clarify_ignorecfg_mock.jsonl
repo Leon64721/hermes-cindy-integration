@@ -1,0 +1,7 @@
+{"t": 1798339345.9757707, "m": "GET", "path": "/v1/models", "client": "127.0.0.1"}
+{"t": 1798339347.7829523, "m": "GET", "path": "/api/v1/models", "client": "127.0.0.1"}
+{"t": 1798339347.7968957, "m": "GET", "path": "/api/v1/models", "client": "127.0.0.1"}
+{"t": 1798339347.79779, "m": "GET", "path": "/v1/models/mock-model", "client": "127.0.0.1"}
+{"t": 1798339347.798455, "m": "GET", "path": "/v1/models", "client": "127.0.0.1"}
+{"t": 1798339347.8104308, "m": "POST", "path": "/api/show", "client": "127.0.0.1", "model": null, "stream": false, "n_messages": 0, "n_tools": 0, "tool_names": [], "body_bytes": 21, "system_bytes": 0, "has_auth_header": true, "user_sha256_12": "e3b0c44298fc", "user_len": 0, "note": "ruta no soportada"}
+{"t": 1798339348.817415, "m": "POST", "path": "/v1/chat/completions", "client": "127.0.0.1", "model": "mock-model", "stream": true, "n_messages": 2, "n_tools": 0, "tool_names": [], "body_bytes": 4331, "system_bytes": 4033, "has_auth_header": true, "user_sha256_12": "021bfd58190e", "user_len": 66, "mode": "ok"}

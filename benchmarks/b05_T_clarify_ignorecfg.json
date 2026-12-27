@@ -1,0 +1,22 @@
+{
+ "variante": "T_clarify_ignorecfg",
+ "extra_args": [
+  "-t",
+  "clarify",
+  "--ignore-user-config"
+ ],
+ "fecha": "2026-12-26T21:42:18",
+ "nota": "MOCK: mide la solicitud enviada, no inferencia",
+ "tiempo_total_s": 11.2,
+ "rc": 0,
+ "stderr_cabecera": "Session: local-b37cd600db5c6f7cc3f85de87ac13c56434eb32531816139d4edb8a91e6baebf\r\n\r\nsession_id: local-b37cd600db5c6f7cc3f85de87ac13c56434eb32531816139d4edb8a91e6baebf\r\n",
+ "error_hermes": null,
+ "texto_ok": true,
+ "herramientas": 0,
+ "nombres_herramientas": [],
+ "bytes_sistema": 4033,
+ "bytes_cuerpo": 4331,
+ "bytes_definiciones_aprox": 232,
+ "tokens_estimados_cuerpo": 1082,
+ "peticiones_chat": 1
+}

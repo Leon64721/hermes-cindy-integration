@@ -1,0 +1,15 @@
+# Sandbox: solo se publica la carpeta de trabajo sintetica y la config del perfil de pruebas
+sandbox/*
+!sandbox/workspace_synth/
+!sandbox/hermes_home_test/
+sandbox/hermes_home_test/*
+!sandbox/hermes_home_test/config.yaml
+# Referencia oculta del piloto HMA-08: no publicar hasta congelar las respuestas (caso ciego)
+multiagent_research/pilot_hma08/_ref/
+# Caches y binarios
+__pycache__/
+*.pyc
+*.db
+*.gguf
+*.bak*
+*.corrupt*

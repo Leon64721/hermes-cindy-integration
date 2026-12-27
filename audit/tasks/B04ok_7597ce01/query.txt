@@ -1,0 +1,2 @@
+Prueba sintetica de integracion. Devuelve el JSON pedido. [MOCK:ECHO]
+Responde SOLO con un objeto JSON con las claves: summary, ok

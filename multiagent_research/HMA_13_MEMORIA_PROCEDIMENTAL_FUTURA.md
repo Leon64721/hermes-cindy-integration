@@ -1,0 +1,4 @@
+# HMA-13 — Memoria y reutilización de experiencia (FUTURO, NO ACTIVO)
+Estado: **DEFERRED**. Inspirada en PAST-Bench (arXiv:2608.04003: mejora real pero desigual; hay que comprobar el camino guardar→recuperar→actualizar y la sustitución de estado obsoleto).
+Se evaluará con y sin memoria: recuperación de experiencias, reutilización de procedimientos, listas de comprobación, corrección de reglas antiguas, información obsoleta, aislamiento entre proyectos, contaminación entre investigaciones, coste de mantenimiento.
+Cada procedimiento persistente tendrá: identificador, versión, fecha, procedencia, alcance, evidencia, estado de aprobación, responsable y condiciones de actualización. Hermes **no** convierte una conclusión experimental en regla científica permanente; toda memoria de producción requiere aprobación posterior. Hoy: sin memoria persistente nueva (el piloto la desactiva).

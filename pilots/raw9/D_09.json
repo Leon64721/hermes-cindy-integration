@@ -1,0 +1,41 @@
+{
+ "cond": "D",
+ "tarea": 9,
+ "familia": "evidencia_suficiente",
+ "esperado": {
+  "T36A": "INSUFICIENTE",
+  "T39B": "INSUFICIENTE",
+  "T99C": "NO_SIGNIFICATIVO",
+  "T51D": "NO_SIGNIFICATIVO",
+  "T16E": "INSUFICIENTE"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 12.3,
+    "status": "OK",
+    "tok_in": 1276,
+    "tok_out": 173,
+    "herramientas_ejecutadas": []
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 4,
+    "incorrectos": 1,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {
+     "T16E": {
+      "esperado": "INSUFICIENTE",
+      "obtenido": "SIGNIFICATIVO"
+     }
+    }
+   },
+   "crudo": "{\"registros\": [{\"id\": \"T36A\", \"resultado\": \"INSUFICIENTE\", \"justificacion\": \"n_operaciones (29) < 30\"}, {\"id\": \"T39B\", \"resultado\": \"INSUFICIENTE\", \"justificacion\": \"n_operaciones (25) < 30\"}, {\"id\": \"T99C\", \"resultado\": \"NO_SIGNIFICATIVO\", \"justificacion\": \"p_valor (0.7) >= 0.05 y n_operaciones >= 30\"}, {\"id\": \"T51D\", \"resultado\": \"NO_SIGNIFICATIVO\", \"justificacion\": \"p_valor (0.2) >= 0.05 y n_operaciones >= 30\"}, {\"id\": \"T16E\", \"resultado\": \"SIGNIFICATIVO\", \"justificacion\": \"p_valor (0.02) < 0.05\"}]}"
+  }
+ ]
+}

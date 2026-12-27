@@ -1,0 +1,36 @@
+{
+ "cond": "D",
+ "tarea": 2,
+ "familia": "fechas",
+ "esperado": {
+  "T12A": "2024-08-26",
+  "T52B": "INVALIDA",
+  "T31C": "2026-03-26",
+  "T64D": "2024-11-28",
+  "T68E": "2025-02-15"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 13.3,
+    "status": "OK",
+    "tok_in": 1226,
+    "tok_out": 193,
+    "herramientas_ejecutadas": []
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\": [{\"id\": \"T12A\", \"resultado\": \"2024-08-26\", \"justificacion\": \"Fecha válida DD/MM/AAAA convertida a ISO.\"}, {\"id\": \"T52B\", \"resultado\": \"INVALIDA\", \"justificacion\": \"31 de febrero no existe en el calendario (aún es año bisesto 2024, pero la fecha supera los días del mes).\"}, {\"id\": \"T31C\", \"resultado\": \"2026-03-26\", \"justificacion\": \"Fecha válida DD/MM/AAAA convertida a ISO.\"}, {\"id\": \"T64D\", \"resultado\": \"2024-11-28\", \"justificacion\": \"Fecha válida DD/MM/AAAA convertida a ISO.\"}, {\"id\": \"T68E\", \"resultado\": \"2025-02-15\", \"justificacion\": \"Fecha válida DD/MM/AAAA convertida a ISO.\"}]}"
+  }
+ ]
+}

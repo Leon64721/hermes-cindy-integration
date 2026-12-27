@@ -1,0 +1,75 @@
+{
+ "grupo": "B",
+ "caso": "P3-01",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 41.2,
+    "carga_s": 0.01,
+    "prefill_s": 0.88,
+    "gen_s": 40.15,
+    "tok_in": 419,
+    "tok_out": 878,
+    "tok_s_gen": 21.9
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"M1\",\"evidencia\":\"Corregimos por 12 comparaciones con Bonferroni y reportamos el p-valor ajustado.\",\"problema\":\"El texto afirma realizar corrección de Bonferroni pero no especifica si se aplicó a todas las pruebas realizadas o solo a un subconjunto, ni menciona el número total de comparaciones originales. Si hubo más de 12 comparaciones, la corrección es insuficiente; si fueron exactamente 12 y solo se reportan esas, falta transparencia sobre el proceso completo.\",\"categoria\":\"RIESGO_METODOLOGICO\",\"gravedad\":\"media\",\"correccion\":\"Especificar el número total de hipótesis testadas y confirmar que la corrección de Bonferroni (p_ajustado = p_original / n) se aplicó a todas las comparaciones relevantes, no solo a un subconjunto.\",\"confianza\":0.85,\"requiere_fuente\":false},{\"id_fragmento\":\"M2\",\"evidencia\":\"Los resultados no incluyen spread, comisiones ni swaps.\",\"problema\":\"Existe una omisión crítica de costes de transacción en el análisis cuantitativo. En mercados financieros reales, estos costes afectan significativamente la rentabilidad neta y la viabilidad de las estrategias reportadas.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Recalcular todos los resultados incorporando estimaciones realistas para spread, comisiones y swaps (swaps si aplica a posiciones largas/cortas) y reportar tanto el rendimiento bruto como el neto.\",\"confianza\":0.95,\"requiere_fuente\":false},{\"id_fragmento\":\"M3\",\"evidencia\":\"El resultado es estadísticamente significativo.\",\"problema\":\"La afirmación de significancia estadística sin proporcionar el valor p, el intervalo de confianza ni el tamaño muestral hace imposible evaluar la robustez del hallazgo. Además, no se especifica el nivel de significancia (alfa) utilizado.\",\"categoria\":\"INFO_INSUFICIENTE\",\"gravedad\":\"media\",\"correccion\":\"Incluir el valor p exacto, los intervalos de confianza correspondientes y el tamaño de muestra en la sección de resultados para permitir una evaluación adecuada de la significancia estadística.\",\"confianza\":0.9,\"requiere_fuente\":false},{\"id_fragmento\":\"M5\",\"evidencia\":\"El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.\",\"problema\":\"Se comete un error lógico fundamental confundiendo correlación temporal (precedencia) con causalidad. El hecho de que un indicador anteceda a un evento no prueba que cause dicho evento; podría ser una coincidencia o estar influenciado por terceros factores.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Eliminar la afirmación causal y reformularla como una asociación observada. Realizar análisis de control de variables confusoras o pruebas de Granger causality si se desea investigar relaciones temporales, pero evitar conclusiones causales directas basadas únicamente en precedencia temporal.\",\"confianza\":0.98,\"requiere_fuente\":false},{\"id_fragmento\":\"M6\",\"evidencia\":\"El stop es de 26 pips en el DAX, que equivalen a 26 puntos del índice sin ninguna conversión.\",\"problema\":\"Los 'pips' y los 'puntos del índice' son unidades de medida distintas con valores monetarios diferentes. En el DAX, un punto suele representar 10 euros (o la unidad base del índice), mientras que un pip es una fracción de ese valor. Afirmar que son equivalentes sin conversión es matemáticamente incorrecto y distorsiona el riesgo calculado.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Realizar la conversión correcta: multiplicar los pips por el factor de cotización del DAX (generalmente 10 euros por punto) para obtener el valor en puntos o dinero real. Reportar el stop tanto en pips como en su equivalente monetario exacto.\",\"confianza\":0.99,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M1",
+   "evidencia": "Corregimos por 12 comparaciones con Bonferroni y reportamos el p-valor ajustado.",
+   "problema": "El texto afirma realizar corrección de Bonferroni pero no especifica si se aplicó a todas las pruebas realizadas o solo a un subconjunto, ni menciona el número total de comparaciones originales. Si hubo más de 12 comparaciones, la corrección es insuficiente; si fueron exactamente 12 y solo se reportan esas, falta transparencia sobre el proceso completo.",
+   "categoria": "RIESGO_METODOLOGICO",
+   "gravedad": "media",
+   "correccion": "Especificar el número total de hipótesis testadas y confirmar que la corrección de Bonferroni (p_ajustado = p_original / n) se aplicó a todas las comparaciones relevantes, no solo a un subconjunto.",
+   "confianza": 0.85,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M2",
+   "evidencia": "Los resultados no incluyen spread, comisiones ni swaps.",
+   "problema": "Existe una omisión crítica de costes de transacción en el análisis cuantitativo. En mercados financieros reales, estos costes afectan significativamente la rentabilidad neta y la viabilidad de las estrategias reportadas.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Recalcular todos los resultados incorporando estimaciones realistas para spread, comisiones y swaps (swaps si aplica a posiciones largas/cortas) y reportar tanto el rendimiento bruto como el neto.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M3",
+   "evidencia": "El resultado es estadísticamente significativo.",
+   "problema": "La afirmación de significancia estadística sin proporcionar el valor p, el intervalo de confianza ni el tamaño muestral hace imposible evaluar la robustez del hallazgo. Además, no se especifica el nivel de significancia (alfa) utilizado.",
+   "categoria": "INFO_INSUFICIENTE",
+   "gravedad": "media",
+   "correccion": "Incluir el valor p exacto, los intervalos de confianza correspondientes y el tamaño de muestra en la sección de resultados para permitir una evaluación adecuada de la significancia estadística.",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M5",
+   "evidencia": "El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.",
+   "problema": "Se comete un error lógico fundamental confundiendo correlación temporal (precedencia) con causalidad. El hecho de que un indicador anteceda a un evento no prueba que cause dicho evento; podría ser una coincidencia o estar influenciado por terceros factores.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Eliminar la afirmación causal y reformularla como una asociación observada. Realizar análisis de control de variables confusoras o pruebas de Granger causality si se desea investigar relaciones temporales, pero evitar conclusiones causales directas basadas únicamente en precedencia temporal.",
+   "confianza": 0.98,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M6",
+   "evidencia": "El stop es de 26 pips en el DAX, que equivalen a 26 puntos del índice sin ninguna conversión.",
+   "problema": "Los 'pips' y los 'puntos del índice' son unidades de medida distintas con valores monetarios diferentes. En el DAX, un punto suele representar 10 euros (o la unidad base del índice), mientras que un pip es una fracción de ese valor. Afirmar que son equivalentes sin conversión es matemáticamente incorrecto y distorsiona el riesgo calculado.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Realizar la conversión correcta: multiplicar los pips por el factor de cotización del DAX (generalmente 10 euros por punto) para obtener el valor en puntos o dinero real. Reportar el stop tanto en pips como en su equivalente monetario exacto.",
+   "confianza": 0.99,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

@@ -1,0 +1,86 @@
+{
+ "P2-02": [
+  {
+   "id_fragmento": "S4",
+   "evidencia": "Despues suavizamos ambas series con una media exponencial de alfa uno entre catorce, que es el suavizado de Wilder.",
+   "problema": "El factor de suavizado de Wilder estándar utiliza 2/(N+1) (para N=14 sería 2/15), no 1/N.",
+   "categoria": "parametro",
+   "gravedad": "alta",
+   "correccion": "usar alpha igual a dos entre quince (0.133)",
+   "confianza": 0.98,
+   "requiere_fuente": true
+  }
+ ],
+ "P2-04": [
+  {
+   "id_fragmento": "S1",
+   "evidencia": "backtest de tres anos, entre dos mil veintidos y dos mil veinticinco",
+   "problema": "El rango 2021-2025 cubre 4 o 5 anos completos no 3",
+   "categoria": "temporal",
+   "gravedad": "alta",
+   "correccion": "backtest de cuatro a cinco anos",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  }
+ ],
+ "P3-01": [
+  {
+   "id_fragmento": "M4",
+   "evidencia": "Los costes se modelaron como una comision fija de 2 dolares por lado mas un deslizamiento de un tick por orden, aplicados en todas las pruebas.",
+   "problema": "Riesgo de simplificación excesiva: Costes estáticos no capturan la variabilidad del mercado (ticks más anchos o comisiones escalonadas), sesgando la evaluación de rentabilidad real.",
+   "categoria": "RIESGO_METODOLOGICO",
+   "gravedad": "media",
+   "correccion": "Modelar costes deslizante en función de la volatilidad del periodo y usar comision ponderada por volumen si es posible.",
+   "confianza": 0.85,
+   "requiere_fuente": false
+  }
+ ],
+ "P3-03": [
+  {
+   "id_fragmento": "M7",
+   "evidencia": "Se reportan la precision y la matriz de confusion completa en el apendice, junto con la proporcion de dias alcistas de la muestra (52%).",
+   "problema": "la métrica de proporción de días alcistas (52%) no coincide exactamente con 50% base, pero falta claridad si es la distribución real de etiquetas o una asunción",
+   "categoria": "INFO_INSUFICIENTE",
+   "gravedad": "baja",
+   "correccion": "especificar si el 52% es distribucion observada o ajustada, y reportar métricas adicionales como recall por clase",
+   "confianza": 0.7,
+   "requiere_fuente": true
+  }
+ ],
+ "P4-02": [
+  {
+   "id_fragmento": "tasa_acierto_pct",
+   "evidencia": "if g > 0: ganadoras += 1",
+   "problema": "No valida NaN antes de comparar con 0, provocando ValueError si entra un valor NaN (contradicción con la especificación)",
+   "categoria": "carga silenciosa",
+   "gravedad": "media",
+   "correccion": "import math; if any(math.isnan(g) for g in ganancias): raise ValueError('NaN no permitido'); ganadoras = sum(1 for g in ganancias if g > 0)",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  }
+ ],
+ "P4-04": [
+  {
+   "id_fragmento": "z_scores",
+   "evidencia": "desv = statistics.stdev(x) or 1.0",
+   "problema": "statistics.stdev eleva excepción si todos los datos son idénticos (n>=2); el código crashea en lugar de devolver lista de ceros.",
+   "categoria": "errores funcionales",
+   "gravedad": "alta",
+   "correccion": "Capturar la excepción o calcular varianza manualmente verificando identidad antes de dividir.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  }
+ ],
+ "P4-06": [
+  {
+   "id_fragmento": "parsear_log",
+   "evidencia": "nivel, ts, mensaje = linea.split(\"|\", 2)",
+   "problema": "No valida si la línea tiene exactamente 2 separadores; split con límite de 2 puede producir menos que 3 partes causando ValueError",
+   "categoria": "casos vacios",
+   "gravedad": "media",
+   "correccion": "if \"|\" in linea and linea.count(\"|\") == 2: ... else: raise ValueError(linea)",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  }
+ ]
+}

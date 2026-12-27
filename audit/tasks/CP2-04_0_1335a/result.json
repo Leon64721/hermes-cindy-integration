@@ -1,0 +1,66 @@
+{
+ "task_id": "CP2-04_0_1335a",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "S2",
+    "evidencia": "El backtest va de 2010 a 2019, es decir 12 años de datos.",
+    "problema": "Cálculo incorrecto del periodo: 2010-2019 son 10 años, no 12",
+    "categoria": "numerico",
+    "gravedad": "media",
+    "correccion": "Debe indicar 10 años o corregir el cálculo del periodo",
+    "confianza": 0.85,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "S3",
+    "evidencia": "Hubo 264 operaciones, de las cuales 143 ganadoras, un 68,2 por ciento de acierto.",
+    "problema": "Porcentaje calculado incorrectamente: 143/264 = 54,17%, no 68,2%",
+    "categoria": "porcentaje",
+    "gravedad": "alta",
+    "correccion": "El porcentaje correcto es 54,17% o debe ajustarse el número de ganadoras a ~180 para obtener 68,2%",
+    "confianza": 0.92,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "S8",
+    "evidencia": "Por eso la descartamos, porque sí superó la prueba fuera de muestra.",
+    "problema": "Contradicción lógica: descarta algo por haber superado el criterio (afirmación que debería llevar a aceptar)",
+    "categoria": "negacion",
+    "gravedad": "alta",
+    "correccion": "Debería decir 'la aceptamos' o 'no la descartamos' si superó la prueba, o invertir la afirmación de superación",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 360,
+  "malformed_lines": 0,
+  "session_id": "local-205c9b783e5f9a1f56d32591aee89a1d82db682a15b0b2033c3c086e22e7030a",
+  "tokens": {
+   "input": 1480,
+   "output": 985,
+   "total": 2465,
+   "cache_read": 990,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 47113,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 48.705,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

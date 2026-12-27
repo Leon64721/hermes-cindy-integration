@@ -1,0 +1,61 @@
+{
+ "task_id": "B09D0_0_1f9f",
+ "status": "OK",
+ "findings": {
+  "registros": [
+   {
+    "id": "T29A",
+    "resultado": "REVISAR",
+    "justificacion": "Pais XR requiere revisión independientemente del importe"
+   },
+   {
+    "id": "T11B",
+    "resultado": "ALTO",
+    "justificacion": "Pais ES y importe 2600 es >= 1000"
+   },
+   {
+    "id": "T13C",
+    "resultado": "MEDIO",
+    "justificacion": "Pais MX y importe 572 es >= 100"
+   },
+   {
+    "id": "T22D",
+    "resultado": "REVISAR",
+    "justificacion": "Pais XR requiere revisión independientemente del importe"
+   },
+   {
+    "id": "T47E",
+    "resultado": "REVISAR",
+    "justificacion": "Pais XR requiere revisión independientemente del importe"
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 149,
+  "malformed_lines": 0,
+  "session_id": "local-009cdbb836d62bc3bc0d142844dd04f61590150d0049a62cba3479689d16b169",
+  "tokens": {
+   "input": 1258,
+   "output": 152,
+   "total": 1410,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 11318,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 15.107,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

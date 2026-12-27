@@ -1,0 +1,2 @@
+Prueba sintetica B08. [MOCK:ECHO]
+Responde SOLO con un objeto JSON con las claves: summary, ok

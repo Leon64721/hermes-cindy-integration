@@ -1,0 +1,7 @@
+# HMA-12 — Separación de autoridad (diseño; estado: DISEÑO)
+**Cindy:** dirección, usuario, prioridades, autorizaciones, aceptación, presupuestos y accesos. **Hermes:** solo ejecuta un *contrato de misión* y devuelve un informe.
+**Contrato de misión** (JSON creado por Cindy): `mission_id`, `owner=Cindy`, objetivo, datos entregados (únicos), roles permitidos, modelo/endpoint (loopback), límites (`max_concurrent_children=1`, `max_spawn_depth=1`, `oneshot_max_children`, nº de peticiones ≤N, tiempo ≤T), criterios de aceptación, esquema de salida, condición de fin, cancelación (`taskkill` del árbol por el adaptador).
+**Reglas técnicas que ya hacen cumplir esto:** el hijo no puede ampliar herramientas (hereda y se le retiran bloqueadas), no delega (hoja), no pide al usuario (`clarify` bloqueada), no escribe memoria compartida; `config.yaml` del perfil lo controla Cindy, no Hermes; modelos y endpoints solo desde `ALLOWED_MODELS`/`LOCAL_BASE_URLS` del adaptador.
+**Antibucle Cindy→Hermes→Cindy→Hermes:** una misión = una invocación; Hermes no puede invocar a Cindy (sin herramientas de mensajería, `send_message` bloqueada, variable de profundidad `DEPTH_ENV=1` del adaptador para rechazar reentrada); cualquier nueva misión la inicia solo Cindy con presupuesto nuevo.
+**Aprobación final:** Hermes nunca da por definitiva una conclusión científica; Cindy contrasta con el original y Python.
+**Huecos:** el tope de peticiones y la memoria por agente no están cubiertos por ajustes de Hermes (ver HMA_06); permisos mínimos efectivos demostrados solo en MOCK.

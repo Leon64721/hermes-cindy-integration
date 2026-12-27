@@ -1,0 +1,37 @@
+Eres revisor de codigo Python de un laboratorio de estadistica y trading. NO ejecutes nada. Revisa cada funcion y detecta errores funcionales: indices, desplazamientos temporales (look-ahead), comparaciones, valores predeterminados, inicializacion, unidades, redondeo, estadistica, interpretacion de resultados de una API, casos vacios y errores silenciosos. Usa como id_fragmento el NOMBRE de la funcion con el problema. Reporta SOLO funciones cuyo comportamiento VIOLA su especificacion; las sugerencias opcionales de robustez, estilo o rendimiento NO son defectos y no deben reportarse.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+ESPECIFICACION:
+Contexto de la API del broker (documentacion): la cotizacion es un dict {"simbolo", "bid", "ask", "tiempo"} donde 'tiempo' son MILISEGUNDOS desde 1970-01-01 UTC. La info del simbolo es un dict {"point", "digits", "spread"} donde 'point' es el tamano de un punto en unidades de precio (p. ej. 0.00001) y 'spread' es el spread expresado en PUNTOS (no en unidades de precio).
+spread_en_precio(info): devuelve el spread en unidades de precio.
+fecha_cotizacion(cotizacion): devuelve el datetime con zona UTC correspondiente a cotizacion['tiempo'].
+punto_medio(cotizacion): (bid + ask) / 2. Se asume bid <= ask.
+contar_palabras(texto): numero de palabras, separadas por cualquier cantidad de espacios en blanco (espacios, tabuladores, saltos de linea). Texto vacio o solo blancos -> 0.
+extraer_numeros(texto): lista de floats con todos los numeros enteros o decimales (con punto) que aparecen en el texto, en orden, incluyendo el signo menos de los negativos (p. ej. '-3.5' -> -3.5).
+
+CODIGO:
+import re
+from datetime import datetime, timezone
+
+
+def spread_en_precio(info):
+    return info["spread"]
+
+
+def fecha_cotizacion(cotizacion):
+    return datetime.fromtimestamp(cotizacion["tiempo"], tz=timezone.utc)
+
+
+def punto_medio(cotizacion):
+    return (cotizacion["bid"] + cotizacion["ask"]) / 2
+
+
+def contar_palabras(texto):
+    return len(texto.split())
+
+
+def extraer_numeros(texto):
+    return [float(m) for m in re.findall(r"\d+\.?\d*", texto)]
+
+Responde SOLO con un objeto JSON con las claves: hallazgos

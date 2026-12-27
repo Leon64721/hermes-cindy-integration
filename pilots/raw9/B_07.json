@@ -1,0 +1,40 @@
+{
+ "cond": "B",
+ "tarea": 7,
+ "familia": "fechas",
+ "esperado": {
+  "T72A": "2025-09-26",
+  "T67B": "2025-11-17",
+  "T61C": "2026-01-23",
+  "T62D": "2026-08-04",
+  "T96E": "2026-10-13"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 8.6,
+    "ttft_s": 0.64,
+    "tok_in": 222,
+    "tok_out": 162
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 4,
+    "incorrectos": 1,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {
+     "T62D": {
+      "esperado": "2026-08-04",
+      "obtenido": "INVALIDA"
+     }
+    }
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T72A\",\"resultado\":\"2025-09-26\",\"justificacion\":\"Formato ISO ya correcto.\"},{\"id\":\"T67B\",\"resultado\":\"2025-11-17\",\"justificacion\":\"Formato ISO ya correcto.\"},{\"id\":\"T61C\",\"resultado\":\"2026-01-23\",\"justificacion\":\"Convertido de formato texto a ISO.\"},{\"id\":\"T62D\",\"resultado\":\"INVALIDA\",\"justificacion\":\"El día 04 no existe en agosto (tiene 31 días).\"},{\"id\":\"T96E\",\"resultado\":\"2026-10-13\",\"justificacion\":\"Convertido de formato texto a ISO.\"}]}"
+  }
+ ]
+}

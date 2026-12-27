@@ -1,0 +1,59 @@
+{
+ "grupo": "C",
+ "caso": "P3-06",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 87.4,
+    "tokens": {
+     "input": 1519,
+     "output": 1746,
+     "total": 3265,
+     "cache_read": 0,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"M2\", \"evidencia\": \"por tanto, las busquedas causan las caidas.\", \"problema\": \"inferir causalidad de una correlación (r=0.35) sin evidencia experimental o controlada.\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Evitar concluir causalidad a partir de solo correlación; requerir diseño experimental o análisis de causalidad (causal discovery).\", \"confianza\": 0.98, \"requiere_fuente\": false}, {\"id_fragmento\": \"M4\", \"evidencia\": \"Se aplico un filtro para eliminar valores atipicos.\", \"problema\": \"no se especifica criterio de detección ni justificación, lo que permite sospecha de manipulación de datos o sesgo de selección.\", \"categoria\": \"RIESGO_METODOLOGICO\", \"gravedad\": \"media\", \"correccion\": \"Documentar el método usado (ej. IQR, 3 sigma) y justificar la eliminación con criterios a priori.\", \"confianza\": 0.95, \"requiere_fuente\": false}, {\"id_fragmento\": \"M5\", \"evidencia\": \"El intervalo de confianza al 95% del Sharpe es [0,2; 1,4], por lo que no se puede descartar que el Sharpe real sea cero.\", \"problema\": \"si el IC es [0.2; 1.4] y no incluye 0, la conclusión 'no se puede descartar' es estadísticamente incorrecta (el valor nulo está fuera).\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"media\", \"correccion\": \"Revisar el cálculo del intervalo y alinear la interpretación: si 0 está fuera del IC, sí se rechaza la hipótesis nula.\", \"confianza\": 0.92, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M2",
+   "evidencia": "por tanto, las busquedas causan las caidas.",
+   "problema": "inferir causalidad de una correlación (r=0.35) sin evidencia experimental o controlada.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Evitar concluir causalidad a partir de solo correlación; requerir diseño experimental o análisis de causalidad (causal discovery).",
+   "confianza": 0.98,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M4",
+   "evidencia": "Se aplico un filtro para eliminar valores atipicos.",
+   "problema": "no se especifica criterio de detección ni justificación, lo que permite sospecha de manipulación de datos o sesgo de selección.",
+   "categoria": "RIESGO_METODOLOGICO",
+   "gravedad": "media",
+   "correccion": "Documentar el método usado (ej. IQR, 3 sigma) y justificar la eliminación con criterios a priori.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M5",
+   "evidencia": "El intervalo de confianza al 95% del Sharpe es [0,2; 1,4], por lo que no se puede descartar que el Sharpe real sea cero.",
+   "problema": "si el IC es [0.2; 1.4] y no incluye 0, la conclusión 'no se puede descartar' es estadísticamente incorrecta (el valor nulo está fuera).",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "media",
+   "correccion": "Revisar el cálculo del intervalo y alinear la interpretación: si 0 está fuera del IC, sí se rechaza la hipótesis nula.",
+   "confianza": 0.92,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

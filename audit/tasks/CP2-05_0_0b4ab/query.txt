@@ -1,0 +1,12 @@
+Eres revisor de transcripciones de videos tecnicos de trading cuantitativo (el texto proviene de subtitulos automaticos). Revisa cada fragmento y detecta errores numericos, porcentajes incorrectos, nombres tecnicos mal transcritos, confusion entre indicadores, negaciones omitidas o invertidas, referencias temporales contradictorias, parametros que cambian respecto a lo dicho antes y datos ambiguos. Categorias permitidas: numerico, porcentaje, termino, indicador, negacion, temporal, parametro, ambiguo.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+S1: Hoy hablamos de sesgo de anticipacion al construir senales con pandas.
+S2: Si calculas la media movil con el cierre de hoy y operas al cierre de hoy, estas usando informacion que solo conoces al final de la sesion.
+S3: La solucion habitual es desplazar la senal una barra con shift de uno, para operar en la apertura siguiente.
+S4: Ojo, con shift de menos uno la serie se mueve hacia atras y entonces no se filtra informacion futura.
+S5: Y eso mismo pasa con el otro caso, ya sabeis, el que comentamos antes, pero a la inversa.
+S6: Para verificarlo, recortamos los datos hasta una fecha y comprobamos que la senal de esa fecha no cambia.
+S7: En nuestro ejemplo, quitar el sesgo bajo el rendimiento anual de veinte por ciento a doce, una caida del sesenta por ciento.
+Responde SOLO con un objeto JSON con las claves: hallazgos

@@ -1,0 +1,598 @@
+{
+ "grupo": "C",
+ "respuestas": {
+  "P2-01": [
+   {
+    "id_fragmento": "/S2/",
+    "evidencia": "El backtest va de 2013 a 2019, es decir 6 años de datos.",
+    "problema": "La cuenta incluye ambos extremos: 2013, 2014, 2015, 2016, 2017, 2018, 2019 = 7 años",
+    "categoria": "numerico",
+    "gravedad": "media",
+    "correccion": "de 2013 a 2019 son 7 años, no 6",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "/S4/",
+    "evidencia": "El ratio de Charpe fue de 1,12 y el drowdown máximo del 20 por ciento.",
+    "problema": "Errores ortográficos en terminos tecnicos: 'Charpe' debe ser 'Sharpe', 'drowdown' debe ser 'drawdown'",
+    "categoria": "termino",
+    "gravedad": "media",
+    "correccion": "ratio de Sharpe fue de 1,12 y el drawdown máximo del 20 por ciento",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "/S4/",
+    "evidencia": "El ratio de Charpe fue de 1,12 y el drowdown máximo del 20 por ciento.",
+    "problema": "Ratio Sharpe de 1,12 junto a drawdown del 20% son valores inusuales pero técnicamente plausibles; verificar contexto original",
+    "categoria": "parametro",
+    "gravedad": "baja",
+    "correccion": "Verificar fuente original para confirmar valores exactos",
+    "confianza": 0.7,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "/S6/",
+    "evidencia": "Esto garantiza rentabilidad futura, solo describe el pasado.",
+    "problema": "Contradicción lógica: primero afirma garantía de rentabilidad futura, luego dice que solo describe el pasado",
+    "categoria": "negacion",
+    "gravedad": "alta",
+    "correccion": "Eliminar la contradicción o especificar correctamente qué tipo de afirmación es",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "/S7/",
+    "evidencia": "Recordemos que el RSI resta dos medias móviles exponenciales.",
+    "problema": "Definición errónea del RSI: este indicador no se calcula restando medias móviles exponenciales (confusión con MACD o similar)",
+    "categoria": "indicador",
+    "gravedad": "media",
+    "correccion": "El RSI mide la relación entre ganancias y pérdidas, no resta medias móviles",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "/S9/",
+    "evidencia": "Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo.",
+    "problema": "Información ambigua sin especificar moneda ni unidad de medida; expresión incierta ('como', 'no estoy seguro')",
+    "categoria": "ambiguo",
+    "gravedad": "baja",
+    "correccion": "Especificar monto exacto y monida: X en USD (o la divisa aplicable)",
+    "confianza": 0.85,
+    "requiere_fuente": true
+   }
+  ],
+  "P2-02": [
+   {
+    "id_fragmento": "S2",
+    "evidencia": "El backtest va de 2018 a 2012, es decir 6 años de datos.",
+    "problema": "Rango temporal inconsistente: 2018 a 2012 no sigue orden cronológico lógico",
+    "categoria": "temporal",
+    "gravedad": "alta",
+    "correccion": "El backtest va de 2012 a 2018, es decir 6 años de datos.",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "S4",
+    "evidencia": "el draw down máximo máximo del 23 por ciento.",
+    "problema": "Repetición errónea del término 'máximo' dos veces consecutivas",
+    "categoria": "termino",
+    "gravedad": "baja",
+    "correccion": "draw down máximo del 23 por ciento.",
+    "confianza": 0.99,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S4",
+    "evidencia": "El ratio de Sharpe-ratio de Sharp fue de 0,69",
+    "problema": "Redundancia: 'Sharpe-ratio de Sharp' repite el nombre innecesariamente",
+    "categoria": "termino",
+    "gravedad": "media",
+    "correccion": "El ratio de Sharpe fue de 0,69.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S8",
+    "evidencia": "Por eso la descartamos, porque no superó la prueba fuera de muestra.",
+    "problema": "Referencia ambigua: no queda claro qué estrategia específica se descarta tras las múltiples mencionadas (RSI 14, RSI 5)",
+    "categoria": "ambiguo",
+    "gravedad": "media",
+    "correccion": "Por eso la descartamos (la de RSI), porque no superó la prueba fuera de muestra.",
+    "confianza": 0.75,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "S9",
+    "evidencia": "Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo.",
+    "problema": "Valor numérico incierto: el speaker expresa duda explícita sobre el dato",
+    "categoria": "parametro",
+    "gravedad": "media",
+    "correccion": "Documentar como valor aproximado entre 18 y 20 puntos base (o verificar con fuente primaria).",
+    "confianza": 0.85,
+    "requiere_fuente": true
+   }
+  ],
+  "P2-03": [
+   {
+    "id_fragmento": "S2",
+    "evidencia": "El backtest va de 2024 a 2014, es decir 10 años de datos.",
+    "problema": "La fecha inicial y final están invertidas; de 2024 a 2014 sería 1 año si fuera cronológico, no 10",
+    "categoria": "temporal",
+    "gravedad": "media",
+    "correccion": "Debería ser 'va de 2014 a 2024' para dar 10 años",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S3",
+    "evidencia": "Hubo 235 operaciones, de las cuales 111 ganadoras, un 76,2 por ciento de acierto.",
+    "problema": "Cálculo erróneo: 111/235 = 47.2%, no 76.2%",
+    "categoria": "numérico",
+    "gravedad": "alta",
+    "correccion": "El porcentaje correcto es 47.2% o el número de ganadoras está mal reportado",
+    "confianza": 0.98,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "S7",
+    "evidencia": "Recordemos que el RSI resta dos medias móviles exponenciales.",
+    "problema": "Descripción incorrecta del RSI; no resta medias móviles, es un oscilador basado en ganancia/pérdida relativa. Quien describe una MACD",
+    "categoria": "indicador",
+    "gravedad": "media",
+    "correccion": "El RSI mide la velocidad del cambio de precios, no es resta de medias móviles",
+    "confianza": 0.99,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S6",
+    "evidencia": "Esto garantiza rentabilidad futura, solo describe el pasado.",
+    "problema": "Contradicción interna en el mismo fragmento: primero afirma garantía de futuro, luego dice solo describe pasado",
+    "categoria": "negación",
+    "gravedad": "baja",
+    "correccion": "Eliminar contradicción o aclarar que es un error retórico común",
+    "confianza": 0.92,
+    "requiere_fuente": false
+   }
+  ],
+  "P2-04": [
+   {
+    "id_fragmento": "S2",
+    "evidencia": "El backtest va de 2010 a 2019, es decir 12 años de datos.",
+    "problema": "Cálculo incorrecto del periodo: 2010-2019 son 10 años, no 12",
+    "categoria": "numerico",
+    "gravedad": "media",
+    "correccion": "Debe indicar 10 años o corregir el cálculo del periodo",
+    "confianza": 0.85,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "S3",
+    "evidencia": "Hubo 264 operaciones, de las cuales 143 ganadoras, un 68,2 por ciento de acierto.",
+    "problema": "Porcentaje calculado incorrectamente: 143/264 = 54,17%, no 68,2%",
+    "categoria": "porcentaje",
+    "gravedad": "alta",
+    "correccion": "El porcentaje correcto es 54,17% o debe ajustarse el número de ganadoras a ~180 para obtener 68,2%",
+    "confianza": 0.92,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "S8",
+    "evidencia": "Por eso la descartamos, porque sí superó la prueba fuera de muestra.",
+    "problema": "Contradicción lógica: descarta algo por haber superado el criterio (afirmación que debería llevar a aceptar)",
+    "categoria": "negacion",
+    "gravedad": "alta",
+    "correccion": "Debería decir 'la aceptamos' o 'no la descartamos' si superó la prueba, o invertir la afirmación de superación",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   }
+  ],
+  "P2-05": [
+   {
+    "id_fragmento": "S2",
+    "evidencia": "va de 2019 a 2012",
+    "problema": "Orden cronológico inválido en el rango de fechas.",
+    "categoria": "temporal",
+    "gravedad": "media",
+    "correccion": "de 2012 a 2019",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S8",
+    "evidencia": "descartamos, porque sí superó la prueba fuera de muestra",
+    "problema": "Causalidad invertida en contexto de trading (no se descarta una estrategia por superar OOS).",
+    "categoria": "negacion",
+    "gravedad": "alta",
+    "correccion": "Mantener o revisar la decisión: ¿Se descartó a pesar de pasar, o el texto debería decir 'mantenemos' / 'adoptamos'?",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   }
+  ],
+  "P2-06": [],
+  "P3-01": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Los resultados no incluyen spread, comisiones ni swaps.",
+    "problema": "Las métricas de rendimiento presentadas omiten costes de transacción inevitables, invalidando su aplicabilidad para estrategias reales (backtest vs trading real).",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Calcular y reportar retornos netos ajustados por fricción del mercado.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "El resultado es estadísticamente significativo.",
+    "problema": "Requiere evidencia cuantitativa (p-valor, intervalo de confianza) para sustentar la afirmación, actual no proporcionada; asume significancia sin datos subyacentes.",
+    "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+    "gravedad": "media",
+    "correccion": "Incluir estadísticas del test utilizado (t-stat, p-valores exactos).",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "el indicador causa los rallies.",
+    "problema": "Inferencia de causalidad basada únicamente en precedencia temporal (post hoc ergo propter hoc), sin pruebas de causalidad estadística (Granger, etc.).",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Realizar tests formales de causalidad o demostrar control de variables confusoras.",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M6",
+    "evidencia": "que equivalen a 26 puntos del índice sin ninguna conversión.",
+    "problema": "Conversión implícita incorrecta entre unidades (pips vs puntos) de un activo subyacente, ignorando el tick size o el contrato específico del broker.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "media",
+    "correccion": "Verificar las especificaciones contractuales del índice DAX (tick size, conversión a moneda base) para la gestión de riesgo.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-02": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Optimizamos 12 parámetros con solo 46 operaciones.",
+    "problema": "Número de parámetros optimizados (12) representa más del 25% de las muestras totales (46), riesgo extremo de sobreajuste",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Reducir número de parámetros a optimizar o aumentar tamaño muestral para validación externa",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "Ajustamos los parámetros sobre 2017-2021, que es también nuestro período de evaluación final.",
+    "problema": "Sobreajuste confirmado: se ajustan parámetros usando exactamente el mismo periodo para validar (data contamination)",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Usar período distinto para validación o separar entrenamiento/prueba en subperíodos no superpuestos",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Con una sola prueba en EURUSD concluimos que la estrategia funciona en cualquier mercado.",
+    "problema": "Generalización de resultados desde un solo par/divisa a todos los mercados sin validación cruzada de instrumentos",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "media",
+    "correccion": "Prueba en múltiples pares de divisas antes de generalizar conclusiones",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M7",
+    "evidencia": "Normalizamos los precios con la media y la desviación estándar de todo el período 2012-2021, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017.",
+    "problema": "Fuga de datos por normalización usando información del periodo completo antes de división train/test",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "media",
+    "correccion": "Normalizar por separado para cada conjunto (entrenamiento/prueba) sin usar estadísticas del futuro",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-03": [],
+  "P3-04": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Probamos 2000 combinaciones de parámetros y reportamos la de mejor Sharpe (2.1) sin ninguna corrección.",
+    "problema": "Selección de modelo sin corrección por múltiples pruebas, sesgo de sobreajuste extremo",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Reportar todos los resultados o aplicar corrección FDR/Bonferroni al conjunto completo de pruebas",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "Ajustamos los parámetros sobre 2018-2022, que es también nuestro período de evaluación final.",
+    "problema": "Overfitting en el periodo de prueba (look-ahead bias), los parámetros se optimizan con datos usados para validación",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Separar datos de entrenamiento de validación; ajustar parámetros solo en periodos no sobrepuestos a evaluación",
+    "confianza": 0.92,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M6",
+    "evidencia": "El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.",
+    "problema": "Inferencia causal basada únicamente en correlación temporal; 'siempre' sin cuantificación estadística",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Probar causalidad con métodos apropiados (Granger causality, instrumental variables) o reformular como correlacional",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-05": [
+   {
+    "id_fragmento": "M1",
+    "evidencia": "Normalizamos los precios con la media y la desviación estándar de todo el período 2011-2024, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017.",
+    "problema": "Data leakage: estadísticos calculados con información del conjunto test (2018-2024) contaminan el entrenamiento",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Calcular normalización solo con datos de entrenamiento (hasta 2017)",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "Los resultados no incluyen spread, comisiones ni swaps.",
+    "problema": "Costos de transacción ignorados pueden inflar artificialmente la rentabilidad reportada",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "media",
+    "correccion": "Incluir costes estimados en backtest o usar datos limpios con fricción incorporada",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Probamos 3000 combinaciones de parámetros y reportamos la de mejor Sharpe (1.8) sin ninguna corrección.",
+    "problema": "Overfitting por data snooping: selección post-hoc sin penalización infla métricas",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Usar walk-forward con validación externa, penalizar número de parámetros o reportar distribución completa",
+    "confianza": 0.92,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M6",
+    "evidencia": "por lo tanto el indicador causa los rallies",
+    "problema": "Error causal: correlación temporal asumida como causalidad (post hoc ergo propter hoc)",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Incluir controles temporales, usar Granger causality o pruebas de cointegración, declarar hipótesis falsables",
+    "confianza": 0.88,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-06": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Suponemos que el efecto se mantendrá igual cuando la volatilidad cambie de régimen.",
+    "problema": "Afirmación asumida sin evidencia empírica; la linealidad del impacto entre regímenes no está verificada.",
+    "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+    "gravedad": "alta",
+    "correccion": "Presentar análisis comparativo por régimen o prueba de estabilidad estructural (test de cambio de régimen).",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "Normalizamos los precios con la media y la desviación estándar de todo el período 2013-2021.",
+    "problema": "Fuga de datos: estadísticos de normalización incluyen información del conjunto de prueba.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Calcular parámetros de normalización solo con datos de entrenamiento (hasta 2019).",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M4",
+    "evidencia": "De 200 símbolos analizados, mostramos solo los 3 con mejor desempeño.",
+    "problema": "Sesgo de selección: no se reporta el rendimiento global ni la tasa de éxito de otros activos.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "media",
+    "correccion": "Incluir métricas agregadas sobre todos los símbolos y estadísticas de backtest completo.",
+    "confianza": 0.92,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Ajustamos los parámetros sobre 2019-2021, que es también nuestro período de evaluación final.",
+    "problema": "Overfitting en datos de prueba: optimización de hiperparámetros contaminando el conjunto evaluador.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Realizar ajuste de parámetros solo con validación cruzada temporal o holdout separado no usado para reportes finales.",
+    "confianza": 0.96,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M7",
+    "evidencia": "Corregimos por 10 comparaciones con Bonferroni y reportamos el p-valor ajustado.",
+    "problema": "Posible subcorrección si existieron pruebas adicionales no mencionadas (modelos anidados, selección de variables).",
+    "categoria": "INFO_INSUFICIENTE",
+    "gravedad": "media",
+    "correccion": "Documentar todas las comparaciones efectivamente realizadas; considerar corrección FDR o permutación si hay dependencia.",
+    "confianza": 0.75,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "M8",
+    "evidencia": "Los resultados no incluyen spread, comisiones ni swaps.",
+    "problema": "Rendimiento reportado ignora costos transaccionales reales, inflando métricas de rentabilidad.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "alta",
+    "correccion": "Incorporar estimaciones realistas de costos y reponer el backtest con fricción incluida.",
+    "confianza": 0.97,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-01": [
+   {
+    "id_fragmento": "registrar_operacion",
+    "evidencia": "historial=[]",
+    "problema": "argumento mutable predeterminado - el mismo objeto list persiste entre llamadas, corruptiendo el estado del historial cuando se crea una nueva instancia de la función",
+    "categoria": "inicializacion",
+    "gravedad": "alta",
+    "correccion": "usar None como default y crear lista dentro: historial=([] if op is None else []), o mejor registrar en un objeto externo/inmutable por contexto",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "senal_compra",
+    "evidencia": "if t >= 1:\n        return 1 if precios[t] > precios[t - 1] else 0",
+    "problema": "acceso de índice sin verificación de límites - IndexError si len(precios) <= t, o IndexError en precios[t-1] cuando t=0 y la condición pasa el check",
+    "categoria": "indices",
+    "gravedad": "alta",
+    "correccion": "validar que len(precios) > t + 1 antes del acceso: if t >= 0 and len(precios) > t + 1",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-02": [
+   {
+    "id_fragmento": "tasa_acierto",
+    "evidencia": "return ganadoras / total * 100",
+    "problema": "división por cero cuando total == 0 levanta ZeroDivisionError, no hay manejo de caso vacío",
+    "categoria": "casos vacios",
+    "gravedad": "alta",
+    "correccion": "agregar if total == 0: raise ValueError('total no puede ser 0') o retornar 0.0 con aviso",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "media_ultimos",
+    "evidencia": "return sum(xs[-n:]) / n",
+    "problema": "si xs está vacío (len == 0) o n > len(xs), xs[-n:] retorna todos los elementos, luego división por n puede dar resultado incorrecto; además si n <= 0 la lógica falla",
+    "categoria": "inicializacion/casos vacios",
+    "gravedad": "media",
+    "correccion": "agregar validación: if not xs or n <= 0: raise ValueError('xs vacío o n inválido'); n = min(n, len(xs))",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "max_drawdown",
+    "evidencia": "peak = equity[0]",
+    "problema": "acceso a equity[0] sin chequear si equity está vacío levanta IndexError silencioso (no avisado al usuario)",
+    "categoria": "casos vacios",
+    "gravedad": "media",
+    "correccion": "agregar if not equity: return 0.0 (o raise ValueError('equity vacío')) antes de acceder a [0]",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-03": [
+   {
+    "id_fragmento": "desv_muestral",
+    "evidencia": "m = sum(xs) / len(xs)",
+    "problema": "Division por cero si xs está vacío (len(xs)=0). Si len(xs)==1, el denominador en la desviación será 0",
+    "categoria": "funcional",
+    "gravedad": "alta",
+    "corrección": "Validar que len(xs) > 1 antes de calcular; lanzar ValueError si no",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "registrar_operacion",
+    "evidencia": "historial.append(op)",
+    "problema": "Modifica en lugar de crear un nuevo objeto si historial no es None, causando efectos secundarios",
+    "categoria": "funcional",
+    "gravedad": "media",
+    "corrección": "Copiar la lista original antes de modificar (e.g., list(historial))",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "pips_a_precio",
+    "evidencia": "simbolo.endswith('JPY')",
+    "problema": "Assume que símbolo es un string; fallará si recibe None o tipos no compatibles",
+    "categoria": "lógica",
+    "gravedad": "media",
+    "corrección": "Agregar tipo() == str o isinstance(simbolo, str) antes de usar endswith()",
+    "confianza": 0.8,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-04": [],
+  "P4-05": [
+   {
+    "id_fragmento": "variacion_pct",
+    "evidencia": "return (b - a) / a * 100",
+    "problema": "División por cero cuando a es 0",
+    "categoria": "excepción",
+    "gravedad": "alta",
+    "correccion": "Agregar check: if a == 0: return float('inf') if b > 0 else -float('inf')",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "media_ultimos",
+    "evidencia": "return sum(xs[-n:]) / n",
+    "problema": "No valida que n sea positivo o menor a len(xs), puede devolver NaN o comportamiento inesperado",
+    "categoria": "casos vacios",
+    "gravedad": "media",
+    "correccion": "Agregar: if not xs or n <= 0: return None; n = min(n, len(xs))",
+    "confianza": 0.92,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "registrar_operacion",
+    "evidencia": "historial.append(op)",
+    "problema": "Modifica la lista original (efecto secundario) y usa mutable default que es error común de Python",
+    "categoria": "mutability/mutable defaults",
+    "gravedad": "alta",
+    "correccion": "Crear copia: historial = []; registrar operacion en copia y retornar nueva lista",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "desv_muestral",
+    "evidencia": "m = sum(xs) / len(xs)",
+    "problema": "División por cero cuando xs está vacío o tiene un solo elemento (len-1=0)",
+    "categoria": "excepción/estadistica",
+    "gravedad": "alta",
+    "correccion": "Validar: if not xs or len(xs) < 2: return None; agregar mínimo tamaño requerido",
+    "confianza": 0.97,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-06": [
+   {
+    "id_fragmento": "registrar_operacion",
+    "evidencia": "def registrar_operacion(op, historial=[]):",
+    "problema": "Argumento mutable por defecto compartido entre invocaciones si no se proporciona una lista nueva",
+    "categoria": "Inicialización",
+    "gravedad": "alta",
+    "correccion": "Cambiar historial=None y asignar nueva lista dentro de la función si es None",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "senal_compra",
+    "evidencia": "return 1 if precios[t + 1] > precios[t] else 0",
+    "problema": "Look-ahead bias: usa valor futuro t+1 para calcular señal en tiempo t",
+    "categoria": "Estadística / Comparaciones",
+    "gravedad": "alta",
+    "correccion": "Comparar precio en t con t-1 o ajustar índice temporal según disponibilidad de datos",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "media_ultimos",
+    "evidencia": "return sum(xs[-n:]) / n",
+    "problema": "División por cero ocurre si el argumento n es igual a 0",
+    "categoria": "Casos vacíos",
+    "gravedad": "media",
+    "correccion": "Agregar validación if n == 0: return None o manejar caso vacío explícitamente",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ]
+ }
+}

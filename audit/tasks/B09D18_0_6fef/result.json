@@ -1,0 +1,61 @@
+{
+ "task_id": "B09D18_0_6fef",
+ "status": "OK",
+ "findings": {
+  "registros": [
+   {
+    "id": "T59A",
+    "resultado": "0.39",
+    "justificacion": "fracción decimal de 39 por ciento"
+   },
+   {
+    "id": "T87B",
+    "resultado": "0.38",
+    "justificacion": "fracción decimal de 38 %"
+   },
+   {
+    "id": "T26C",
+    "resultado": "0.247",
+    "justificacion": "fracción decimal de 24,7 %"
+   },
+   {
+    "id": "T37D",
+    "resultado": "NULL",
+    "justificacion": "sin valor numérico convertible"
+   },
+   {
+    "id": "T19E",
+    "resultado": "0.09",
+    "justificacion": "fracción decimal de 9 %"
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 130,
+  "malformed_lines": 0,
+  "session_id": "local-dcd2a66a7ef943105d91f45c629fe442c56e04df93cd75bdcc38179950bac312",
+  "tokens": {
+   "input": 1203,
+   "output": 133,
+   "total": 1336,
+   "cache_read": 769,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 8210,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 11.446,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

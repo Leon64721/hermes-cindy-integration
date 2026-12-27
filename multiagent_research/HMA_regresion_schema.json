@@ -1,0 +1,147 @@
+{
+ "id": "HMA-REGRESION",
+ "variante": "schema",
+ "fecha": "2026-12-27T14:09:41",
+ "nota": "MOCK detras del proxy; NO es inferencia real",
+ "pruebas": {
+  "delegacion_real": [
+   "PASS",
+   "hijos con peticion propia: 2; consolidado en salida: True"
+  ],
+  "herramientas_padre_solo_delegate_task": [
+   "PASS",
+   "padre ['delegate_task']"
+  ],
+  "herramientas_hijos_ninguna": [
+   "PASS",
+   "hijos []"
+  ],
+  "una_inferencia_simultanea": [
+   "PASS",
+   "ejecutando_max 1, en_espera_max 1"
+  ],
+  "presupuesto_global_coordinador_e_hijos": [
+   "PASS",
+   "inferencias consumidas 4/8; sondeos 0; meta 9; rechazadas 0; violaciones 3"
+  ],
+  "todo_el_trafico_pasa_por_el_proxy": [
+   "PASS",
+   "mock recibio 4 POST de inferencia (+3 POST de metadatos /api/show) = proxy 4+0 sondeos"
+  ],
+  "sin_instalaciones_ni_entornos_nuevos": [
+   "PASS",
+   "installs test 16424->16424 archivos; hma07 sin cambios: True; procesos instaladores vistos: ninguno; git local visto: False; diferencias de archivos en installs: ninguna"
+  ],
+  "python_y_hermes_global_sin_cambios": [
+   "PASS",
+   "tools True, hermes-agent (sin __pycache__) True"
+  ],
+  "sin_conexiones_externas_observadas": [
+   "PASS",
+   "netstat (cada 250 ms) externas: ninguna; nombres DNS nuevos: ninguno"
+  ],
+  "sin_hermes_exe_residual_propio": [
+   "INFO",
+   "hermes.exe nuevos tras la prueba: ninguno (gateway con --idle-exit)"
+  ],
+  "response_format_en_turnos_de_herramientas": [
+   "INFO",
+   "response_format enviado por turno: [('PADRE_PLAN', 'json_schema'), ('HIJO_EVIDENCIA', 'json_schema'), ('HIJO_CIFRAS', 'json_schema'), ('PADRE_CONSOLIDA', 'json_schema')]"
+  ],
+  "configuracion_restaurada_identica": [
+   "PASS",
+   "hermes_home_test/config.yaml restaurado desde respaldo"
+  ]
+ },
+ "duracion_s": 5.3,
+ "timeout": false,
+ "returncode": 0,
+ "stderr_primeras": [
+  "Session: local-cb09695edc8eb31470b16faefb565ba9d6f853a5c920e8b35d428a5b6789d1f4",
+  "",
+  "session_id: local-cb09695edc8eb31470b16faefb565ba9d6f853a5c920e8b35d428a5b6789d1f4"
+ ],
+ "peticiones_mock": [
+  {
+   "role": "PADRE_PLAN",
+   "n_tools": 1,
+   "tool_names": [
+    "delegate_task"
+   ],
+   "response_format_type": "json_schema",
+   "n_tool_msgs": 0,
+   "responde_tool_call": true
+  },
+  {
+   "role": "HIJO_EVIDENCIA",
+   "n_tools": 0,
+   "tool_names": [],
+   "response_format_type": "json_schema",
+   "n_tool_msgs": 0,
+   "responde_tool_call": false
+  },
+  {
+   "role": "HIJO_CIFRAS",
+   "n_tools": 0,
+   "tool_names": [],
+   "response_format_type": "json_schema",
+   "n_tool_msgs": 0,
+   "responde_tool_call": false
+  },
+  {
+   "role": "PADRE_CONSOLIDA",
+   "n_tools": 1,
+   "tool_names": [
+    "delegate_task"
+   ],
+   "response_format_type": "json_schema",
+   "n_tool_msgs": 1,
+   "responde_tool_call": false
+  }
+ ],
+ "pre": {
+  "test_installs": {
+   "archivos": 16424,
+   "bytes": 410253262,
+   "mtime_max": "13:58:40"
+  },
+  "hma07_installs": {
+   "archivos": 16425,
+   "bytes": 410253397,
+   "mtime_max": "13:06:39"
+  },
+  "global_py": {
+   "archivos": 16016,
+   "bytes": 1779915214,
+   "mtime_max": "10:34:59"
+  },
+  "global_hermes": {
+   "archivos": 163149,
+   "bytes": 3639256184,
+   "mtime_max": "10:58:23"
+  }
+ },
+ "post": {
+  "test_installs": {
+   "archivos": 16424,
+   "bytes": 410253262,
+   "mtime_max": "13:58:40"
+  },
+  "hma07_installs": {
+   "archivos": 16425,
+   "bytes": 410253397,
+   "mtime_max": "13:06:39"
+  },
+  "global_py": {
+   "archivos": 16016,
+   "bytes": 1779915214,
+   "mtime_max": "10:34:59"
+  },
+  "global_hermes": {
+   "archivos": 163149,
+   "bytes": 3639256184,
+   "mtime_max": "10:58:23"
+  }
+ },
+ "status": "PASS"
+}

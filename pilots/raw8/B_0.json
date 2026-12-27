@@ -1,0 +1,29 @@
+{
+ "cond": "B",
+ "tarea": 0,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 9.3,
+    "ttft_s": 0.12,
+    "carga_s": 0.0,
+    "prefill_s": 0.09,
+    "gen_s": 9.22,
+    "tok_in": 242,
+    "tok_out": 186
+   },
+   "validacion": {
+    "json_sintactico": true,
+    "esquema_ok": true,
+    "ids_exactos": true,
+    "aciertos": 5,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": true
+   },
+   "crudo": "{\"resultados\":[{\"id\":\"R468\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais MX (no es XR/QZ), importe 3477 >= 1000\"},{\"id\":\"R994\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais XR cumple regla de prioridad 1\"},{\"id\":\"R916\",\"clasificacion\":\"BAJO\",\"justificacion\":\"Pais PE, importe 56 < 100 (no cumple reglas 2 ni 3)\"},{\"id\":\"R575\",\"clasificacion\":\"BAJO\",\"justificacion\":\"Pais PE, importe 12 < 100 (no cumple reglas 2 ni 3)\"},{\"id\":\"R273\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais QZ cumple regla de prioridad 1\"}],\"verificado\":true}"
+  }
+ ]
+}

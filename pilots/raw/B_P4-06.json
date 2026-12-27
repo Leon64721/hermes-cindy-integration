@@ -1,0 +1,45 @@
+{
+ "grupo": "B",
+ "caso": "P4-06",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 12.0,
+    "carga_s": 0.0,
+    "prefill_s": 0.9,
+    "gen_s": 11.06,
+    "tok_in": 434,
+    "tok_out": 236,
+    "tok_s_gen": 21.3
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"registrar_operacion\",\"evidencia\":\"historial=[]\",\"problema\":\"Mutabilidad de argumento por defecto: la lista vacía se crea una sola vez y se comparte entre todas las llamadas, corrompiendo el estado del historial en llamadas subsiguientes.\",\"categoria\":\"Inicializacion\",\"gravedad\":\"alta\",\"correccion\":\"Cambiar a 'historial=None' y crear la lista dentro de la función si es None.\",\"confianza\":1.0,\"requiere_fuente\":true},{\"id_fragmento\":\"senal_compra\",\"evidencia\":\"precios[t + 1] > precios[t]\",\"problema\":\"Desplazamiento temporal (look-ahead): la función utiliza el precio del siguiente periodo (t+1) para decidir si comprar en t, violando la causalidad en trading.\",\"categoria\":\"Desplazamiento Temporal\",\"gravedad\":\"alta\",\"correccion\":\"Comparar precios[t] con precios[t-1] o usar una ventana de datos que excluya el futuro.\",\"confianza\":1.0,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "registrar_operacion",
+   "evidencia": "historial=[]",
+   "problema": "Mutabilidad de argumento por defecto: la lista vacía se crea una sola vez y se comparte entre todas las llamadas, corrompiendo el estado del historial en llamadas subsiguientes.",
+   "categoria": "Inicializacion",
+   "gravedad": "alta",
+   "correccion": "Cambiar a 'historial=None' y crear la lista dentro de la función si es None.",
+   "confianza": 1.0,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "senal_compra",
+   "evidencia": "precios[t + 1] > precios[t]",
+   "problema": "Desplazamiento temporal (look-ahead): la función utiliza el precio del siguiente periodo (t+1) para decidir si comprar en t, violando la causalidad en trading.",
+   "categoria": "Desplazamiento Temporal",
+   "gravedad": "alta",
+   "correccion": "Comparar precios[t] con precios[t-1] o usar una ventana de datos que excluya el futuro.",
+   "confianza": 1.0,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

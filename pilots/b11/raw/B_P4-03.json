@@ -1,0 +1,55 @@
+{
+ "grupo": "B",
+ "caso": "P4-03",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 27.7,
+    "carga_s": 0.0,
+    "prefill_s": 1.94,
+    "gen_s": 25.69,
+    "tok_in": 924,
+    "tok_out": 553,
+    "tok_s_gen": 21.5
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"acumular\",\"evidencia\":\"historial=[]\",\"problema\":\"El valor predeterminado de historial es una lista mutable compartida entre todas las llamadas a la función. Esto viola la especificación que exige no conservar estado entre llamadas y devolver una nueva lista.\",\"categoria\":\"inicializacion\",\"gravedad\":\"alta\",\"correccion\":\"Cambiar el valor predeterminado a None y crear una nueva lista dentro de la función si es necesario: def acumular(valor, historial=None):\\n    if historial is None:\\n        historial = []\\n    return historial + [valor]\",\"confianza\":1.0,\"requiere_fuente\":true},{\"id_fragmento\":\"desplazar\",\"evidencia\":\"return list(serie[k:]) + [None] * min(k, len(serie))\",\"problema\":\"La lógica de relleno con None es incorrecta. La especificación requiere que las primeras k posiciones sean None y el resto contenga los valores desplazados (serie[i-k]). El código actual pone None al final o en una cantidad limitada por la longitud.\",\"categoria\":\"indices\",\"gravedad\":\"alta\",\"correccion\":\"return [None] * k + list(serie[k:])\",\"confianza\":1.0,\"requiere_fuente\":true},{\"id_fragmento\":\"drawdown_maximo\",\"evidencia\":\"if not equity:\",\"problema\":\"La especificación define 'Lista vacia -> 0.0'. Aunque `not equity` cubre la lista vacía, si el input es una lista con elementos None (ej. [None, 100]), `not equity` es False y la función entra en el bucle calculando un drawdown incorrecto porque no maneja explícitamente los valores None dentro de la serie como inválidos para el cálculo del pico.\",\"categoria\":\"casos vacios\",\"gravedad\":\"media\",\"correccion\":\"Agregar una comprobación explícita o filtrar: if not equity or all(v is None for v in equity): return 0.0 (o similar según si None se considera valor válido o no, pero dado el contexto de trading, usualmente los precios son numéricos; sin embargo, la especificación dice 'Lista vacia', lo que implica que cualquier lista con datos debería procesarse. El error real es más sutil: si equity contiene None, max(pico, v) fallará. Asumiendo que equity solo tiene números o None al inicio, el código actual falla en [None, 100].\",\"confianza\":0.9,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "acumular",
+   "evidencia": "historial=[]",
+   "problema": "El valor predeterminado de historial es una lista mutable compartida entre todas las llamadas a la función. Esto viola la especificación que exige no conservar estado entre llamadas y devolver una nueva lista.",
+   "categoria": "inicializacion",
+   "gravedad": "alta",
+   "correccion": "Cambiar el valor predeterminado a None y crear una nueva lista dentro de la función si es necesario: def acumular(valor, historial=None):\n    if historial is None:\n        historial = []\n    return historial + [valor]",
+   "confianza": 1.0,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "desplazar",
+   "evidencia": "return list(serie[k:]) + [None] * min(k, len(serie))",
+   "problema": "La lógica de relleno con None es incorrecta. La especificación requiere que las primeras k posiciones sean None y el resto contenga los valores desplazados (serie[i-k]). El código actual pone None al final o en una cantidad limitada por la longitud.",
+   "categoria": "indices",
+   "gravedad": "alta",
+   "correccion": "return [None] * k + list(serie[k:])",
+   "confianza": 1.0,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "drawdown_maximo",
+   "evidencia": "if not equity:",
+   "problema": "La especificación define 'Lista vacia -> 0.0'. Aunque `not equity` cubre la lista vacía, si el input es una lista con elementos None (ej. [None, 100]), `not equity` es False y la función entra en el bucle calculando un drawdown incorrecto porque no maneja explícitamente los valores None dentro de la serie como inválidos para el cálculo del pico.",
+   "categoria": "casos vacios",
+   "gravedad": "media",
+   "correccion": "Agregar una comprobación explícita o filtrar: if not equity or all(v is None for v in equity): return 0.0 (o similar según si None se considera valor válido o no, pero dado el contexto de trading, usualmente los precios son numéricos; sin embargo, la especificación dice 'Lista vacia', lo que implica que cualquier lista con datos debería procesarse. El error real es más sutil: si equity contiene None, max(pico, v) fallará. Asumiendo que equity solo tiene números o None al inicio, el código actual falla en [None, 100].",
+   "confianza": 0.9,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

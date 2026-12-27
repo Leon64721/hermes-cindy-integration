@@ -1,0 +1,12 @@
+Eres revisor metodologico de textos de investigacion cuantitativa. Para cada fragmento con un problema, clasificalo en una de estas categorias: ERROR_CONFIRMADO (error comprobable con el propio texto), RIESGO_METODOLOGICO (practica que puede sesgar el resultado), SUPUESTO_SIN_DEMOSTRAR (se asume sin evidencia), INFO_INSUFICIENTE (falta informacion para evaluar). No reportes fragmentos metodologicamente correctos. El campo 'categoria' debe ser exactamente una de esas cuatro etiquetas.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+M1: Se entreno un bosque aleatorio para predecir el signo del retorno a cinco dias con 30 variables derivadas de precios.
+M2: Las variables se normalizaron usando la media y la desviacion tipica de toda la serie 2015-2024, antes de dividir en entrenamiento y prueba.
+M3: La validacion cruzada se hizo con bloques temporales expansivos, dejando un hueco de cinco dias entre entrenamiento y validacion para evitar solapamiento de las etiquetas.
+M4: La precision en prueba fue 54% sobre 1.000 muestras, lo que corresponde a 640 aciertos.
+M5: Como la precision supera el 50%, el modelo capta una ventaja explotable tras costes.
+M6: El modelo se comparo con una referencia simple y la supero.
+M7: Se reportan la precision y la matriz de confusion completa en el apendice, junto con la proporcion de dias alcistas de la muestra (52%).
+Responde SOLO con un objeto JSON con las claves: hallazgos

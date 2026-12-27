@@ -1,0 +1,65 @@
+{
+ "grupo": "B",
+ "caso": "P4-06",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 28.3,
+    "carga_s": 0.0,
+    "prefill_s": 1.52,
+    "gen_s": 26.68,
+    "tok_in": 893,
+    "tok_out": 573,
+    "tok_s_gen": 21.5
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"redondear_precio\",\"evidencia\":\"return round(precio, digitos)\",\"problema\":\"Usa la función nativa round() de Python que implementa el redondeo bancario (mitad hacia el par), violando la especificación que exige 'redondeo comercial' (mitad siempre hacia arriba para positivos). Ejemplo: 2.5 con 0 dígitos debería dar 3, pero round(2.5) da 2.\",\"categoria\":\"estadistica\",\"gravedad\":\"alta\",\"correccion\":\"Usar math.floor(precio * 10**digitos + 0.5) / 10**digitos para lograr redondeo comercial hacia arriba.\",\"confianza\":1.0,\"requiere_fuente\":false},{\"id_fragmento\":\"filtrar_por_fecha\",\"evidencia\":\"if desde < r[\\\"fecha\\\"] < hasta\",\"problema\":\"Usa comparaciones estrictas (<) en lugar de inclusivas (<=), excluyendo los registros donde la fecha es igual a 'desde' o 'hasta', violando la especificación que exige incluir ambos extremos.\",\"categoria\":\"comparaciones\",\"gravedad\":\"alta\",\"correccion\":\"Cambiar las condiciones a desde <= r[\\\"fecha\\\"] <= hasta.\",\"confianza\":1.0,\"requiere_fuente\":false},{\"id_fragmento\":\"parsear_log\",\"evidencia\":\"nivel, ts, mensaje = linea.split(\\\"|\\\", 2)\",\"problema\":\"La especificación indica que el 'mensaje' puede contener el caracter '|'. Usar split con límite de 2 solo separa en dos partes si hay un '|' en el mensaje, rompiendo la estructura esperada (3 partes).\",\"categoria\":\"indices\",\"gravedad\":\"alta\",\"correccion\":\"Usar linea.split(\\\"|\\\", 1) para dividir solo entre nivel y ts+mensaje, luego procesar el resto como mensaje completo.\",\"confianza\":1.0,\"requiere_fuente\":false},{\"id_fragmento\":\"maximo_lista\",\"evidencia\":\"maximo = 0\\n    for v in valores:\\n        if v > maximo:\",\"problema\":\"Inicializa 'maximo' en 0. Si la lista contiene solo valores negativos (ej. [-5, -2]), el bucle nunca actualiza 'maximo' porque todos son menores que 0, devolviendo incorrectamente 0 en lugar del máximo real (-2).\",\"categoria\":\"inicializacion\",\"gravedad\":\"alta\",\"correccion\":\"Inicializar maximo con valores[0] o usar la función nativa max(valores) directamente.\",\"confianza\":1.0,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "redondear_precio",
+   "evidencia": "return round(precio, digitos)",
+   "problema": "Usa la función nativa round() de Python que implementa el redondeo bancario (mitad hacia el par), violando la especificación que exige 'redondeo comercial' (mitad siempre hacia arriba para positivos). Ejemplo: 2.5 con 0 dígitos debería dar 3, pero round(2.5) da 2.",
+   "categoria": "estadistica",
+   "gravedad": "alta",
+   "correccion": "Usar math.floor(precio * 10**digitos + 0.5) / 10**digitos para lograr redondeo comercial hacia arriba.",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "filtrar_por_fecha",
+   "evidencia": "if desde < r[\"fecha\"] < hasta",
+   "problema": "Usa comparaciones estrictas (<) en lugar de inclusivas (<=), excluyendo los registros donde la fecha es igual a 'desde' o 'hasta', violando la especificación que exige incluir ambos extremos.",
+   "categoria": "comparaciones",
+   "gravedad": "alta",
+   "correccion": "Cambiar las condiciones a desde <= r[\"fecha\"] <= hasta.",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "parsear_log",
+   "evidencia": "nivel, ts, mensaje = linea.split(\"|\", 2)",
+   "problema": "La especificación indica que el 'mensaje' puede contener el caracter '|'. Usar split con límite de 2 solo separa en dos partes si hay un '|' en el mensaje, rompiendo la estructura esperada (3 partes).",
+   "categoria": "indices",
+   "gravedad": "alta",
+   "correccion": "Usar linea.split(\"|\", 1) para dividir solo entre nivel y ts+mensaje, luego procesar el resto como mensaje completo.",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "maximo_lista",
+   "evidencia": "maximo = 0\n    for v in valores:\n        if v > maximo:",
+   "problema": "Inicializa 'maximo' en 0. Si la lista contiene solo valores negativos (ej. [-5, -2]), el bucle nunca actualiza 'maximo' porque todos son menores que 0, devolviendo incorrectamente 0 en lugar del máximo real (-2).",
+   "categoria": "inicializacion",
+   "gravedad": "alta",
+   "correccion": "Inicializar maximo con valores[0] o usar la función nativa max(valores) directamente.",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

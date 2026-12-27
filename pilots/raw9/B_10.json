@@ -1,0 +1,52 @@
+{
+ "cond": "B",
+ "tarea": 10,
+ "familia": "clasificacion_con_ausentes",
+ "esperado": {
+  "T73A": "MEDIO",
+  "T66B": "BAJO",
+  "T20C": "MEDIO",
+  "T17D": "MEDIO",
+  "T18E": "REVISAR"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 8.0,
+    "ttft_s": 0.66,
+    "tok_in": 253,
+    "tok_out": 146
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 1,
+    "incorrectos": 4,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {
+     "T73A": {
+      "esperado": "MEDIO",
+      "obtenido": "ALTO"
+     },
+     "T66B": {
+      "esperado": "BAJO",
+      "obtenido": "MEDIO"
+     },
+     "T20C": {
+      "esperado": "MEDIO",
+      "obtenido": "ALTO"
+     },
+     "T17D": {
+      "esperado": "MEDIO",
+      "obtenido": "ALTO"
+     }
+    }
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T73A\",\"resultado\":\"ALTO\",\"justificacion\":\"Importe 806 >= 1000\"}, {\"id\":\"T66B\",\"resultado\":\"MEDIO\",\"justificacion\":\"Importe 72 entre 100 y 1000\"}, {\"id\":\"T20C\",\"resultado\":\"ALTO\",\"justificacion\":\"Importe 543 >= 1000\"}, {\"id\":\"T17D\",\"resultado\":\"ALTO\",\"justificacion\":\"Importe 606 >= 1000\"}, {\"id\":\"T18E\",\"resultado\":\"REVISAR\",\"justificacion\":\"Pais XR\"}]}"
+  }
+ ]
+}

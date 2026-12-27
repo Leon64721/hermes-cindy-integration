@@ -1,0 +1,28 @@
+{
+ "cond": "C",
+ "tarea": 1,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 11.7,
+    "status": "OK",
+    "tok_in": 1247,
+    "tok_out": 164,
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "validacion": {
+    "json_sintactico": true,
+    "esquema_ok": true,
+    "ids_exactos": true,
+    "aciertos": 4,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": false
+   },
+   "crudo": "{\"resultados\": [{\"id\": \"R908\", \"clasificacion\": \"MEDIO\", \"justificacion\": \"Importe 601 >= 100\"}, {\"id\": \"R265\", \"clasificacion\": \"REVISAR\", \"justificacion\": \"Pais es XR (Regla 1)\"}, {\"id\": \"R203\", \"clasificacion\": \"BAJO\", \"justificacion\": \"Importe 563 < 1000 y pais CL no es XR/QZ\"}, {\"id\": \"R467\", \"clasificacion\": \"MEDIO\", \"justificacion\": \"Importe 838 >= 100 pero < 1000\"}, {\"id\": \"R209\", \"clasificacion\": \"ALTO\", \"justificacion\": \"Importe 4797 >= 1000\"}]}"
+  }
+ ]
+}

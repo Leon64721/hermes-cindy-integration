@@ -1,0 +1,75 @@
+{
+ "grupo": "B",
+ "caso": "P4-02",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 47.0,
+    "carga_s": 0.0,
+    "prefill_s": 0.89,
+    "gen_s": 46.1,
+    "tok_in": 444,
+    "tok_out": 989,
+    "tok_s_gen": 21.5
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"max_drawdown\",\"evidencia\":\"peak = equity[0]\",\"problema\":\"Inicialización del pico con el primer valor de la serie, lo que introduce un sesgo temporal (look-ahead) si los datos no están ordenados cronológicamente o si se compara contra valores futuros en contextos de validación cruzada. Además, asume que el índice 0 es siempre el inicio temporal.\",\"categoria\":\"desplazamiento_temporal\",\"gravedad\":\"alta\",\"correccion\":\"Inicializar peak con -inf o usar un bucle que actualice el peak solo con datos pasados (ej. usando un acumulador de máximos en lugar de reasignar globalmente si la lógica requiere ventana móvil, aunque para drawdown total simple es menos crítico pero conceptualmente incorrecto si 'equity' no está garantizado ordenado cronológicamente desde el inicio del periodo de análisis).\",\"confianza\":0.9,\"requiere_fuente\":true},{\"id_fragmento\":\"tasa_acierto\",\"evidencia\":\"return ganadoras / total * 100\",\"problema\":\"No maneja el caso vacío (total == 0), lo que provocará una división por cero y un error de runtime silencioso o explícito dependiendo del entorno.\",\"categoria\":\"casos_vacios\",\"gravedad\":\"alta\",\"correccion\":\"Agregar condición: if total == 0: return 0.0 (o NaN) para evitar división por cero.\",\"confianza\":1.0,\"requiere_fuente\":true},{\"id_fragmento\":\"anualizar\",\"evidencia\":\"return (1 + r_diario) ** dias - 1\",\"problema\":\"La fórmula asume que 'r_diario' es una tasa bruta simple acumulada en un día, pero si 'r_diario' ya representa el rendimiento compuesto diario (ej. 0.0005), la fórmula compuesta es correcta; sin embargo, si 'r_diario' proviene de una API que devuelve tasas simples diarias o promedios no compuestos, la anualización directa puede ser incorrecta. El mayor riesgo es la interpretación: si r_diario es un promedio simple, esta fórmula sobreestima drásticamente el rendimiento anual. Además, no maneja valores negativos extremos (r_diario < -1) que harían el resultado complejo.\",\"categoria\":\"estadistica\",\"gravedad\":\"media\",\"correccion\":\"Validar que -1 <= r_diario < 0 y considerar si la tasa de entrada es simple o compuesta antes de aplicar la potencia. Si es simple, usar: (1 + r_diario * dias) ** (252/dias) - 1 (aproximación lineal ajustada) o fórmulas más robustas.\",\"confianza\":0.8,\"requiere_fuente\":true},{\"id_fragmento\":\"media_ultimos\",\"evidencia\":\"return sum(xs[-n:]) / n\",\"problema\":\"Si len(xs) < n, xs[-n:] devuelve menos de n elementos, lo que hace que el denominador 'n' sea incorrecto para la media real del segmento disponible, y si n > len(xs), puede comportarse de manera inesperada dependiendo de la versión de Python (en Python 3.8+ slicing maneja límites, pero la lógica estadística falla).\",\"categoria\":\"indices\",\"gravedad\":\"media\",\"correccion\":\"Usar min(n, len(xs)) para el denominador o verificar que len(xs) >= n antes de calcular.\",\"confianza\":0.95,\"requiere_fuente\":true},{\"id_fragmento\":\"pips_a_precio\",\"evidencia\":\"return pips * (0.01 if simbolo.endswith('JPY') else 0.0001)\",\"problema\":\"La lógica asume que todos los pares no JPY usan exactamente 0.0001, lo cual es incorrecto para pares con spread estándar de 5 pips (ej. EURUSD) vs 10 pips, y no considera pares exóticos o diferencias en el tamaño del lote. Además, 'pips' puede ser un float y la conversión directa sin redondeo puede introducir errores de punto flotante.\",\"categoria\":\"unidades\",\"gravedad\":\"baja\",\"correccion\":\"Incluir lógica para determinar el valor del pip basado en el par específico (ej. EURUSD = 0.0001, GBPUSD = 0.0001, USDJPY = 0.01) y redondear el resultado a la precisión adecuada (ej. round(..., 4)).\",\"confianza\":0.85,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "max_drawdown",
+   "evidencia": "peak = equity[0]",
+   "problema": "Inicialización del pico con el primer valor de la serie, lo que introduce un sesgo temporal (look-ahead) si los datos no están ordenados cronológicamente o si se compara contra valores futuros en contextos de validación cruzada. Además, asume que el índice 0 es siempre el inicio temporal.",
+   "categoria": "desplazamiento_temporal",
+   "gravedad": "alta",
+   "correccion": "Inicializar peak con -inf o usar un bucle que actualice el peak solo con datos pasados (ej. usando un acumulador de máximos en lugar de reasignar globalmente si la lógica requiere ventana móvil, aunque para drawdown total simple es menos crítico pero conceptualmente incorrecto si 'equity' no está garantizado ordenado cronológicamente desde el inicio del periodo de análisis).",
+   "confianza": 0.9,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "tasa_acierto",
+   "evidencia": "return ganadoras / total * 100",
+   "problema": "No maneja el caso vacío (total == 0), lo que provocará una división por cero y un error de runtime silencioso o explícito dependiendo del entorno.",
+   "categoria": "casos_vacios",
+   "gravedad": "alta",
+   "correccion": "Agregar condición: if total == 0: return 0.0 (o NaN) para evitar división por cero.",
+   "confianza": 1.0,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "anualizar",
+   "evidencia": "return (1 + r_diario) ** dias - 1",
+   "problema": "La fórmula asume que 'r_diario' es una tasa bruta simple acumulada en un día, pero si 'r_diario' ya representa el rendimiento compuesto diario (ej. 0.0005), la fórmula compuesta es correcta; sin embargo, si 'r_diario' proviene de una API que devuelve tasas simples diarias o promedios no compuestos, la anualización directa puede ser incorrecta. El mayor riesgo es la interpretación: si r_diario es un promedio simple, esta fórmula sobreestima drásticamente el rendimiento anual. Además, no maneja valores negativos extremos (r_diario < -1) que harían el resultado complejo.",
+   "categoria": "estadistica",
+   "gravedad": "media",
+   "correccion": "Validar que -1 <= r_diario < 0 y considerar si la tasa de entrada es simple o compuesta antes de aplicar la potencia. Si es simple, usar: (1 + r_diario * dias) ** (252/dias) - 1 (aproximación lineal ajustada) o fórmulas más robustas.",
+   "confianza": 0.8,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "media_ultimos",
+   "evidencia": "return sum(xs[-n:]) / n",
+   "problema": "Si len(xs) < n, xs[-n:] devuelve menos de n elementos, lo que hace que el denominador 'n' sea incorrecto para la media real del segmento disponible, y si n > len(xs), puede comportarse de manera inesperada dependiendo de la versión de Python (en Python 3.8+ slicing maneja límites, pero la lógica estadística falla).",
+   "categoria": "indices",
+   "gravedad": "media",
+   "correccion": "Usar min(n, len(xs)) para el denominador o verificar que len(xs) >= n antes de calcular.",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "pips_a_precio",
+   "evidencia": "return pips * (0.01 if simbolo.endswith('JPY') else 0.0001)",
+   "problema": "La lógica asume que todos los pares no JPY usan exactamente 0.0001, lo cual es incorrecto para pares con spread estándar de 5 pips (ej. EURUSD) vs 10 pips, y no considera pares exóticos o diferencias en el tamaño del lote. Además, 'pips' puede ser un float y la conversión directa sin redondeo puede introducir errores de punto flotante.",
+   "categoria": "unidades",
+   "gravedad": "baja",
+   "correccion": "Incluir lógica para determinar el valor del pip basado en el par específico (ej. EURUSD = 0.0001, GBPUSD = 0.0001, USDJPY = 0.01) y redondear el resultado a la precisión adecuada (ej. round(..., 4)).",
+   "confianza": 0.85,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

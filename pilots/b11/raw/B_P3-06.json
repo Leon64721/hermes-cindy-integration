@@ -1,0 +1,35 @@
+{
+ "grupo": "B",
+ "caso": "P3-06",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 6.6,
+    "carga_s": 0.0,
+    "prefill_s": 0.91,
+    "gen_s": 5.61,
+    "tok_in": 515,
+    "tok_out": 122,
+    "tok_s_gen": 21.8
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"M2\",\"evidencia\":\"por tanto, las busquedas causan las caidas.\",\"problema\":\"Inferencia causal errónea basada únicamente en una correlación observacional sin evidencia de experimentación o control de variables confusoras.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Eliminar la afirmación causal y reformularla como asociación estadística (ej. 'las búsquedas están asociadas con las caídas').\",\"confianza\":0.95,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M2",
+   "evidencia": "por tanto, las busquedas causan las caidas.",
+   "problema": "Inferencia causal errónea basada únicamente en una correlación observacional sin evidencia de experimentación o control de variables confusoras.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Eliminar la afirmación causal y reformularla como asociación estadística (ej. 'las búsquedas están asociadas con las caídas').",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

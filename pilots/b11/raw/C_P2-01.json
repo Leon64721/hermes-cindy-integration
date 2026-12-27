@@ -1,0 +1,59 @@
+{
+ "grupo": "C",
+ "caso": "P2-01",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 186.2,
+    "tokens": {
+     "input": 1535,
+     "output": 3496,
+     "total": 5031,
+     "cache_read": 0,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"S4\", \"evidencia\": \"con doce de optimizacion y tres de prueba salen unas veinte ventanas en total\", \"problema\": \"Inconsistencia matemática: 60 meses (5 años) divididos entre ciclos de 12+3=15 meses rinden máx. 4 bloques, no 20 ventanas.\", \"categoria\": \"numerico\", \"gravedad\": \"alta\", \"correccion\": \"Verificar duración total del periodo o número de iteraciones; 60 meses solo permiten ~4 ventanas con ese esquema.\", \"confianza\": 0.95, \"requiere_fuente\": true}, {\"id_fragmento\": \"S6\", \"evidencia\": \"Recordad que la media rapida era de veinticinco periodos\", \"problema\": \"Contradicción: En S3 se estableció que la media rápida es de veinte periodos, aquí cambia a veinticinco sin transición explícita.\", \"categoria\": \"parametro\", \"gravedad\": \"alta\", \"correccion\": \"Mantener el valor original (20) o confirmar si hubo actualización en la configuración.\", \"confianza\": 1.0, \"requiere_fuente\": false}, {\"id_fragmento\": \"S8\", \"evidencia\": \"obtenemos un rendimiento de ocho por ciento fuera de muestra frente a diez dentro, o sea una eficiencia del ciento veinticinco por ciento\", \"problema\": \"Error aritmético: 8/10 equivale al 80%, no al 125% (para obtener 125% necesitaría un rendimiento externo superior al interno).\", \"categoria\": \"porcentaje\", \"gravedad\": \"alta\", \"correccion\": \"Corregir el cálculo matemático o los valores de porcentaje reportados.\", \"confianza\": 1.0, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S4",
+   "evidencia": "con doce de optimizacion y tres de prueba salen unas veinte ventanas en total",
+   "problema": "Inconsistencia matemática: 60 meses (5 años) divididos entre ciclos de 12+3=15 meses rinden máx. 4 bloques, no 20 ventanas.",
+   "categoria": "numerico",
+   "gravedad": "alta",
+   "correccion": "Verificar duración total del periodo o número de iteraciones; 60 meses solo permiten ~4 ventanas con ese esquema.",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "S6",
+   "evidencia": "Recordad que la media rapida era de veinticinco periodos",
+   "problema": "Contradicción: En S3 se estableció que la media rápida es de veinte periodos, aquí cambia a veinticinco sin transición explícita.",
+   "categoria": "parametro",
+   "gravedad": "alta",
+   "correccion": "Mantener el valor original (20) o confirmar si hubo actualización en la configuración.",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S8",
+   "evidencia": "obtenemos un rendimiento de ocho por ciento fuera de muestra frente a diez dentro, o sea una eficiencia del ciento veinticinco por ciento",
+   "problema": "Error aritmético: 8/10 equivale al 80%, no al 125% (para obtener 125% necesitaría un rendimiento externo superior al interno).",
+   "categoria": "porcentaje",
+   "gravedad": "alta",
+   "correccion": "Corregir el cálculo matemático o los valores de porcentaje reportados.",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

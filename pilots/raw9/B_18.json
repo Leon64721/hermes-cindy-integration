@@ -1,0 +1,35 @@
+{
+ "cond": "B",
+ "tarea": 18,
+ "familia": "porcentajes",
+ "esperado": {
+  "T59A": "0.39",
+  "T87B": "0.38",
+  "T26C": "0.247",
+  "T37D": "NULL",
+  "T19E": "0.09"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 8.4,
+    "ttft_s": 0.64,
+    "tok_in": 199,
+    "tok_out": 154
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T59A\",\"resultado\":\"0.39\",\"justificacion\":\"39 por ciento se convierte en 0.39\"},{\"id\":\"T87B\",\"resultado\":\"0.38\",\"justificacion\":\"38 % se convierte en 0.38\"},{\"id\":\"T26C\",\"resultado\":\"0.247\",\"justificacion\":\"24,7 % se convierte en 0.247 (ignora la coma decimal)\"},{\"id\":\"T37D\",\"resultado\":\"NULL\",\"justificacion\":\"no informado no es un porcentaje\"},{\"id\":\"T19E\",\"resultado\":\"0.09\",\"justificacion\":\"9 % se convierte en 0.09\"}]}"
+  }
+ ]
+}

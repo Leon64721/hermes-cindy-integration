@@ -1,0 +1,35 @@
+{
+ "cond": "B",
+ "tarea": 0,
+ "familia": "clasificacion_con_ausentes",
+ "esperado": {
+  "T29A": "REVISAR",
+  "T11B": "ALTO",
+  "T13C": "MEDIO",
+  "T22D": "REVISAR",
+  "T47E": "REVISAR"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 20.8,
+    "ttft_s": 14.22,
+    "tok_in": 254,
+    "tok_out": 117
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T29A\",\"resultado\":\"REVISAR\",\"justificacion\":\"Pais XR\"}, {\"id\":\"T11B\",\"resultado\":\"ALTO\",\"justificacion\":\"Importe >= 1000\"}, {\"id\":\"T13C\",\"resultado\":\"MEDIO\",\"justificacion\":\"Importe >= 100\"}, {\"id\":\"T22D\",\"resultado\":\"REVISAR\",\"justificacion\":\"Pais XR\"}, {\"id\":\"T47E\",\"resultado\":\"REVISAR\",\"justificacion\":\"Pais XR\"}]}"
+  }
+ ]
+}

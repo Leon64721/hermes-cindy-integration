@@ -1,0 +1,59 @@
+{
+ "grupo": "C0",
+ "caso": "P3-03",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 50.9,
+    "tokens": {
+     "input": 1391,
+     "output": 385,
+     "total": 1776,
+     "cache_read": 1015,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"M1\", \"evidencia\": \"2017-2022 como holdout sin abrirlo hasta el final y fijamos los parámetros antes de mirarlo\", \"problema\": \"No se especifica la fuente o base de datos de donde se obtuvieron estos datos, lo que impide verificar su procedencia.\", \"categoria\": \"INFO_INSUFICIENTE\", \"gravedad\": \"media\", \"correccion\": \"Añadir referencia a la fuente original de los datos (por ejemplo, 'Datos extraídos del repositorio X').\", \"confianza\": 0.95, \"requiere_fuente\": true}, {\"id_fragmento\": \"M2\", \"evidencia\": \"semilla 8203 y la versión del código registrada\", \"problema\": \"Falta especificar qué métricas se reportaron para las 455 operaciones, lo que dificulta evaluar si el resultado es robusto a cambios en la configuración.\", \"categoria\": \"INFO_INSUFICIENTE\", \"gravedad\": \"media\", \"correccion\": \"Detallar las métricas específicas (por ejemplo, 'precisión del modelo', 'tiempo de ejecución') reportadas para cada operación.\", \"confianza\": 0.92, \"requiere_fuente\": true}, {\"id_fragmento\": \"M3\", \"evidencia\": \"Aplicamos costes de 1 puntos por lado y reportamos el resultado con y sin costes\", \"problema\": \"El término 'puntos' es ambiguo; no se aclara si se refiere a una moneda específica, un sistema de puntos o unidades abstractas.\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Aclarar la unidad de medida (por ejemplo, '1 punto = $0.05' o definir el sistema de puntos utilizado).\", \"confianza\": 0.98, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M1",
+   "evidencia": "2017-2022 como holdout sin abrirlo hasta el final y fijamos los parámetros antes de mirarlo",
+   "problema": "No se especifica la fuente o base de datos de donde se obtuvieron estos datos, lo que impide verificar su procedencia.",
+   "categoria": "INFO_INSUFICIENTE",
+   "gravedad": "media",
+   "correccion": "Añadir referencia a la fuente original de los datos (por ejemplo, 'Datos extraídos del repositorio X').",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "M2",
+   "evidencia": "semilla 8203 y la versión del código registrada",
+   "problema": "Falta especificar qué métricas se reportaron para las 455 operaciones, lo que dificulta evaluar si el resultado es robusto a cambios en la configuración.",
+   "categoria": "INFO_INSUFICIENTE",
+   "gravedad": "media",
+   "correccion": "Detallar las métricas específicas (por ejemplo, 'precisión del modelo', 'tiempo de ejecución') reportadas para cada operación.",
+   "confianza": 0.92,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "M3",
+   "evidencia": "Aplicamos costes de 1 puntos por lado y reportamos el resultado con y sin costes",
+   "problema": "El término 'puntos' es ambiguo; no se aclara si se refiere a una moneda específica, un sistema de puntos o unidades abstractas.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Aclarar la unidad de medida (por ejemplo, '1 punto = $0.05' o definir el sistema de puntos utilizado).",
+   "confianza": 0.98,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

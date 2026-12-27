@@ -1,0 +1,56 @@
+{
+ "task_id": "CP4-01_0_4b15c",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "registrar_operacion",
+    "evidencia": "historial=[]",
+    "problema": "argumento mutable predeterminado - el mismo objeto list persiste entre llamadas, corruptiendo el estado del historial cuando se crea una nueva instancia de la función",
+    "categoria": "inicializacion",
+    "gravedad": "alta",
+    "correccion": "usar None como default y crear lista dentro: historial=([] if op is None else []), o mejor registrar en un objeto externo/inmutable por contexto",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "senal_compra",
+    "evidencia": "if t >= 1:\n        return 1 if precios[t] > precios[t - 1] else 0",
+    "problema": "acceso de índice sin verificación de límites - IndexError si len(precios) <= t, o IndexError en precios[t-1] cuando t=0 y la condición pasa el check",
+    "categoria": "indices",
+    "gravedad": "alta",
+    "correccion": "validar que len(precios) > t + 1 antes del acceso: if t >= 0 and len(precios) > t + 1",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 258,
+  "malformed_lines": 0,
+  "session_id": "local-ba6d3ce0d88a1ec1970c911049f28998db9cd1f0d2c9d01498a1aa9adbf26be4",
+  "tokens": {
+   "input": 1419,
+   "output": 989,
+   "total": 2408,
+   "cache_read": 966,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 48110,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 49.709,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

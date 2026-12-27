@@ -1,0 +1,36 @@
+{
+ "cond": "D",
+ "tarea": 6,
+ "familia": "extraccion_decimales",
+ "esperado": {
+  "T61A": "4.73",
+  "T15B": "7.8",
+  "T40C": "4.33",
+  "T89D": "9.48",
+  "T28E": "6.72"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 13.6,
+    "status": "OK",
+    "tok_in": 1269,
+    "tok_out": 202,
+    "herramientas_ejecutadas": []
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\": [{\"id\": \"T61A\", \"resultado\": \"4,73\", \"justificacion\": \"Extracted '4,73' from 'La comision fue de 4,73 puntos'\"}, {\"id\": \"T15B\", \"resultado\": \"7,8\", \"justificacion\": \"Extracted '7,8' from 'La comision fue de 7,8 puntos'\"}, {\"id\": \"T40C\", \"resultado\": \"4,33\", \"justificacion\": \"Extracted '4,33' from 'una comision de 4,33 puntos'\"}, {\"id\": \"T89D\", \"resultado\": \"9,48\", \"justificacion\": \"Extracted '9,48' from 'La comision fue de 9,48 puntos'\"}, {\"id\": \"T28E\", \"resultado\": \"6,72\", \"justificacion\": \"Extracted '6,72' from 'Comision: 6,72 puntos por lado'\"}]}"
+  }
+ ]
+}

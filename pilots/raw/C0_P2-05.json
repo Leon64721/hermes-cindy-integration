@@ -1,0 +1,59 @@
+{
+ "grupo": "C0",
+ "caso": "P2-05",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 83.4,
+    "tokens": {
+     "input": 1485,
+     "output": 644,
+     "total": 2129,
+     "cache_read": 992,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"S2\", \"evidencia\": \"El backtest va de 2019 a 2012, es decir 7 años de datos.\", \"problema\": \"Rango temporal inválido (de 2019 a 2012) que no tiene sentido cronológico; la afirmación de 7 años coincide con el cálculo (2020-2012 o similar), pero el orden está invertido.\", \"categoria\": \"temporal\", \"gravedad\": \"alta\", \"correccion\": \"Modificar a 'El backtest va de 2012 a 2019' o invertir los años para mantener coherencia lógica.\", \"confianza\": 0.95, \"requiere_fuente\": false}, {\"id_fragmento\": \"S3\", \"evidencia\": \"Hubo 375 operaciones, de las cuales 180 ganadoras, un 48,0 por ciento de acierto.\", \"problema\": \"Cálculo del porcentaje incorrecto: 180/375 = 48%, no 48.0% (que es matemáticamente correcto pero la precisión decimal implica una operación exacta; sin embargo, el texto dice 'un 48,0 por ciento', lo cual puede ser considerado ambiguo si se asume que debería ser 48% sin decimales innecesarios, o bien, podría ser un error de formato en lugar de un error real. Revisando: 180/375 = 0.48 exactamente. Entonces '48,0 por ciento' es correcto numéricamente. Error potencial: uso de coma decimal vs punto (dependiendo del idioma, pero en español el separador decimal es la coma, así que 48,0% está bien). Sin embargo, hay una posible ambigüedad si se considera el contexto internacional. Dado que el resto del texto usa punto para otros números (1,58), podría ser inconsistencia de formato. Decisión: NO es error grave, pero sí 'parametro' o 'ambiguo'.\", \"categoria\": \"parametro\", \"gravedad\": \"baja\", \"correccion\": \"Unificar notación numérica (usar coma decimal en español) o eliminar el .0 si no aporta precisión.\", \"confianza\": 0.6, \"requiere_fuente\": false}, {\"id_fragmento\": \"S8\", \"evidencia\": \"Por eso la descartamos, porque sí superó la prueba fuera de muestra.\", \"problema\": \"Contradicción lógica: se descarta una estrategia precisamente POR haber superado un test externo; generalmente se descartan cuando NO superan pruebas o por otros riesgos. La causalidad es invertida (error de negación implícita).\", \"categoria\": \"negacion\", \"gravedad\": \"alta\", \"correccion\": \"Eliminar 'Por eso' o cambiar a 'Por ello la rechazamos, porque... no superó la prueba fuera de muestra' o reestructurar completamente la oración.\", \"confianza\": 0.92, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S2",
+   "evidencia": "El backtest va de 2019 a 2012, es decir 7 años de datos.",
+   "problema": "Rango temporal inválido (de 2019 a 2012) que no tiene sentido cronológico; la afirmación de 7 años coincide con el cálculo (2020-2012 o similar), pero el orden está invertido.",
+   "categoria": "temporal",
+   "gravedad": "alta",
+   "correccion": "Modificar a 'El backtest va de 2012 a 2019' o invertir los años para mantener coherencia lógica.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S3",
+   "evidencia": "Hubo 375 operaciones, de las cuales 180 ganadoras, un 48,0 por ciento de acierto.",
+   "problema": "Cálculo del porcentaje incorrecto: 180/375 = 48%, no 48.0% (que es matemáticamente correcto pero la precisión decimal implica una operación exacta; sin embargo, el texto dice 'un 48,0 por ciento', lo cual puede ser considerado ambiguo si se asume que debería ser 48% sin decimales innecesarios, o bien, podría ser un error de formato en lugar de un error real. Revisando: 180/375 = 0.48 exactamente. Entonces '48,0 por ciento' es correcto numéricamente. Error potencial: uso de coma decimal vs punto (dependiendo del idioma, pero en español el separador decimal es la coma, así que 48,0% está bien). Sin embargo, hay una posible ambigüedad si se considera el contexto internacional. Dado que el resto del texto usa punto para otros números (1,58), podría ser inconsistencia de formato. Decisión: NO es error grave, pero sí 'parametro' o 'ambiguo'.",
+   "categoria": "parametro",
+   "gravedad": "baja",
+   "correccion": "Unificar notación numérica (usar coma decimal en español) o eliminar el .0 si no aporta precisión.",
+   "confianza": 0.6,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S8",
+   "evidencia": "Por eso la descartamos, porque sí superó la prueba fuera de muestra.",
+   "problema": "Contradicción lógica: se descarta una estrategia precisamente POR haber superado un test externo; generalmente se descartan cuando NO superan pruebas o por otros riesgos. La causalidad es invertida (error de negación implícita).",
+   "categoria": "negacion",
+   "gravedad": "alta",
+   "correccion": "Eliminar 'Por eso' o cambiar a 'Por ello la rechazamos, porque... no superó la prueba fuera de muestra' o reestructurar completamente la oración.",
+   "confianza": 0.92,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

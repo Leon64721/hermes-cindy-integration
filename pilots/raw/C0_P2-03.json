@@ -1,0 +1,65 @@
+{
+ "grupo": "C0",
+ "caso": "P2-03",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 66.9,
+    "tokens": {
+     "input": 1480,
+     "output": 509,
+     "total": 1989,
+     "cache_read": 992,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"S2\", \"evidencia\": \"El backtest va de 2024 a 2014, es decir 10 años de datos.\", \"problema\": \"La dirección temporal es inválida (de 2024 hacia atrás hasta 2014 en formato estándar); los datos deben ir cronológicamente de fecha inicial a final.\", \"categoria\": \"temporal\", \"gravedad\": \"alta\", \"correccion\": \"El backtest debe ir de 2014 a 2024 o especificar claramente el orden cronológico invertido (menos probable).\", \"requiere_fuente\": true}, {\"id_fragmento\": \"S3\", \"evidencia\": \"Hubo 235 operaciones, de las cuales 111 ganadoras, un 76,2 por ciento de acierto.\", \"problema\": \"Cálculo matemático erróneo: 111 divididos entre 235 es aproximadamente 47,2%, no 76,2%.\", \"categoria\": \"numerico\", \"gravedad\": \"media\", \"correccion\": \"El porcentaje de acierto debería ser del 47,2% o el número de ganadoras debe ajustarse si el porcentaje es correcto.\", \"requiere_fuente\": false}, {\"id_fragmento\": \"S7\", \"evidencia\": \"Recordemos que el RSI resta dos medias móviles exponenciales.\", \"problema\": \"Definición técnica incorrecta: el RSI no se calcula restando medias móviles exponenciales, sino comparando medias de ganancias y pérdidas relativas.\", \"categoria\": \"termino\", \"gravedad\": \"alta\", \"correccion\": \"El RSI se basa en la relación entre promedios de ganancia y pérdida porcentuales sobre un periodo.\", \"requiere_fuente\": false}, {\"id_fragmento\": \"S8\", \"evidencia\": \"Por eso la descartamos, porque no superó la prueba fuera de muestra.\", \"problema\": \"La causalidad 'Por eso' es incoherente: el error anterior en S7 (definición del RSI) no explica que se descarte la estrategia por falla en out-of-sample; además, S2 ya mostró una posible inconsistencia cronológica que podría llevar a ese rechazo.\", \"categoria\": \"parametro\", \"gravedad\": \"media\", \"correccion\": \"Separar las razones: el error de backtesting temporal o los malos resultados fuera de muestra son causas independientes.\", \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S2",
+   "evidencia": "El backtest va de 2024 a 2014, es decir 10 años de datos.",
+   "problema": "La dirección temporal es inválida (de 2024 hacia atrás hasta 2014 en formato estándar); los datos deben ir cronológicamente de fecha inicial a final.",
+   "categoria": "temporal",
+   "gravedad": "alta",
+   "correccion": "El backtest debe ir de 2014 a 2024 o especificar claramente el orden cronológico invertido (menos probable).",
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "S3",
+   "evidencia": "Hubo 235 operaciones, de las cuales 111 ganadoras, un 76,2 por ciento de acierto.",
+   "problema": "Cálculo matemático erróneo: 111 divididos entre 235 es aproximadamente 47,2%, no 76,2%.",
+   "categoria": "numerico",
+   "gravedad": "media",
+   "correccion": "El porcentaje de acierto debería ser del 47,2% o el número de ganadoras debe ajustarse si el porcentaje es correcto.",
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S7",
+   "evidencia": "Recordemos que el RSI resta dos medias móviles exponenciales.",
+   "problema": "Definición técnica incorrecta: el RSI no se calcula restando medias móviles exponenciales, sino comparando medias de ganancias y pérdidas relativas.",
+   "categoria": "termino",
+   "gravedad": "alta",
+   "correccion": "El RSI se basa en la relación entre promedios de ganancia y pérdida porcentuales sobre un periodo.",
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S8",
+   "evidencia": "Por eso la descartamos, porque no superó la prueba fuera de muestra.",
+   "problema": "La causalidad 'Por eso' es incoherente: el error anterior en S7 (definición del RSI) no explica que se descarte la estrategia por falla en out-of-sample; además, S2 ya mostró una posible inconsistencia cronológica que podría llevar a ese rechazo.",
+   "categoria": "parametro",
+   "gravedad": "media",
+   "correccion": "Separar las razones: el error de backtesting temporal o los malos resultados fuera de muestra son causas independientes.",
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

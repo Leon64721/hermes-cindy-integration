@@ -1,0 +1,28 @@
+{
+ "cond": "D",
+ "tarea": 0,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 11.7,
+    "status": "OK",
+    "tok_in": 1246,
+    "tok_out": 160,
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "validacion": {
+    "json_sintactico": true,
+    "esquema_ok": true,
+    "ids_exactos": true,
+    "aciertos": 5,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": true
+   },
+   "crudo": "{\"resultados\": [{\"id\": \"R468\", \"clasificacion\": \"ALTO\", \"justificacion\": \"pais MX (no es XR/QZ) e importe 3477 >= 1000\"}, {\"id\": \"R994\", \"clasificacion\": \"REVISAR\", \"justificacion\": \"pais XR coincide con regla 1\"}, {\"id\": \"R916\", \"clasificacion\": \"BAJO\", \"justificacion\": \"pais PE y importe 56 < 100\"}, {\"id\": \"R575\", \"clasificacion\": \"BAJO\", \"justificacion\": \"pais PE e importe 12 < 100\"}, {\"id\": \"R273\", \"clasificacion\": \"REVISAR\", \"justificacion\": \"pais QZ coincide con regla 1\"}], \"verificado\": true}"
+  }
+ ]
+}

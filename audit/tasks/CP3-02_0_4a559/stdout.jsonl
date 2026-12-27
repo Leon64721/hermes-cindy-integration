@@ -1,0 +1,458 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:9b", "session_id": "", "timestamp": 1798346440335}
+{"type": "text", "text": "{\"", "timestamp": 1798346492473}
+{"type": "text", "text": "hall", "timestamp": 1798346492520}
+{"type": "text", "text": "az", "timestamp": 1798346492567}
+{"type": "text", "text": "gos", "timestamp": 1798346492613}
+{"type": "text", "text": "\":[{\"", "timestamp": 1798346492659}
+{"type": "text", "text": "id", "timestamp": 1798346492753}
+{"type": "text", "text": "_fragment", "timestamp": 1798346492753}
+{"type": "text", "text": "o", "timestamp": 1798346492798}
+{"type": "text", "text": "\":\"", "timestamp": 1798346492844}
+{"type": "text", "text": "M", "timestamp": 1798346492892}
+{"type": "text", "text": "2", "timestamp": 1798346492937}
+{"type": "text", "text": "\",\"", "timestamp": 1798346492983}
+{"type": "text", "text": "e", "timestamp": 1798346493077}
+{"type": "text", "text": "vid", "timestamp": 1798346493078}
+{"type": "text", "text": "encia", "timestamp": 1798346493121}
+{"type": "text", "text": "\":\"", "timestamp": 1798346493168}
+{"type": "text", "text": "Opt", "timestamp": 1798346493214}
+{"type": "text", "text": "imiz", "timestamp": 1798346493259}
+{"type": "text", "text": "amos", "timestamp": 1798346493305}
+{"type": "text", "text": " 1", "timestamp": 1798346493396}
+{"type": "text", "text": "2", "timestamp": 1798346493443}
+{"type": "text", "text": " par", "timestamp": 1798346493490}
+{"type": "text", "text": "ámetros", "timestamp": 1798346493536}
+{"type": "text", "text": " con", "timestamp": 1798346493583}
+{"type": "text", "text": " solo", "timestamp": 1798346493630}
+{"type": "text", "text": " 4", "timestamp": 1798346493723}
+{"type": "text", "text": "6", "timestamp": 1798346493768}
+{"type": "text", "text": " operaciones", "timestamp": 1798346493815}
+{"type": "text", "text": ".\",\"", "timestamp": 1798346493860}
+{"type": "text", "text": "pro", "timestamp": 1798346493907}
+{"type": "text", "text": "ble", "timestamp": 1798346493954}
+{"type": "text", "text": "ma", "timestamp": 1798346493998}
+{"type": "text", "text": "\":\"", "timestamp": 1798346494046}
+{"type": "text", "text": "Número", "timestamp": 1798346494092}
+{"type": "text", "text": " de", "timestamp": 1798346494139}
+{"type": "text", "text": " par", "timestamp": 1798346494183}
+{"type": "text", "text": "ámetros", "timestamp": 1798346494231}
+{"type": "text", "text": " optim", "timestamp": 1798346494277}
+{"type": "text", "text": "izados", "timestamp": 1798346494322}
+{"type": "text", "text": " (", "timestamp": 1798346494368}
+{"type": "text", "text": "1", "timestamp": 1798346494412}
+{"type": "text", "text": "2", "timestamp": 1798346494461}
+{"type": "text", "text": ")", "timestamp": 1798346494507}
+{"type": "text", "text": " representa", "timestamp": 1798346494554}
+{"type": "text", "text": " más", "timestamp": 1798346494601}
+{"type": "text", "text": " del", "timestamp": 1798346494646}
+{"type": "text", "text": " 2", "timestamp": 1798346494741}
+{"type": "text", "text": "5", "timestamp": 1798346494786}
+{"type": "text", "text": "%", "timestamp": 1798346494830}
+{"type": "text", "text": " de", "timestamp": 1798346494878}
+{"type": "text", "text": " las", "timestamp": 1798346494925}
+{"type": "text", "text": " muestras", "timestamp": 1798346494971}
+{"type": "text", "text": " tot", "timestamp": 1798346495017}
+{"type": "text", "text": "ales", "timestamp": 1798346495062}
+{"type": "text", "text": " (", "timestamp": 1798346495109}
+{"type": "text", "text": "4", "timestamp": 1798346495155}
+{"type": "text", "text": "6", "timestamp": 1798346495200}
+{"type": "text", "text": "),", "timestamp": 1798346495246}
+{"type": "text", "text": " riesgo", "timestamp": 1798346495293}
+{"type": "text", "text": " extremo", "timestamp": 1798346495338}
+{"type": "text", "text": " de", "timestamp": 1798346495385}
+{"type": "text", "text": " sobre", "timestamp": 1798346495432}
+{"type": "text", "text": "aj", "timestamp": 1798346495480}
+{"type": "text", "text": "uste", "timestamp": 1798346495526}
+{"type": "text", "text": "\",\"", "timestamp": 1798346495574}
+{"type": "text", "text": "categoria", "timestamp": 1798346495620}
+{"type": "text", "text": "\":\"", "timestamp": 1798346495667}
+{"type": "text", "text": "ERROR", "timestamp": 1798346495713}
+{"type": "text", "text": "_CONFIRM", "timestamp": 1798346495762}
+{"type": "text", "text": "ADO", "timestamp": 1798346495808}
+{"type": "text", "text": "\",\"", "timestamp": 1798346495853}
+{"type": "text", "text": "gr", "timestamp": 1798346495900}
+{"type": "text", "text": "aved", "timestamp": 1798346495947}
+{"type": "text", "text": "ad", "timestamp": 1798346495992}
+{"type": "text", "text": "\":\"", "timestamp": 1798346496038}
+{"type": "text", "text": "alta", "timestamp": 1798346496083}
+{"type": "text", "text": "\",\"", "timestamp": 1798346496129}
+{"type": "text", "text": "corre", "timestamp": 1798346496177}
+{"type": "text", "text": "ccion", "timestamp": 1798346496223}
+{"type": "text", "text": "\":\"", "timestamp": 1798346496269}
+{"type": "text", "text": "Reduc", "timestamp": 1798346496317}
+{"type": "text", "text": "ir", "timestamp": 1798346496361}
+{"type": "text", "text": " número", "timestamp": 1798346496407}
+{"type": "text", "text": " de", "timestamp": 1798346496454}
+{"type": "text", "text": " par", "timestamp": 1798346496499}
+{"type": "text", "text": "ámetros", "timestamp": 1798346496547}
+{"type": "text", "text": " a", "timestamp": 1798346496593}
+{"type": "text", "text": " optim", "timestamp": 1798346496641}
+{"type": "text", "text": "izar", "timestamp": 1798346496687}
+{"type": "text", "text": " o", "timestamp": 1798346496735}
+{"type": "text", "text": " aumentar", "timestamp": 1798346496781}
+{"type": "text", "text": " tamaño", "timestamp": 1798346496827}
+{"type": "text", "text": " mue", "timestamp": 1798346496875}
+{"type": "text", "text": "stral", "timestamp": 1798346496920}
+{"type": "text", "text": " para", "timestamp": 1798346496967}
+{"type": "text", "text": " valid", "timestamp": 1798346497013}
+{"type": "text", "text": "ación", "timestamp": 1798346497059}
+{"type": "text", "text": " externa", "timestamp": 1798346497105}
+{"type": "text", "text": "\",\"", "timestamp": 1798346497151}
+{"type": "text", "text": "conf", "timestamp": 1798346497197}
+{"type": "text", "text": "ianza", "timestamp": 1798346497244}
+{"type": "text", "text": "\":", "timestamp": 1798346497291}
+{"type": "text", "text": "0", "timestamp": 1798346497337}
+{"type": "text", "text": ".", "timestamp": 1798346497382}
+{"type": "text", "text": "9", "timestamp": 1798346497428}
+{"type": "text", "text": ",\"", "timestamp": 1798346497473}
+{"type": "text", "text": "requ", "timestamp": 1798346497521}
+{"type": "text", "text": "iere", "timestamp": 1798346497567}
+{"type": "text", "text": "_fu", "timestamp": 1798346497612}
+{"type": "text", "text": "ente", "timestamp": 1798346497659}
+{"type": "text", "text": "\":", "timestamp": 1798346497707}
+{"type": "text", "text": "false", "timestamp": 1798346497753}
+{"type": "text", "text": "},{\"", "timestamp": 1798346497800}
+{"type": "text", "text": "id", "timestamp": 1798346497893}
+{"type": "text", "text": "_fragment", "timestamp": 1798346497893}
+{"type": "text", "text": "o", "timestamp": 1798346497940}
+{"type": "text", "text": "\":\"", "timestamp": 1798346497986}
+{"type": "text", "text": "M", "timestamp": 1798346498032}
+{"type": "text", "text": "3", "timestamp": 1798346498078}
+{"type": "text", "text": "\",\"", "timestamp": 1798346498125}
+{"type": "text", "text": "e", "timestamp": 1798346498218}
+{"type": "text", "text": "vid", "timestamp": 1798346498218}
+{"type": "text", "text": "encia", "timestamp": 1798346498262}
+{"type": "text", "text": "\":\"", "timestamp": 1798346498310}
+{"type": "text", "text": "A", "timestamp": 1798346498355}
+{"type": "text", "text": "just", "timestamp": 1798346498402}
+{"type": "text", "text": "amos", "timestamp": 1798346498447}
+{"type": "text", "text": " los", "timestamp": 1798346498494}
+{"type": "text", "text": " par", "timestamp": 1798346498539}
+{"type": "text", "text": "ámetros", "timestamp": 1798346498587}
+{"type": "text", "text": " sobre", "timestamp": 1798346498633}
+{"type": "text", "text": " 2", "timestamp": 1798346498726}
+{"type": "text", "text": "0", "timestamp": 1798346498771}
+{"type": "text", "text": "1", "timestamp": 1798346498818}
+{"type": "text", "text": "7", "timestamp": 1798346498865}
+{"type": "text", "text": "-", "timestamp": 1798346498913}
+{"type": "text", "text": "2", "timestamp": 1798346498963}
+{"type": "text", "text": "0", "timestamp": 1798346499011}
+{"type": "text", "text": "2", "timestamp": 1798346499060}
+{"type": "text", "text": "1", "timestamp": 1798346499107}
+{"type": "text", "text": ",", "timestamp": 1798346499154}
+{"type": "text", "text": " que", "timestamp": 1798346499202}
+{"type": "text", "text": " es", "timestamp": 1798346499248}
+{"type": "text", "text": " también", "timestamp": 1798346499293}
+{"type": "text", "text": " nuestro", "timestamp": 1798346499340}
+{"type": "text", "text": " período", "timestamp": 1798346499386}
+{"type": "text", "text": " de", "timestamp": 1798346499432}
+{"type": "text", "text": " evaluación", "timestamp": 1798346499477}
+{"type": "text", "text": " final", "timestamp": 1798346499523}
+{"type": "text", "text": ".\",\"", "timestamp": 1798346499570}
+{"type": "text", "text": "pro", "timestamp": 1798346499615}
+{"type": "text", "text": "ble", "timestamp": 1798346499663}
+{"type": "text", "text": "ma", "timestamp": 1798346499711}
+{"type": "text", "text": "\":\"", "timestamp": 1798346499757}
+{"type": "text", "text": "S", "timestamp": 1798346499801}
+{"type": "text", "text": "obre", "timestamp": 1798346499852}
+{"type": "text", "text": "aj", "timestamp": 1798346499899}
+{"type": "text", "text": "uste", "timestamp": 1798346499946}
+{"type": "text", "text": " confirmado", "timestamp": 1798346499991}
+{"type": "text", "text": ":", "timestamp": 1798346513938}
+{"type": "text", "text": " se", "timestamp": 1798346513943}
+{"type": "text", "text": " ajust", "timestamp": 1798346513943}
+{"type": "text", "text": "an", "timestamp": 1798346513943}
+{"type": "text", "text": " par", "timestamp": 1798346513943}
+{"type": "text", "text": "ámetros", "timestamp": 1798346513943}
+{"type": "text", "text": " usando", "timestamp": 1798346513943}
+{"type": "text", "text": " exactamente", "timestamp": 1798346513943}
+{"type": "text", "text": " el", "timestamp": 1798346513943}
+{"type": "text", "text": " mismo", "timestamp": 1798346513943}
+{"type": "text", "text": " periodo", "timestamp": 1798346513943}
+{"type": "text", "text": " para", "timestamp": 1798346513943}
+{"type": "text", "text": " validar", "timestamp": 1798346513943}
+{"type": "text", "text": " (", "timestamp": 1798346513943}
+{"type": "text", "text": "data", "timestamp": 1798346513943}
+{"type": "text", "text": " contamination", "timestamp": 1798346513943}
+{"type": "text", "text": ")\",\"", "timestamp": 1798346513943}
+{"type": "text", "text": "categoria", "timestamp": 1798346513943}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513943}
+{"type": "text", "text": "ERROR", "timestamp": 1798346513943}
+{"type": "text", "text": "_CONFIRM", "timestamp": 1798346513943}
+{"type": "text", "text": "ADO", "timestamp": 1798346513943}
+{"type": "text", "text": "\",\"", "timestamp": 1798346513943}
+{"type": "text", "text": "gr", "timestamp": 1798346513943}
+{"type": "text", "text": "aved", "timestamp": 1798346513943}
+{"type": "text", "text": "ad", "timestamp": 1798346513943}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513943}
+{"type": "text", "text": "alta", "timestamp": 1798346513943}
+{"type": "text", "text": "\",\"", "timestamp": 1798346513943}
+{"type": "text", "text": "corre", "timestamp": 1798346513943}
+{"type": "text", "text": "ccion", "timestamp": 1798346513943}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513943}
+{"type": "text", "text": "Us", "timestamp": 1798346513943}
+{"type": "text", "text": "ar", "timestamp": 1798346513943}
+{"type": "text", "text": " período", "timestamp": 1798346513943}
+{"type": "text", "text": " distinto", "timestamp": 1798346513943}
+{"type": "text", "text": " para", "timestamp": 1798346513943}
+{"type": "text", "text": " valid", "timestamp": 1798346513943}
+{"type": "text", "text": "ación", "timestamp": 1798346513943}
+{"type": "text", "text": " o", "timestamp": 1798346513943}
+{"type": "text", "text": " separ", "timestamp": 1798346513943}
+{"type": "text", "text": "ar", "timestamp": 1798346513943}
+{"type": "text", "text": " entrenamiento", "timestamp": 1798346513943}
+{"type": "text", "text": "/pr", "timestamp": 1798346513943}
+{"type": "text", "text": "ueba", "timestamp": 1798346513943}
+{"type": "text", "text": " en", "timestamp": 1798346513943}
+{"type": "text", "text": " sub", "timestamp": 1798346513943}
+{"type": "text", "text": "per", "timestamp": 1798346513943}
+{"type": "text", "text": "í", "timestamp": 1798346513943}
+{"type": "text", "text": "odos", "timestamp": 1798346513943}
+{"type": "text", "text": " no", "timestamp": 1798346513943}
+{"type": "text", "text": " super", "timestamp": 1798346513943}
+{"type": "text", "text": "puestos", "timestamp": 1798346513943}
+{"type": "text", "text": "\",\"", "timestamp": 1798346513943}
+{"type": "text", "text": "conf", "timestamp": 1798346513943}
+{"type": "text", "text": "ianza", "timestamp": 1798346513943}
+{"type": "text", "text": "\":", "timestamp": 1798346513943}
+{"type": "text", "text": "0", "timestamp": 1798346513943}
+{"type": "text", "text": ".", "timestamp": 1798346513943}
+{"type": "text", "text": "9", "timestamp": 1798346513943}
+{"type": "text", "text": "5", "timestamp": 1798346513943}
+{"type": "text", "text": ",\"", "timestamp": 1798346513943}
+{"type": "text", "text": "requ", "timestamp": 1798346513943}
+{"type": "text", "text": "iere", "timestamp": 1798346513943}
+{"type": "text", "text": "_fu", "timestamp": 1798346513943}
+{"type": "text", "text": "ente", "timestamp": 1798346513943}
+{"type": "text", "text": "\":", "timestamp": 1798346513943}
+{"type": "text", "text": "false", "timestamp": 1798346513943}
+{"type": "text", "text": "},{\"", "timestamp": 1798346513943}
+{"type": "text", "text": "id", "timestamp": 1798346513943}
+{"type": "text", "text": "_fragment", "timestamp": 1798346513943}
+{"type": "text", "text": "o", "timestamp": 1798346513943}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513943}
+{"type": "text", "text": "M", "timestamp": 1798346513943}
+{"type": "text", "text": "5", "timestamp": 1798346513943}
+{"type": "text", "text": "\",\"", "timestamp": 1798346513943}
+{"type": "text", "text": "e", "timestamp": 1798346513943}
+{"type": "text", "text": "vid", "timestamp": 1798346513943}
+{"type": "text", "text": "encia", "timestamp": 1798346513943}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513943}
+{"type": "text", "text": "Con", "timestamp": 1798346513943}
+{"type": "text", "text": " una", "timestamp": 1798346513943}
+{"type": "text", "text": " sola", "timestamp": 1798346513943}
+{"type": "text", "text": " prueba", "timestamp": 1798346513943}
+{"type": "text", "text": " en", "timestamp": 1798346513943}
+{"type": "text", "text": " EUR", "timestamp": 1798346513943}
+{"type": "text", "text": "USD", "timestamp": 1798346513943}
+{"type": "text", "text": " conclu", "timestamp": 1798346513943}
+{"type": "text", "text": "imos", "timestamp": 1798346513943}
+{"type": "text", "text": " que", "timestamp": 1798346513943}
+{"type": "text", "text": " la", "timestamp": 1798346513943}
+{"type": "text", "text": " estrategia", "timestamp": 1798346513943}
+{"type": "text", "text": " funciona", "timestamp": 1798346513943}
+{"type": "text", "text": " en", "timestamp": 1798346513943}
+{"type": "text", "text": " cualquier", "timestamp": 1798346513944}
+{"type": "text", "text": " mercado", "timestamp": 1798346513944}
+{"type": "text", "text": ".\",\"", "timestamp": 1798346513944}
+{"type": "text", "text": "pro", "timestamp": 1798346513944}
+{"type": "text", "text": "ble", "timestamp": 1798346513944}
+{"type": "text", "text": "ma", "timestamp": 1798346513944}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513944}
+{"type": "text", "text": "General", "timestamp": 1798346513944}
+{"type": "text", "text": "ización", "timestamp": 1798346513944}
+{"type": "text", "text": " de", "timestamp": 1798346513944}
+{"type": "text", "text": " resultados", "timestamp": 1798346513944}
+{"type": "text", "text": " desde", "timestamp": 1798346513944}
+{"type": "text", "text": " un", "timestamp": 1798346513944}
+{"type": "text", "text": " solo", "timestamp": 1798346513944}
+{"type": "text", "text": " par", "timestamp": 1798346513944}
+{"type": "text", "text": "/div", "timestamp": 1798346513944}
+{"type": "text", "text": "isa", "timestamp": 1798346513944}
+{"type": "text", "text": " a", "timestamp": 1798346513944}
+{"type": "text", "text": " todos", "timestamp": 1798346513944}
+{"type": "text", "text": " los", "timestamp": 1798346513944}
+{"type": "text", "text": " mercados", "timestamp": 1798346513944}
+{"type": "text", "text": " sin", "timestamp": 1798346513944}
+{"type": "text", "text": " valid", "timestamp": 1798346513944}
+{"type": "text", "text": "ación", "timestamp": 1798346513944}
+{"type": "text", "text": " cruz", "timestamp": 1798346513944}
+{"type": "text", "text": "ada", "timestamp": 1798346513944}
+{"type": "text", "text": " de", "timestamp": 1798346513944}
+{"type": "text", "text": " instrumentos", "timestamp": 1798346513944}
+{"type": "text", "text": "\",\"", "timestamp": 1798346513944}
+{"type": "text", "text": "categoria", "timestamp": 1798346513944}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513944}
+{"type": "text", "text": "ERROR", "timestamp": 1798346513944}
+{"type": "text", "text": "_CONFIRM", "timestamp": 1798346513944}
+{"type": "text", "text": "ADO", "timestamp": 1798346513944}
+{"type": "text", "text": "\",\"", "timestamp": 1798346513944}
+{"type": "text", "text": "gr", "timestamp": 1798346513944}
+{"type": "text", "text": "aved", "timestamp": 1798346513944}
+{"type": "text", "text": "ad", "timestamp": 1798346513944}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513944}
+{"type": "text", "text": "media", "timestamp": 1798346513944}
+{"type": "text", "text": "\",\"", "timestamp": 1798346513944}
+{"type": "text", "text": "corre", "timestamp": 1798346513944}
+{"type": "text", "text": "ccion", "timestamp": 1798346513944}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513944}
+{"type": "text", "text": "Pr", "timestamp": 1798346513944}
+{"type": "text", "text": "ueba", "timestamp": 1798346513944}
+{"type": "text", "text": " en", "timestamp": 1798346513944}
+{"type": "text", "text": " múltiples", "timestamp": 1798346513944}
+{"type": "text", "text": " pares", "timestamp": 1798346513944}
+{"type": "text", "text": " de", "timestamp": 1798346513944}
+{"type": "text", "text": " divis", "timestamp": 1798346513944}
+{"type": "text", "text": "as", "timestamp": 1798346513944}
+{"type": "text", "text": " antes", "timestamp": 1798346513944}
+{"type": "text", "text": " de", "timestamp": 1798346513944}
+{"type": "text", "text": " general", "timestamp": 1798346513944}
+{"type": "text", "text": "izar", "timestamp": 1798346513944}
+{"type": "text", "text": " conclusion", "timestamp": 1798346513944}
+{"type": "text", "text": "es", "timestamp": 1798346513944}
+{"type": "text", "text": "\",\"", "timestamp": 1798346513944}
+{"type": "text", "text": "conf", "timestamp": 1798346513944}
+{"type": "text", "text": "ianza", "timestamp": 1798346513944}
+{"type": "text", "text": "\":", "timestamp": 1798346513944}
+{"type": "text", "text": "0", "timestamp": 1798346513944}
+{"type": "text", "text": ".", "timestamp": 1798346513944}
+{"type": "text", "text": "9", "timestamp": 1798346513944}
+{"type": "text", "text": ",\"", "timestamp": 1798346513944}
+{"type": "text", "text": "requ", "timestamp": 1798346513945}
+{"type": "text", "text": "iere", "timestamp": 1798346513945}
+{"type": "text", "text": "_fu", "timestamp": 1798346513945}
+{"type": "text", "text": "ente", "timestamp": 1798346513945}
+{"type": "text", "text": "\":", "timestamp": 1798346513945}
+{"type": "text", "text": "false", "timestamp": 1798346513945}
+{"type": "text", "text": "},{\"", "timestamp": 1798346513945}
+{"type": "text", "text": "id", "timestamp": 1798346513945}
+{"type": "text", "text": "_fragment", "timestamp": 1798346513945}
+{"type": "text", "text": "o", "timestamp": 1798346513945}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513945}
+{"type": "text", "text": "M", "timestamp": 1798346513945}
+{"type": "text", "text": "7", "timestamp": 1798346513945}
+{"type": "text", "text": "\",\"", "timestamp": 1798346513945}
+{"type": "text", "text": "e", "timestamp": 1798346513945}
+{"type": "text", "text": "vid", "timestamp": 1798346513945}
+{"type": "text", "text": "encia", "timestamp": 1798346513945}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513945}
+{"type": "text", "text": "Normal", "timestamp": 1798346513945}
+{"type": "text", "text": "izamos", "timestamp": 1798346513946}
+{"type": "text", "text": " los", "timestamp": 1798346513946}
+{"type": "text", "text": " precios", "timestamp": 1798346513946}
+{"type": "text", "text": " con", "timestamp": 1798346513946}
+{"type": "text", "text": " la", "timestamp": 1798346513946}
+{"type": "text", "text": " media", "timestamp": 1798346513946}
+{"type": "text", "text": " y", "timestamp": 1798346513946}
+{"type": "text", "text": " la", "timestamp": 1798346513946}
+{"type": "text", "text": " des", "timestamp": 1798346513946}
+{"type": "text", "text": "vi", "timestamp": 1798346513946}
+{"type": "text", "text": "ación", "timestamp": 1798346513946}
+{"type": "text", "text": " estándar", "timestamp": 1798346513946}
+{"type": "text", "text": " de", "timestamp": 1798346513946}
+{"type": "text", "text": " todo", "timestamp": 1798346513946}
+{"type": "text", "text": " el", "timestamp": 1798346513946}
+{"type": "text", "text": " período", "timestamp": 1798346513946}
+{"type": "text", "text": " 2", "timestamp": 1798346513946}
+{"type": "text", "text": "0", "timestamp": 1798346513946}
+{"type": "text", "text": "1", "timestamp": 1798346513946}
+{"type": "text", "text": "2", "timestamp": 1798346513946}
+{"type": "text", "text": "-", "timestamp": 1798346513946}
+{"type": "text", "text": "2", "timestamp": 1798346513946}
+{"type": "text", "text": "0", "timestamp": 1798346513946}
+{"type": "text", "text": "2", "timestamp": 1798346513946}
+{"type": "text", "text": "1", "timestamp": 1798346513946}
+{"type": "text", "text": ",", "timestamp": 1798346513946}
+{"type": "text", "text": " y", "timestamp": 1798346513946}
+{"type": "text", "text": " luego", "timestamp": 1798346513946}
+{"type": "text", "text": " divid", "timestamp": 1798346513946}
+{"type": "text", "text": "imos", "timestamp": 1798346513946}
+{"type": "text", "text": " en", "timestamp": 1798346513946}
+{"type": "text", "text": " entrenamiento", "timestamp": 1798346513946}
+{"type": "text", "text": " hasta", "timestamp": 1798346513946}
+{"type": "text", "text": " 2", "timestamp": 1798346513946}
+{"type": "text", "text": "0", "timestamp": 1798346513946}
+{"type": "text", "text": "1", "timestamp": 1798346513946}
+{"type": "text", "text": "7", "timestamp": 1798346513946}
+{"type": "text", "text": " y", "timestamp": 1798346513946}
+{"type": "text", "text": " prueba", "timestamp": 1798346513946}
+{"type": "text", "text": " desde", "timestamp": 1798346513946}
+{"type": "text", "text": " 2", "timestamp": 1798346513946}
+{"type": "text", "text": "0", "timestamp": 1798346513946}
+{"type": "text", "text": "1", "timestamp": 1798346513946}
+{"type": "text", "text": "7", "timestamp": 1798346513946}
+{"type": "text", "text": ".\",\"", "timestamp": 1798346513946}
+{"type": "text", "text": "pro", "timestamp": 1798346513946}
+{"type": "text", "text": "ble", "timestamp": 1798346513946}
+{"type": "text", "text": "ma", "timestamp": 1798346513946}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513946}
+{"type": "text", "text": "F", "timestamp": 1798346513946}
+{"type": "text", "text": "uga", "timestamp": 1798346513946}
+{"type": "text", "text": " de", "timestamp": 1798346513946}
+{"type": "text", "text": " datos", "timestamp": 1798346513946}
+{"type": "text", "text": " por", "timestamp": 1798346513946}
+{"type": "text", "text": " normal", "timestamp": 1798346513946}
+{"type": "text", "text": "ización", "timestamp": 1798346513946}
+{"type": "text", "text": " usando", "timestamp": 1798346513946}
+{"type": "text", "text": " información", "timestamp": 1798346513946}
+{"type": "text", "text": " del", "timestamp": 1798346513946}
+{"type": "text", "text": " periodo", "timestamp": 1798346513946}
+{"type": "text", "text": " completo", "timestamp": 1798346513946}
+{"type": "text", "text": " antes", "timestamp": 1798346513946}
+{"type": "text", "text": " de", "timestamp": 1798346513946}
+{"type": "text", "text": " división", "timestamp": 1798346513946}
+{"type": "text", "text": " train", "timestamp": 1798346513946}
+{"type": "text", "text": "/test", "timestamp": 1798346513946}
+{"type": "text", "text": "\",\"", "timestamp": 1798346513946}
+{"type": "text", "text": "categoria", "timestamp": 1798346513946}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513946}
+{"type": "text", "text": "ERROR", "timestamp": 1798346513946}
+{"type": "text", "text": "_CONFIRM", "timestamp": 1798346513946}
+{"type": "text", "text": "ADO", "timestamp": 1798346513946}
+{"type": "text", "text": "\",\"", "timestamp": 1798346513946}
+{"type": "text", "text": "gr", "timestamp": 1798346513946}
+{"type": "text", "text": "aved", "timestamp": 1798346513946}
+{"type": "text", "text": "ad", "timestamp": 1798346513946}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513946}
+{"type": "text", "text": "media", "timestamp": 1798346513946}
+{"type": "text", "text": "\",\"", "timestamp": 1798346513946}
+{"type": "text", "text": "corre", "timestamp": 1798346513946}
+{"type": "text", "text": "ccion", "timestamp": 1798346513946}
+{"type": "text", "text": "\":\"", "timestamp": 1798346513946}
+{"type": "text", "text": "Normal", "timestamp": 1798346513946}
+{"type": "text", "text": "izar", "timestamp": 1798346513946}
+{"type": "text", "text": " por", "timestamp": 1798346513946}
+{"type": "text", "text": " separado", "timestamp": 1798346513946}
+{"type": "text", "text": " para", "timestamp": 1798346513946}
+{"type": "text", "text": " cada", "timestamp": 1798346513946}
+{"type": "text", "text": " conjunto", "timestamp": 1798346513946}
+{"type": "text", "text": " (", "timestamp": 1798346513946}
+{"type": "text", "text": "entren", "timestamp": 1798346513946}
+{"type": "text", "text": "amiento", "timestamp": 1798346513946}
+{"type": "text", "text": "/pr", "timestamp": 1798346513946}
+{"type": "text", "text": "ueba", "timestamp": 1798346513946}
+{"type": "text", "text": ")", "timestamp": 1798346513946}
+{"type": "text", "text": " sin", "timestamp": 1798346513946}
+{"type": "text", "text": " usar", "timestamp": 1798346513946}
+{"type": "text", "text": " estad", "timestamp": 1798346513946}
+{"type": "text", "text": "ísticas", "timestamp": 1798346513946}
+{"type": "text", "text": " del", "timestamp": 1798346513946}
+{"type": "text", "text": " futuro", "timestamp": 1798346513946}
+{"type": "text", "text": "\",\"", "timestamp": 1798346513946}
+{"type": "text", "text": "conf", "timestamp": 1798346513946}
+{"type": "text", "text": "ianza", "timestamp": 1798346513946}
+{"type": "text", "text": "\":", "timestamp": 1798346513946}
+{"type": "text", "text": "0", "timestamp": 1798346513946}
+{"type": "text", "text": ".", "timestamp": 1798346513946}
+{"type": "text", "text": "8", "timestamp": 1798346513946}
+{"type": "text", "text": "5", "timestamp": 1798346513946}
+{"type": "text", "text": ",\"", "timestamp": 1798346513946}
+{"type": "text", "text": "requ", "timestamp": 1798346513946}
+{"type": "text", "text": "iere", "timestamp": 1798346513946}
+{"type": "text", "text": "_fu", "timestamp": 1798346513946}
+{"type": "text", "text": "ente", "timestamp": 1798346513946}
+{"type": "text", "text": "\":", "timestamp": 1798346513947}
+{"type": "text", "text": "false", "timestamp": 1798346513947}
+{"type": "text", "text": "}", "timestamp": 1798346513947}
+{"type": "text", "text": "]}", "timestamp": 1798346513947}
+{"type": "result", "session_id": "local-144bf5645c402f3ed83d8f828539e3416d80d791931e0f61d56f60861127a135", "exit_code": 0, "text": "{\"hallazgos\":[{\"id_fragmento\":\"M2\",\"evidencia\":\"Optimizamos 12 parámetros con solo 46 operaciones.\",\"problema\":\"Número de parámetros optimizados (12) representa más del 25% de las muestras totales (46), riesgo extremo de sobreajuste\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Reducir número de parámetros a optimizar o aumentar tamaño muestral para validación externa\",\"confianza\":0.9,\"requiere_fuente\":false},{\"id_fragmento\":\"M3\",\"evidencia\":\"Ajustamos los parámetros sobre 2017-2021, que es también nuestro período de evaluación final.\",\"problema\":\"Sobreajuste confirmado: se ajustan parámetros usando exactamente el mismo periodo para validar (data contamination)\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Usar período distinto para validación o separar entrenamiento/prueba en subperíodos no superpuestos\",\"confianza\":0.95,\"requiere_fuente\":false},{\"id_fragmento\":\"M5\",\"evidencia\":\"Con una sola prueba en EURUSD concluimos que la estrategia funciona en cualquier mercado.\",\"problema\":\"Generalización de resultados desde un solo par/divisa a todos los mercados sin validación cruzada de instrumentos\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"media\",\"correccion\":\"Prueba en múltiples pares de divisas antes de generalizar conclusiones\",\"confianza\":0.9,\"requiere_fuente\":false},{\"id_fragmento\":\"M7\",\"evidencia\":\"Normalizamos los precios con la media y la desviación estándar de todo el período 2012-2021, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017.\",\"problema\":\"Fuga de datos por normalización usando información del periodo completo antes de división train/test\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"media\",\"correccion\":\"Normalizar por separado para cada conjunto (entrenamiento/prueba) sin usar estadísticas del futuro\",\"confianza\":0.85,\"requiere_fuente\":false}]}", "tokens": {"input": 1525, "output": 1516, "total": 3041, "cache_read": 0, "cache_write": 0}, "duration_ms": 73705, "timestamp": 1798346514040}

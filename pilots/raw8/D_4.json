@@ -1,0 +1,28 @@
+{
+ "cond": "D",
+ "tarea": 4,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 12.6,
+    "status": "OK",
+    "tok_in": 1248,
+    "tok_out": 178,
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "validacion": {
+    "json_sintactico": true,
+    "esquema_ok": true,
+    "ids_exactos": true,
+    "aciertos": 4,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": true
+   },
+   "crudo": "{\"resultados\": [{\"id\": \"R383\", \"clasificacion\": \"ALTO\", \"justificacion\": \"Pais PE, importe 2306 >= 1000\"}, {\"id\": \"R803\", \"clasificacion\": \"MEDIO\", \"justificacion\": \"Pais PE, importe 131 >= 100\"}, {\"id\": \"R642\", \"clasificacion\": \"ALTO\", \"justificacion\": \"Pais PE, importe 3732 >= 1000\"}, {\"id\": \"R929\", \"clasificacion\": \"REVISAR\", \"justificacion\": \"Pais XR, regla de revisación aplica independientemente del importe\"}, {\"id\": \"R759\", \"clasificacion\": \"BAJO\", \"justificacion\": \"Pais ES e importe 886 < 1000 y >= 100\"}], \"verificado\": true}"
+  }
+ ]
+}

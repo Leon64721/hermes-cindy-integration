@@ -1,0 +1,2 @@
+Prueba sintetica. [MOCK:BADJSON]
+Responde SOLO con un objeto JSON con las claves: summary, ok

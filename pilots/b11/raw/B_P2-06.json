@@ -1,0 +1,35 @@
+{
+ "grupo": "B",
+ "caso": "P2-06",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 7.3,
+    "carga_s": 0.0,
+    "prefill_s": 1.0,
+    "gen_s": 6.25,
+    "tok_in": 522,
+    "tok_out": 135,
+    "tok_s_gen": 21.6
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"S7\",\"evidencia\":\"un valor cercano a dos indica fuerte autocorrelacion\",\"problema\":\"Confusión conceptual grave: un valor de Durbin-Watson cercano a 2 indica ausencia de autocorrelación, no presencia. Valores cercanos a 0 indican autocorrelación positiva y cercanos a 4 negativa.\",\"categoria\":\"indicador\",\"gravedad\":\"alta\",\"correccion\":\"un valor cercano a dos indica ausencia de autocorrelación (o un valor cercano a cero indica fuerte autocorrelación positiva)\",\"confianza\":0.95,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S7",
+   "evidencia": "un valor cercano a dos indica fuerte autocorrelacion",
+   "problema": "Confusión conceptual grave: un valor de Durbin-Watson cercano a 2 indica ausencia de autocorrelación, no presencia. Valores cercanos a 0 indican autocorrelación positiva y cercanos a 4 negativa.",
+   "categoria": "indicador",
+   "gravedad": "alta",
+   "correccion": "un valor cercano a dos indica ausencia de autocorrelación (o un valor cercano a cero indica fuerte autocorrelación positiva)",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

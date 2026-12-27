@@ -1,0 +1,76 @@
+{
+ "task_id": "CP3-01_0_5def5",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Los resultados no incluyen spread, comisiones ni swaps.",
+    "problema": "Las métricas de rendimiento presentadas omiten costes de transacción inevitables, invalidando su aplicabilidad para estrategias reales (backtest vs trading real).",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Calcular y reportar retornos netos ajustados por fricción del mercado.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "El resultado es estadísticamente significativo.",
+    "problema": "Requiere evidencia cuantitativa (p-valor, intervalo de confianza) para sustentar la afirmación, actual no proporcionada; asume significancia sin datos subyacentes.",
+    "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+    "gravedad": "media",
+    "correccion": "Incluir estadísticas del test utilizado (t-stat, p-valores exactos).",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "el indicador causa los rallies.",
+    "problema": "Inferencia de causalidad basada únicamente en precedencia temporal (post hoc ergo propter hoc), sin pruebas de causalidad estadística (Granger, etc.).",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Realizar tests formales de causalidad o demostrar control de variables confusoras.",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M6",
+    "evidencia": "que equivalen a 26 puntos del índice sin ninguna conversión.",
+    "problema": "Conversión implícita incorrecta entre unidades (pips vs puntos) de un activo subyacente, ignorando el tick size o el contrato específico del broker.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "media",
+    "correccion": "Verificar las especificaciones contractuales del índice DAX (tick size, conversión a moneda base) para la gestión de riesgo.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 450,
+  "malformed_lines": 0,
+  "session_id": "local-a52a6aacff773e82df6efb99d585266da2f794823beb2ddafbec6899b201bfd6",
+  "tokens": {
+   "input": 1423,
+   "output": 7073,
+   "total": 8496,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 337258,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 338.934,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

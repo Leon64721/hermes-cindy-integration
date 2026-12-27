@@ -1,0 +1,29 @@
+{
+ "task_id": "B04can_7597ce01",
+ "status": "CANCELLED",
+ "findings": null,
+ "evidence": {
+  "return_code": 1,
+  "events": 1,
+  "malformed_lines": 0,
+  "session_id": "",
+  "tokens": null,
+  "hermes_duration_ms": null,
+  "model_reported": "mock-model"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [
+  "cancelada"
+ ],
+ "duration": 8.151,
+ "model_used": "mock-model",
+ "provider_used": "custom@http://127.0.0.1:11555/v1",
+ "tools_executed": []
+}

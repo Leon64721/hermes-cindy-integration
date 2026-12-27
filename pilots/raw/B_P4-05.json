@@ -1,0 +1,55 @@
+{
+ "grupo": "B",
+ "caso": "P4-05",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 17.4,
+    "carga_s": 0.0,
+    "prefill_s": 0.91,
+    "gen_s": 16.25,
+    "tok_in": 447,
+    "tok_out": 346,
+    "tok_s_gen": 21.3
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"variacion_pct\",\"evidencia\":\"return (b - a) / a * 100\",\"problema\":\"División por cero si 'a' es 0, causando excepción ZeroDivisionError. Además, no maneja el caso de datos faltantes.\",\"categoria\":\"excepcion/casos_vacios\",\"gravedad\":\"alta\",\"correccion\":\"Agregar validación: if a == 0: return None o manejar con try/except y devolver NaN.\",\"confianza\":1,\"requiere_fuente\":false},{\"id_fragmento\":\"media_ultimos\",\"evidencia\":\"return sum(xs[-n:]) / n\",\"problema\":\"División por cero si 'n' es 0. Además, si len(xs) < n, xs[-n:] devuelve una lista vacía y la división por n (que podría ser 0 o no) falla; si n=0 se divide por cero.\",\"categoria\":\"excepcion/casos_vacios\",\"gravedad\":\"alta\",\"correccion\":\"Validar que n > 0 y len(xs) >= n antes de calcular, retornando None o NaN en caso contrario.\",\"confianza\":1,\"requiere_fuente\":false},{\"id_fragmento\":\"desv_muestral\",\"evidencia\":\"m = sum(xs) / len(xs)\",\"problema\":\"División por cero si xs está vacío (len(xs) == 0).\",\"categoria\":\"excepcion/casos_vacios\",\"gravedad\":\"alta\",\"correccion\":\"Agregar condición: if not xs: return None.\",\"confianza\":1,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "variacion_pct",
+   "evidencia": "return (b - a) / a * 100",
+   "problema": "División por cero si 'a' es 0, causando excepción ZeroDivisionError. Además, no maneja el caso de datos faltantes.",
+   "categoria": "excepcion/casos_vacios",
+   "gravedad": "alta",
+   "correccion": "Agregar validación: if a == 0: return None o manejar con try/except y devolver NaN.",
+   "confianza": 1,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "media_ultimos",
+   "evidencia": "return sum(xs[-n:]) / n",
+   "problema": "División por cero si 'n' es 0. Además, si len(xs) < n, xs[-n:] devuelve una lista vacía y la división por n (que podría ser 0 o no) falla; si n=0 se divide por cero.",
+   "categoria": "excepcion/casos_vacios",
+   "gravedad": "alta",
+   "correccion": "Validar que n > 0 y len(xs) >= n antes de calcular, retornando None o NaN en caso contrario.",
+   "confianza": 1,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "desv_muestral",
+   "evidencia": "m = sum(xs) / len(xs)",
+   "problema": "División por cero si xs está vacío (len(xs) == 0).",
+   "categoria": "excepcion/casos_vacios",
+   "gravedad": "alta",
+   "correccion": "Agregar condición: if not xs: return None.",
+   "confianza": 1,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

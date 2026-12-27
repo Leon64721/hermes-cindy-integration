@@ -1,0 +1,29 @@
+{
+ "cond": "A",
+ "tarea": 3,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 9.4,
+    "ttft_s": 0.64,
+    "carga_s": 0.0,
+    "prefill_s": 0.6,
+    "gen_s": 8.74,
+    "tok_in": 241,
+    "tok_out": 174
+   },
+   "validacion": {
+    "json_sintactico": true,
+    "esquema_ok": true,
+    "ids_exactos": true,
+    "aciertos": 4,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": false
+   },
+   "crudo": "{\"resultados\":[{\"id\":\"R216\",\"clasificacion\":\"MEDIO\",\"justificacion\":\"Pais MX (no XR/QZ), importe 313 >= 100.\"},{\"id\":\"R386\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais ES (no XR/QZ), importe 1025 >= 1000.\"},{\"id\":\"R774\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais XR coincide con regla 1.\"},{\"id\":\"R707\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais XR coincide con regla 1.\"},{\"id\":\"R888\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais ES (no XR/QZ), importe 730 >= 1000.\"}]}"
+  }
+ ]
+}

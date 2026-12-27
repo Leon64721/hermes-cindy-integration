@@ -1,0 +1,66 @@
+{
+ "task_id": "CP4-02_0_0f9d5",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "tasa_acierto",
+    "evidencia": "return ganadoras / total * 100",
+    "problema": "división por cero cuando total == 0 levanta ZeroDivisionError, no hay manejo de caso vacío",
+    "categoria": "casos vacios",
+    "gravedad": "alta",
+    "correccion": "agregar if total == 0: raise ValueError('total no puede ser 0') o retornar 0.0 con aviso",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "media_ultimos",
+    "evidencia": "return sum(xs[-n:]) / n",
+    "problema": "si xs está vacío (len == 0) o n > len(xs), xs[-n:] retorna todos los elementos, luego división por n puede dar resultado incorrecto; además si n <= 0 la lógica falla",
+    "categoria": "inicializacion/casos vacios",
+    "gravedad": "media",
+    "correccion": "agregar validación: if not xs or n <= 0: raise ValueError('xs vacío o n inválido'); n = min(n, len(xs))",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "max_drawdown",
+    "evidencia": "peak = equity[0]",
+    "problema": "acceso a equity[0] sin chequear si equity está vacío levanta IndexError silencioso (no avisado al usuario)",
+    "categoria": "casos vacios",
+    "gravedad": "media",
+    "correccion": "agregar if not equity: return 0.0 (o raise ValueError('equity vacío')) antes de acceder a [0]",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 354,
+  "malformed_lines": 0,
+  "session_id": "local-6ea3b0f77be949fb8e290043ae4b4de0f7a5a509e0576c6dae78d9996e37cf0d",
+  "tokens": {
+   "input": 1448,
+   "output": 910,
+   "total": 2358,
+   "cache_read": 966,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 44492,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 46.105,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

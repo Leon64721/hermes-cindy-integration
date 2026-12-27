@@ -1,0 +1,76 @@
+{
+ "task_id": "C0P3-02_42619",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Optimizamos 12 parámetros con solo 46 operaciones.",
+    "problema": "El número de grados de libertad (46 - 1 = 45) es menor que los parámetros ajustados (12), lo que hace la optimización estadísticamente insostenible y el riesgo de sobreajuste extremo es total.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Reducir el número de parámetros o aumentar significativamente las operaciones disponibles para asegurar grados de libertad positivos.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "Ajustamos los parámetros sobre 2017-2021, que es también nuestro período de evaluación final.",
+    "problema": "Se entrena el modelo utilizando exactamente los mismos datos del tiempo en los que se valida su rendimiento, eliminando cualquier poder predictivo externo y validando una estrategia inexistente.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Realizar la optimización de parámetros (in-sample) en un período anterior al período de evaluación final (out-of-sample), utilizando el último periodo solo para pruebas ciegas.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Con una sola prueba en EURUSD concluimos que la estrategia funciona en cualquier mercado.",
+    "problema": "Generalizar un resultado basado en un único activo (EURUSD) a todos los mercados carece de fundamento estadístico y es confirmación sesgada; el rendimiento varía drásticamente entre pares de divisas.",
+    "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+    "gravedad": "alta",
+    "correccion": "Ejecutar pruebas de robustez en múltiples pares de activos, clases de activos (acciones, bonos) y regímenes de mercado antes de hacer conclusiones generales.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M7",
+    "evidencia": "Normalizamos los precios con la media y la desviación estándar de todo el período 2012-2021, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017.",
+    "problema": "Incluir datos del período de prueba (2017-2021) para calcular la estandarización introduce datos de prueba en la fase de construcción del modelo, provocando fuga de datos (data leakage).",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "media",
+    "correccion": "Calcular los parámetros de normalización (media y desviación estándar) utilizando únicamente los datos del período de entrenamiento (hasta 2017) y aplicarlos estrictamente al período de prueba.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 601,
+  "malformed_lines": 0,
+  "session_id": "local-be7c3ef0a64ef2a1021e16f44fb4b151ee1cf06525af9b2cdc574ebdddb6ba6f",
+  "tokens": {
+   "input": 1527,
+   "output": 609,
+   "total": 2136,
+   "cache_read": 996,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 77886,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 79.496,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

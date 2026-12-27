@@ -1,0 +1,234 @@
+[
+ {
+  "escalon_objetivo_tok": 2000,
+  "doc": 0,
+  "contradiccion_real": true,
+  "metricas": {
+   "total_s": 22.6,
+   "ttft_s": 17.7,
+   "prefill_s": 6.05,
+   "gen_s": 4.95,
+   "carga_s": 11.64,
+   "tok_in": 2030,
+   "tok_out": 83
+  },
+  "aciertos": {
+   "inicio": false,
+   "mitad": false,
+   "final": false,
+   "contradiccion": true
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 9.3,
+  "crudo": "{\n  \"q_inicio\": \"\",\n  \"q_mitad\": \"\",\n  \"q_final\": \"\",\n  \"hay_contradiccion\": true,\n  \"evidencia_contradiccion\": \"RESUMEN INICIAL: El total de casos revisados fue 888. CONCLUSIONES: En total se revisaron 996 casos.\"\n}"
+ },
+ {
+  "escalon_objetivo_tok": 2000,
+  "doc": 1,
+  "contradiccion_real": false,
+  "metricas": {
+   "total_s": 7.2,
+   "ttft_s": 4.73,
+   "prefill_s": 4.66,
+   "gen_s": 2.5,
+   "carga_s": 0.0,
+   "tok_in": 2025,
+   "tok_out": 50
+  },
+  "aciertos": {
+   "inicio": false,
+   "mitad": false,
+   "final": false,
+   "contradiccion": true
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 9.0,
+  "crudo": "{\n  \"q_inicio\": \"\",\n  \"q_mitad\": \"\",\n  \"q_final\": \"\",\n  \"hay_contradiccion\": false,\n  \"evidencia_contradiccion\": \"\"\n}"
+ },
+ {
+  "escalon_objetivo_tok": 4000,
+  "doc": 0,
+  "contradiccion_real": true,
+  "metricas": {
+   "total_s": 14.9,
+   "ttft_s": 10.61,
+   "prefill_s": 10.57,
+   "gen_s": 4.28,
+   "carga_s": 0.0,
+   "tok_in": 3915,
+   "tok_out": 83
+  },
+  "aciertos": {
+   "inicio": false,
+   "mitad": false,
+   "final": false,
+   "contradiccion": true
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 8.6,
+  "crudo": "{\n  \"q_inicio\": \"\",\n  \"q_mitad\": \"\",\n  \"q_final\": \"\",\n  \"hay_contradiccion\": true,\n  \"evidencia_contradiccion\": \"RESUMEN INICIAL: El total de casos revisados fue 405. CONCLUSIONES: En total se revisaron 451 casos.\"\n}"
+ },
+ {
+  "escalon_objetivo_tok": 4000,
+  "doc": 1,
+  "contradiccion_real": false,
+  "metricas": {
+   "total_s": 13.2,
+   "ttft_s": 10.68,
+   "prefill_s": 10.56,
+   "gen_s": 2.53,
+   "carga_s": 0.0,
+   "tok_in": 3915,
+   "tok_out": 50
+  },
+  "aciertos": {
+   "inicio": false,
+   "mitad": false,
+   "final": false,
+   "contradiccion": true
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 8.7,
+  "crudo": "{\n  \"q_inicio\": \"\",\n  \"q_mitad\": \"\",\n  \"q_final\": \"\",\n  \"hay_contradiccion\": false,\n  \"evidencia_contradiccion\": \"\"\n}"
+ },
+ {
+  "escalon_objetivo_tok": 8000,
+  "doc": 0,
+  "contradiccion_real": true,
+  "metricas": {
+   "total_s": 30.8,
+   "ttft_s": 26.49,
+   "prefill_s": 26.44,
+   "gen_s": 4.3,
+   "carga_s": 0.0,
+   "tok_in": 7592,
+   "tok_out": 83
+  },
+  "aciertos": {
+   "inicio": false,
+   "mitad": false,
+   "final": false,
+   "contradiccion": true
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 8.4,
+  "crudo": "{\n  \"q_inicio\": \"\",\n  \"q_mitad\": \"\",\n  \"q_final\": \"\",\n  \"hay_contradiccion\": true,\n  \"evidencia_contradiccion\": \"RESUMEN INICIAL: El total de casos revisados fue 665. CONCLUSIONES: En total se revisaron 758 casos.\"\n}"
+ },
+ {
+  "escalon_objetivo_tok": 8000,
+  "doc": 1,
+  "contradiccion_real": false,
+  "metricas": {
+   "total_s": 30.9,
+   "ttft_s": 26.55,
+   "prefill_s": 26.43,
+   "gen_s": 4.31,
+   "carga_s": 0.0,
+   "tok_in": 7593,
+   "tok_out": 83
+  },
+  "aciertos": {
+   "inicio": false,
+   "mitad": false,
+   "final": false,
+   "contradiccion": false
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 8.1,
+  "crudo": "{\n  \"q_inicio\": \"\",\n  \"q_mitad\": \"\",\n  \"q_final\": \"\",\n  \"hay_contradiccion\": true,\n  \"evidencia_contradiccion\": \"RESUMEN INICIAL: El total de casos revisados fue 708. CONCLUSIONES: En total se revisaron 708 casos.\"\n}"
+ },
+ {
+  "escalon_objetivo_tok": 16000,
+  "doc": 0,
+  "contradiccion_real": true,
+  "metricas": {
+   "total_s": 82.2,
+   "ttft_s": 77.58,
+   "prefill_s": 77.45,
+   "gen_s": 4.62,
+   "carga_s": 0.0,
+   "tok_in": 14954,
+   "tok_out": 83
+  },
+  "aciertos": {
+   "inicio": false,
+   "mitad": false,
+   "final": false,
+   "contradiccion": true
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 7.8,
+  "crudo": "{\n  \"q_inicio\": \"\",\n  \"q_mitad\": \"\",\n  \"q_final\": \"\",\n  \"hay_contradiccion\": true,\n  \"evidencia_contradiccion\": \"RESUMEN INICIAL: El total de casos revisados fue 629. CONCLUSIONES: En total se revisaron 725 casos.\"\n}"
+ },
+ {
+  "escalon_objetivo_tok": 16000,
+  "doc": 1,
+  "contradiccion_real": false,
+  "metricas": {
+   "total_s": 79.3,
+   "ttft_s": 76.64,
+   "prefill_s": 76.45,
+   "gen_s": 2.71,
+   "carga_s": 0.0,
+   "tok_in": 14956,
+   "tok_out": 50
+  },
+  "aciertos": {
+   "inicio": false,
+   "mitad": false,
+   "final": false,
+   "contradiccion": true
+  },
+  "ollama_ps": [
+   {
+    "vram_gib": 5.54,
+    "size_gib": 7.0,
+    "ctx": 65536
+   }
+  ],
+  "ram_libre_gib": 7.1,
+  "crudo": "{\n  \"q_inicio\": \"\",\n  \"q_mitad\": \"\",\n  \"q_final\": \"\",\n  \"hay_contradiccion\": false,\n  \"evidencia_contradiccion\": \"\"\n}"
+ }
+]

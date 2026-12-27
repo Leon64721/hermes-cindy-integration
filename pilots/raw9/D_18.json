@@ -1,0 +1,36 @@
+{
+ "cond": "D",
+ "tarea": 18,
+ "familia": "porcentajes",
+ "esperado": {
+  "T59A": "0.39",
+  "T87B": "0.38",
+  "T26C": "0.247",
+  "T37D": "NULL",
+  "T19E": "0.09"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 11.5,
+    "status": "OK",
+    "tok_in": 1203,
+    "tok_out": 133,
+    "herramientas_ejecutadas": []
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\": [{\"id\": \"T59A\", \"resultado\": \"0.39\", \"justificacion\": \"fracción decimal de 39 por ciento\"}, {\"id\": \"T87B\", \"resultado\": \"0.38\", \"justificacion\": \"fracción decimal de 38 %\"}, {\"id\": \"T26C\", \"resultado\": \"0.247\", \"justificacion\": \"fracción decimal de 24,7 %\"}, {\"id\": \"T37D\", \"resultado\": \"NULL\", \"justificacion\": \"sin valor numérico convertible\"}, {\"id\": \"T19E\", \"resultado\": \"0.09\", \"justificacion\": \"fracción decimal de 9 %\"}]}"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "cond": "D",
+ "tarea": 12,
+ "familia": "fechas",
+ "esperado": {
+  "T63A": "2024-08-17",
+  "T77B": "2024-02-08",
+  "T86C": "2025-05-02",
+  "T31D": "2024-02-01",
+  "T94E": "2026-02-23"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 16.4,
+    "status": "OK",
+    "tok_in": 1225,
+    "tok_out": 256,
+    "herramientas_ejecutadas": []
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 3,
+    "incorrectos": 2,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {
+     "T86C": {
+      "esperado": "2025-05-02",
+      "obtenido": "INVALIDA"
+     },
+     "T94E": {
+      "esperado": "2026-02-23",
+      "obtenido": "INVALIDA"
+     }
+    }
+   },
+   "crudo": "{\"registros\": [{\"id\": \"T63A\", \"resultado\": \"2024-08-17\", \"justificacion\": \"Ya estaba en ISO\"}, {\"id\": \"T77B\", \"resultado\": \"2024-02-08\", \"justificacion\": \"Normalizado de texto '8 de febrero de 2024'\"}, {\"id\": \"T86C\", \"resultado\": \"INVALIDA\", \"justificacion\": \"No existe el dia 2 en mayo (mes menor a 29) y es 5/2025, no 02/05; si 02-05-2025 es valido pero formato indica DD/MM entonces seria 2 de mayo? Reevaluacion: 02/05 suele ser DD/MM en contexto latino (Europa), lo que da dia 2 mayo 2025. Correccion: VALIDA.\"}, {\"id\": \"T31D\", \"resultado\": \"2024-02-01\", \"justificacion\": \"Normalizado de DD/MM/AAAA\"}, {\"id\": \"T94E\", \"resultado\": \"INVALIDA\", \"justificacion\": \"No existe el dia 23 en febrero (28 o 29 dias)\"}]}"
+  }
+ ]
+}

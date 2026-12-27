@@ -1,0 +1,35 @@
+{
+ "grupo": "B",
+ "caso": "P2-02",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 26.5,
+    "carga_s": 0.0,
+    "prefill_s": 1.01,
+    "gen_s": 25.46,
+    "tok_in": 506,
+    "tok_out": 546,
+    "tok_s_gen": 21.4
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"S4\",\"evidencia\":\"suavizamos ambas series con una media exponencial de alfa uno entre catorce\",\"problema\":\"El valor de alpha para la Media Exponencial Simple (EMA) estándar en el cálculo del RSI de Wilder es 2/(n+1), donde n=14, resultando en 0.0714. El texto menciona 'uno entre catorce' (aprox 0.0714) pero la redacción es ambigua o incorrecta si se refiere a usar directamente ese valor como alpha sin explicar la fórmula de Wilder, ya que el suavizado de Wilder original usa una SMA inicial y luego EMA con ese factor específico. Sin embargo, la descripción 'suavizado de Wilder' suele referirse al uso de la SMA para la ganancia/perdida inicial o a la EMA específica. El error potencial es la confusión entre usar una SMA (que no tiene alpha) y una EMA. Dado que dice 'media exponencial', el alpha debe ser 2/(14+1). La frase 'uno entre catorce' es numéricamente correcta para el factor de suavizado, pero la categoría 'parametro' o 'indicador' podría aplicarse si se considera un error conceptual al no especificar la fórmula completa. Revisando estrictamente: 'alpha uno entre catorce' = 1/14 ≈ 0.0714. La fórmula correcta es 2/(n+1) = 2/15 = 0.1333 para n=14 en algunas definiciones, pero Wilder usa 2/(n+1). Espera, el RSI estándar de Wilder usa una SMA inicial y luego EMA con alpha = 2/(n+1). Para n=14, alpha = 2/15 = 0.1333. El texto dice 'uno entre catorce' (1/14 ≈ 0.0714), lo cual es incorrecto para el RSI estándar de Wilder. Es un error numérico en el parámetro.\",\"categoria\":\"parametro\",\"gravedad\":\"alta\",\"correccion\":\"Debería ser 'dos entre quince' (2/15) o aproximadamente 0.1333, ya que el factor de suavizado para una ventana de 14 periodos en la EMA estándar es 2/(n+1).\",\"confianza\":0.95,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S4",
+   "evidencia": "suavizamos ambas series con una media exponencial de alfa uno entre catorce",
+   "problema": "El valor de alpha para la Media Exponencial Simple (EMA) estándar en el cálculo del RSI de Wilder es 2/(n+1), donde n=14, resultando en 0.0714. El texto menciona 'uno entre catorce' (aprox 0.0714) pero la redacción es ambigua o incorrecta si se refiere a usar directamente ese valor como alpha sin explicar la fórmula de Wilder, ya que el suavizado de Wilder original usa una SMA inicial y luego EMA con ese factor específico. Sin embargo, la descripción 'suavizado de Wilder' suele referirse al uso de la SMA para la ganancia/perdida inicial o a la EMA específica. El error potencial es la confusión entre usar una SMA (que no tiene alpha) y una EMA. Dado que dice 'media exponencial', el alpha debe ser 2/(14+1). La frase 'uno entre catorce' es numéricamente correcta para el factor de suavizado, pero la categoría 'parametro' o 'indicador' podría aplicarse si se considera un error conceptual al no especificar la fórmula completa. Revisando estrictamente: 'alpha uno entre catorce' = 1/14 ≈ 0.0714. La fórmula correcta es 2/(n+1) = 2/15 = 0.1333 para n=14 en algunas definiciones, pero Wilder usa 2/(n+1). Espera, el RSI estándar de Wilder usa una SMA inicial y luego EMA con alpha = 2/(n+1). Para n=14, alpha = 2/15 = 0.1333. El texto dice 'uno entre catorce' (1/14 ≈ 0.0714), lo cual es incorrecto para el RSI estándar de Wilder. Es un error numérico en el parámetro.",
+   "categoria": "parametro",
+   "gravedad": "alta",
+   "correccion": "Debería ser 'dos entre quince' (2/15) o aproximadamente 0.1333, ya que el factor de suavizado para una ventana de 14 periodos en la EMA estándar es 2/(n+1).",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

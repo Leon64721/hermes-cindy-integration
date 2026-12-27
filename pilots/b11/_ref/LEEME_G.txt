@@ -1,0 +1,18 @@
+P2-01: 3 fragmentos con error/ambiguedad de 8
+P2-02: 0 fragmentos con error/ambiguedad de 8
+P2-03: 1 fragmentos con error/ambiguedad de 8
+P2-04: 4 fragmentos con error/ambiguedad de 9
+P2-05: 3 fragmentos con error/ambiguedad de 7
+P2-06: 2 fragmentos con error/ambiguedad de 8
+P3-01: 4 fragmentos no-OK de 7
+P3-02: 0 fragmentos no-OK de 6
+P3-03: 4 fragmentos no-OK de 7
+P3-04: 4 fragmentos no-OK de 6
+P3-05: 4 fragmentos no-OK de 9
+P3-06: 3 fragmentos no-OK de 6
+P4-01: 2 funciones ERROR de 5
+P4-02: 2 funciones ERROR de 5
+P4-03: 3 funciones ERROR de 6
+P4-04: 2 funciones ERROR de 5
+P4-05: 3 funciones ERROR de 5
+P4-06: 3 funciones ERROR de 6

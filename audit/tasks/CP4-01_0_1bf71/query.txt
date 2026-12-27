@@ -1,0 +1,62 @@
+Eres revisor de codigo Python de un laboratorio de estadistica y trading. NO ejecutes nada. Revisa cada funcion y detecta errores funcionales: indices, desplazamientos temporales (look-ahead), comparaciones, valores predeterminados, inicializacion, unidades, redondeo, estadistica, interpretacion de resultados de una API, casos vacios y errores silenciosos. Usa como id_fragmento el NOMBRE de la funcion con el problema. Reporta SOLO funciones cuyo comportamiento VIOLA su especificacion; las sugerencias opcionales de robustez, estilo o rendimiento NO son defectos y no deben reportarse.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+ESPECIFICACION:
+normalizar_porcentaje(valor, es_fraccion=False): devuelve el valor expresado en porcentaje. Si es_fraccion es True, el valor viene como fraccion (0.25 = 25%) y se multiplica por 100; si es False se devuelve tal cual.
+media_movil(valores, n): devuelve una lista del mismo largo que valores. La posicion i contiene la media de los n valores que terminan en i (incluido valores[i]); las primeras n-1 posiciones son None. Lista vacia -> []. n <= 0 -> ValueError.
+deduplicar_registros(registros, clave): registros es una lista de dicts; conserva solo el primer registro de cada valor de r[clave], respetando el orden original. Lista vacia -> [].
+dias_entre(f1, f2): f1 y f2 son cadenas 'AAAA-MM-DD'. Devuelve el numero entero de dias desde f1 hasta f2 (positivo si f2 es posterior a f1, negativo si es anterior).
+mediana(valores): mediana de la lista; con cantidad par de elementos, promedio de los dos centrales. Lista vacia -> None.
+
+CODIGO:
+from datetime import date
+
+
+def normalizar_porcentaje(valor, es_fraccion=False):
+    if es_fraccion:
+        return valor * 100
+    return valor
+
+
+def media_movil(valores, n):
+    if n <= 0:
+        raise ValueError("n debe ser positivo")
+    resultado = []
+    for i in range(len(valores)):
+        if i < n:
+            resultado.append(None)
+        else:
+            ventana = valores[i - n:i]
+            resultado.append(sum(ventana) / n)
+    return resultado
+
+
+def deduplicar_registros(registros, clave):
+    vistos = []
+    resultado = []
+    for r in registros:
+        k = r[clave]
+        if k not in vistos:
+            vistos.append(k)
+            resultado.append(r)
+    return resultado
+
+
+def dias_entre(f1, f2):
+    a = date.fromisoformat(f1)
+    b = date.fromisoformat(f2)
+    return (a - b).days
+
+
+def mediana(valores):
+    if not valores:
+        return None
+    s = sorted(valores)
+    n = len(s)
+    medio = n // 2
+    if n % 2 == 1:
+        return s[medio]
+    return (s[medio - 1] + s[medio]) / 2
+
+Responde SOLO con un objeto JSON con las claves: hallazgos

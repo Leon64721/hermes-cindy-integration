@@ -1,0 +1,1 @@
+Objetivo sintetico: revisa si la cifra de aciertos del informe F1 es coherente. Delega UNA tarea a un investigador de evidencia y OTRA a un verificador de cifras, y consolida.

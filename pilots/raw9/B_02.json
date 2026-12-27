@@ -1,0 +1,35 @@
+{
+ "cond": "B",
+ "tarea": 2,
+ "familia": "fechas",
+ "esperado": {
+  "T12A": "2024-08-26",
+  "T52B": "INVALIDA",
+  "T31C": "2026-03-26",
+  "T64D": "2024-11-28",
+  "T68E": "2025-02-15"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 7.3,
+    "ttft_s": 0.65,
+    "tok_in": 222,
+    "tok_out": 134
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T12A\",\"resultado\":\"2024-08-26\",\"justificacion\":\"Fecha válida\"},{\"id\":\"T52B\",\"resultado\":\"INVALIDA\",\"justificacion\":\"Febrero no tiene 31 días\"},{\"id\":\"T31C\",\"resultado\":\"2026-03-26\",\"justificacion\":\"Fecha válida\"},{\"id\":\"T64D\",\"resultado\":\"2024-11-28\",\"justificacion\":\"Fecha válida\"},{\"id\":\"T68E\",\"resultado\":\"2025-02-15\",\"justificacion\":\"Fecha válida\"}]}"
+  }
+ ]
+}

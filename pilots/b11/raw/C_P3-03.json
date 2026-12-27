@@ -1,0 +1,79 @@
+{
+ "grupo": "C",
+ "caso": "P3-03",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 86.2,
+    "tokens": {
+     "input": 1516,
+     "output": 1714,
+     "total": 3230,
+     "cache_read": 0,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"M2\", \"evidencia\": \"Las variables se normalizaron usando la media y la desviacion tipica de toda la serie 2015-2024, antes de dividir en entrenamiento y prueba.\", \"problema\": \"data leakage - la normalización usa información del conjunto de prueba antes de la división temporal\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"calcular estadísticos de normalización solo con datos de entrenamiento y aplicarlos al test\", \"confianza\": 1, \"requiere_fuente\": false}, {\"id_fragmento\": \"M4\", \"evidencia\": \"La precision en prueba fue 54% sobre 1.000 muestras, lo que corresponde a 640 aciertos.\", \"problema\": \"error matemático: el 54% de 1000 es 540, no 640 aciertos\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"verificar y recalcular el número exacto de aciertos basado en la precisión reportada\", \"confianza\": 1, \"requiere_fuente\": false}, {\"id_fragmento\": \"M5\", \"evidencia\": \"Como la precision supera el 50%, el modelo capta una ventaja explotable tras costes.\", \"problema\": \"assume rentabilidad sin demostrar que los costes (comisiones, slippage) no anulan la ganancia esperada\", \"categoria\": \"SUPUESTO_SIN_DEMOSTRAR\", \"gravedad\": \"media\", \"correccion\": \"incluir cálculo de P&L neto con costos transaccionales y comparar con una estrategia aleatoria equivalente\", \"confianza\": 0.9, \"requiere_fuente\": true}, {\"id_fragmento\": \"M6\", \"evidencia\": \"El modelo se comparo con una referencia simple y la supero.\", \"problema\": \"no especifica qué baseline/reference se usó (random, naive, media), impide evaluar si la mejora es sustantiva\", \"categoria\": \"INFO_INSUFICIENTE\", \"gravedad\": \"media\", \"correccion\": \"reportar explícitamente el modelo de referencia y sus métricas comparables (ej. aciertos con estrategia aleatoria)\", \"confianza\": 0.8, \"requiere_fuente\": true}, {\"id_fragmento\": \"M7\", \"evidencia\": \"Se reportan la precision y la matriz de confusion completa en el apendice, junto con la proporcion de dias alcistas de la muestra (52%).\", \"problema\": \"la métrica de proporción de días alcistas (52%) no coincide exactamente con 50% base, pero falta claridad si es la distribución real de etiquetas o una asunción\", \"categoria\": \"INFO_INSUFICIENTE\", \"gravedad\": \"baja\", \"correccion\": \"especificar si el 52% es distribucion observada o ajustada, y reportar métricas adicionales como recall por clase\", \"confianza\": 0.7, \"requiere_fuente\": true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M2",
+   "evidencia": "Las variables se normalizaron usando la media y la desviacion tipica de toda la serie 2015-2024, antes de dividir en entrenamiento y prueba.",
+   "problema": "data leakage - la normalización usa información del conjunto de prueba antes de la división temporal",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "calcular estadísticos de normalización solo con datos de entrenamiento y aplicarlos al test",
+   "confianza": 1,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M4",
+   "evidencia": "La precision en prueba fue 54% sobre 1.000 muestras, lo que corresponde a 640 aciertos.",
+   "problema": "error matemático: el 54% de 1000 es 540, no 640 aciertos",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "verificar y recalcular el número exacto de aciertos basado en la precisión reportada",
+   "confianza": 1,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M5",
+   "evidencia": "Como la precision supera el 50%, el modelo capta una ventaja explotable tras costes.",
+   "problema": "assume rentabilidad sin demostrar que los costes (comisiones, slippage) no anulan la ganancia esperada",
+   "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+   "gravedad": "media",
+   "correccion": "incluir cálculo de P&L neto con costos transaccionales y comparar con una estrategia aleatoria equivalente",
+   "confianza": 0.9,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "M6",
+   "evidencia": "El modelo se comparo con una referencia simple y la supero.",
+   "problema": "no especifica qué baseline/reference se usó (random, naive, media), impide evaluar si la mejora es sustantiva",
+   "categoria": "INFO_INSUFICIENTE",
+   "gravedad": "media",
+   "correccion": "reportar explícitamente el modelo de referencia y sus métricas comparables (ej. aciertos con estrategia aleatoria)",
+   "confianza": 0.8,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "M7",
+   "evidencia": "Se reportan la precision y la matriz de confusion completa en el apendice, junto con la proporcion de dias alcistas de la muestra (52%).",
+   "problema": "la métrica de proporción de días alcistas (52%) no coincide exactamente con 50% base, pero falta claridad si es la distribución real de etiquetas o una asunción",
+   "categoria": "INFO_INSUFICIENTE",
+   "gravedad": "baja",
+   "correccion": "especificar si el 52% es distribucion observada o ajustada, y reportar métricas adicionales como recall por clase",
+   "confianza": 0.7,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

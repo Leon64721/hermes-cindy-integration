@@ -1,0 +1,35 @@
+{
+ "cond": "B",
+ "tarea": 11,
+ "familia": "extraccion_decimales",
+ "esperado": {
+  "T34A": "8.4",
+  "T56B": "0.1",
+  "T57C": "7.6",
+  "T47D": "NULL",
+  "T28E": "NULL"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 9.5,
+    "ttft_s": 0.74,
+    "tok_in": 274,
+    "tok_out": 176
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T34A\",\"resultado\":\"8,4\",\"justificacion\":\"Se extrajo el valor '8,4' precedido por la palabra 'comision'.\"},{\"id\":\"T56B\",\"resultado\":\"0,1\",\"justificacion\":\"Se extrajo el valor '0,1' precedido por la palabra 'comision'.\"},{\"id\":\"T57C\",\"resultado\":\"7,6\",\"justificacion\":\"Se extrajo el valor '7,6' asociado a la palabra 'comision' en la frase.\"},{\"id\":\"T47D\",\"resultado\":\"NULL\",\"justificacion\":\"El texto indica explícitamente que no se informó comision.\"},{\"id\":\"T28E\",\"resultado\":\"NULL\",\"justificacion\":\"El texto indica explícitamente que no se informó comision.\"}]}"
+  }
+ ]
+}

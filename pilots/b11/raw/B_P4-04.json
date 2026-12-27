@@ -1,0 +1,75 @@
+{
+ "grupo": "B",
+ "caso": "P4-04",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 36.4,
+    "carga_s": 0.0,
+    "prefill_s": 1.93,
+    "gen_s": 34.48,
+    "tok_in": 925,
+    "tok_out": 741,
+    "tok_s_gen": 21.5
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"varianza_muestral\",\"evidencia\":\"return sum((v - m) ** 2 for v in x) / len(x)\",\"problema\":\"Usa el divisor n (len(x)) en lugar de n-1, violando la especificación de varianza muestral.\",\"categoria\":\"estadistica\",\"gravedad\":\"alta\",\"correccion\":\"Cambiar el denominador a len(x) - 1\",\"confianza\":1.0,\"requiere_fuente\":false},{\"id_fragmento\":\"desviacion_anualizada\",\"evidencia\":\"return statistics.stdev(ret_diarios)\",\"problema\":\"Usa la desviación poblacional (divisor n) de statistics.stdev en lugar de la muestral (divisor n-1), lo que subestima el resultado.\",\"categoria\":\"estadistica\",\"gravedad\":\"alta\",\"correccion\":\"Implementar cálculo manual con divisor n-1 o usar statistics.pstdev solo si se ajusta el escalado, pero idealmente calcular manualmente: math.sqrt(sum((v-m)**2)/(n-1))\",\"confianza\":1.0,\"requiere_fuente\":false},{\"id_fragmento\":\"percentil\",\"evidencia\":\"k = max(1, math.ceil(p / 100 * len(ordenados)))\\n    return ordenados[k - 1]\",\"problema\":\"La fórmula de interpolación/índice no corresponde al 'método del rango más cercano' estándar (que suele usar floor o interp lineal simple), y el uso de ceil con max(1) puede sesgar los percentiles altos hacia arriba artificialmente en lugar de aproximar el valor real. Además, la especificación pide devolver el elemento k-esimo base 1, pero la lógica de índice no es robusta para p=0 (que debería dar el mínimo).\",\"categoria\":\"estadistica\",\"gravedad\":\"media\",\"correccion\":\"Implementar interpolación lineal estándar o método 'nearest rank' explícito según definición estadística aceptada.\",\"confianza\":0.8,\"requiere_fuente\":false},{\"id_fragmento\":\"z_scores\",\"evidencia\":\"desv = statistics.stdev(x) or 1.0\",\"problema\":\"Uso de 'or 1.0' para manejar desviación cero es incorrecto: si la desviación es 0 (datos constantes), el resultado matemático es indefinido (división por cero), pero la especificación dice devolver lista de ceros. El código actual devuelve [0.0]*len(x) solo si len<2, no si desv==0. Además, statistics.stdev usa n-1, lo cual es correcto, pero la lógica de fallback rompe la especificación de comportamiento ante datos constantes.\",\"categoria\":\"estadistica\",\"gravedad\":\"media\",\"correccion\":\"Añadir condición explícita: if desv == 0: return [0.0] * len(x)\",\"confianza\":0.9,\"requiere_fuente\":false},{\"id_fragmento\":\"intervalo_confianza_media\",\"evidencia\":\"error = z * s / len(x)\",\"problema\":\"El error estándar se calcula como s / sqrt(n), no como s / n. El código usa división por n, lo que produce intervalos demasiado estrechos.\",\"categoria\":\"estadistica\",\"gravedad\":\"alta\",\"correccion\":\"Cambiar a: math.sqrt(len(x)) en el denominador del error estándar\",\"confianza\":1.0,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "varianza_muestral",
+   "evidencia": "return sum((v - m) ** 2 for v in x) / len(x)",
+   "problema": "Usa el divisor n (len(x)) en lugar de n-1, violando la especificación de varianza muestral.",
+   "categoria": "estadistica",
+   "gravedad": "alta",
+   "correccion": "Cambiar el denominador a len(x) - 1",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "desviacion_anualizada",
+   "evidencia": "return statistics.stdev(ret_diarios)",
+   "problema": "Usa la desviación poblacional (divisor n) de statistics.stdev en lugar de la muestral (divisor n-1), lo que subestima el resultado.",
+   "categoria": "estadistica",
+   "gravedad": "alta",
+   "correccion": "Implementar cálculo manual con divisor n-1 o usar statistics.pstdev solo si se ajusta el escalado, pero idealmente calcular manualmente: math.sqrt(sum((v-m)**2)/(n-1))",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "percentil",
+   "evidencia": "k = max(1, math.ceil(p / 100 * len(ordenados)))\n    return ordenados[k - 1]",
+   "problema": "La fórmula de interpolación/índice no corresponde al 'método del rango más cercano' estándar (que suele usar floor o interp lineal simple), y el uso de ceil con max(1) puede sesgar los percentiles altos hacia arriba artificialmente en lugar de aproximar el valor real. Además, la especificación pide devolver el elemento k-esimo base 1, pero la lógica de índice no es robusta para p=0 (que debería dar el mínimo).",
+   "categoria": "estadistica",
+   "gravedad": "media",
+   "correccion": "Implementar interpolación lineal estándar o método 'nearest rank' explícito según definición estadística aceptada.",
+   "confianza": 0.8,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "z_scores",
+   "evidencia": "desv = statistics.stdev(x) or 1.0",
+   "problema": "Uso de 'or 1.0' para manejar desviación cero es incorrecto: si la desviación es 0 (datos constantes), el resultado matemático es indefinido (división por cero), pero la especificación dice devolver lista de ceros. El código actual devuelve [0.0]*len(x) solo si len<2, no si desv==0. Además, statistics.stdev usa n-1, lo cual es correcto, pero la lógica de fallback rompe la especificación de comportamiento ante datos constantes.",
+   "categoria": "estadistica",
+   "gravedad": "media",
+   "correccion": "Añadir condición explícita: if desv == 0: return [0.0] * len(x)",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "intervalo_confianza_media",
+   "evidencia": "error = z * s / len(x)",
+   "problema": "El error estándar se calcula como s / sqrt(n), no como s / n. El código usa división por n, lo que produce intervalos demasiado estrechos.",
+   "categoria": "estadistica",
+   "gravedad": "alta",
+   "correccion": "Cambiar a: math.sqrt(len(x)) en el denominador del error estándar",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

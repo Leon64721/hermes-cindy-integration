@@ -1,0 +1,35 @@
+{
+ "cond": "B",
+ "tarea": 5,
+ "familia": "clasificacion_con_ausentes",
+ "esperado": {
+  "T11A": "ALTO",
+  "T67B": "ALTO",
+  "T95C": "BAJO",
+  "T26D": "REVISAR",
+  "T55E": "REVISAR"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 8.0,
+    "ttft_s": 0.65,
+    "tok_in": 253,
+    "tok_out": 147
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T11A\",\"resultado\":\"ALTO\",\"justificacion\":\"Importe 1308 >= 1000\"}, {\"id\":\"T67B\",\"resultado\":\"ALTO\",\"justificacion\":\"Importe 3794 >= 1000\"}, {\"id\":\"T95C\",\"resultado\":\"BAJO\",\"justificacion\":\"Pais MX (no XR/QZ) e importe 76 < 100\"}, {\"id\":\"T26D\",\"resultado\":\"REVISAR\",\"justificacion\":\"Pais QZ y importe null\"}, {\"id\":\"T55E\",\"resultado\":\"REVISAR\",\"justificacion\":\"Pais XR\"}]}"
+  }
+ ]
+}

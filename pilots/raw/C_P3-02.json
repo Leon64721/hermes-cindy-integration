@@ -1,0 +1,69 @@
+{
+ "grupo": "C",
+ "caso": "P3-02",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 75.3,
+    "tokens": {
+     "input": 1525,
+     "output": 1516,
+     "total": 3041,
+     "cache_read": 0,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"M2\", \"evidencia\": \"Optimizamos 12 parámetros con solo 46 operaciones.\", \"problema\": \"Número de parámetros optimizados (12) representa más del 25% de las muestras totales (46), riesgo extremo de sobreajuste\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Reducir número de parámetros a optimizar o aumentar tamaño muestral para validación externa\", \"confianza\": 0.9, \"requiere_fuente\": false}, {\"id_fragmento\": \"M3\", \"evidencia\": \"Ajustamos los parámetros sobre 2017-2021, que es también nuestro período de evaluación final.\", \"problema\": \"Sobreajuste confirmado: se ajustan parámetros usando exactamente el mismo periodo para validar (data contamination)\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Usar período distinto para validación o separar entrenamiento/prueba en subperíodos no superpuestos\", \"confianza\": 0.95, \"requiere_fuente\": false}, {\"id_fragmento\": \"M5\", \"evidencia\": \"Con una sola prueba en EURUSD concluimos que la estrategia funciona en cualquier mercado.\", \"problema\": \"Generalización de resultados desde un solo par/divisa a todos los mercados sin validación cruzada de instrumentos\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"media\", \"correccion\": \"Prueba en múltiples pares de divisas antes de generalizar conclusiones\", \"confianza\": 0.9, \"requiere_fuente\": false}, {\"id_fragmento\": \"M7\", \"evidencia\": \"Normalizamos los precios con la media y la desviación estándar de todo el período 2012-2021, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017.\", \"problema\": \"Fuga de datos por normalización usando información del periodo completo antes de división train/test\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"media\", \"correccion\": \"Normalizar por separado para cada conjunto (entrenamiento/prueba) sin usar estadísticas del futuro\", \"confianza\": 0.85, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M2",
+   "evidencia": "Optimizamos 12 parámetros con solo 46 operaciones.",
+   "problema": "Número de parámetros optimizados (12) representa más del 25% de las muestras totales (46), riesgo extremo de sobreajuste",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Reducir número de parámetros a optimizar o aumentar tamaño muestral para validación externa",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M3",
+   "evidencia": "Ajustamos los parámetros sobre 2017-2021, que es también nuestro período de evaluación final.",
+   "problema": "Sobreajuste confirmado: se ajustan parámetros usando exactamente el mismo periodo para validar (data contamination)",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Usar período distinto para validación o separar entrenamiento/prueba en subperíodos no superpuestos",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M5",
+   "evidencia": "Con una sola prueba en EURUSD concluimos que la estrategia funciona en cualquier mercado.",
+   "problema": "Generalización de resultados desde un solo par/divisa a todos los mercados sin validación cruzada de instrumentos",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "media",
+   "correccion": "Prueba en múltiples pares de divisas antes de generalizar conclusiones",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M7",
+   "evidencia": "Normalizamos los precios con la media y la desviación estándar de todo el período 2012-2021, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017.",
+   "problema": "Fuga de datos por normalización usando información del periodo completo antes de división train/test",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "media",
+   "correccion": "Normalizar por separado para cada conjunto (entrenamiento/prueba) sin usar estadísticas del futuro",
+   "confianza": 0.85,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

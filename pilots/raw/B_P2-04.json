@@ -1,0 +1,45 @@
+{
+ "grupo": "B",
+ "caso": "P2-04",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 14.9,
+    "carga_s": 0.0,
+    "prefill_s": 0.97,
+    "gen_s": 13.89,
+    "tok_in": 476,
+    "tok_out": 306,
+    "tok_s_gen": 22.0
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"S3\",\"evidencia\":\"Hubo 264 operaciones, de las cuales 143 ganadoras, un 68,2 por ciento de acierto.\",\"problema\":\"El cálculo del porcentaje es incorrecto: (143 / 264) * 100 = 54.17%, no 68.2%.\",\"categoria\":\"porcentaje\",\"gravedad\":\"alta\",\"correccion\":\"Cambiar 'un 68,2 por ciento de acierto' a 'un 54,2 por ciento de acierto'.\",\"confianza\":0.95,\"requiere_fuente\":true},{\"id_fragmento\":\"S8\",\"evidencia\":\"Por eso la descartamos, porque sí superó la prueba fuera de muestra.\",\"problema\":\"Contradicción lógica: el texto afirma que se descarta la estrategia (negación) a pesar de haber superado la prueba (afirmación positiva), lo cual es irracional en trading. Probablemente faltó una negación o hubo confusión entre 'descartar' y 'adoptar'.\",\"categoria\":\"negacion\",\"gravedad\":\"alta\",\"correccion\":\"Revisar si se debe decir 'Por eso la adoptamos' o 'Por eso la descartamos, porque NO superó la prueba fuera de muestra'.\",\"confianza\":0.9,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S3",
+   "evidencia": "Hubo 264 operaciones, de las cuales 143 ganadoras, un 68,2 por ciento de acierto.",
+   "problema": "El cálculo del porcentaje es incorrecto: (143 / 264) * 100 = 54.17%, no 68.2%.",
+   "categoria": "porcentaje",
+   "gravedad": "alta",
+   "correccion": "Cambiar 'un 68,2 por ciento de acierto' a 'un 54,2 por ciento de acierto'.",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "S8",
+   "evidencia": "Por eso la descartamos, porque sí superó la prueba fuera de muestra.",
+   "problema": "Contradicción lógica: el texto afirma que se descarta la estrategia (negación) a pesar de haber superado la prueba (afirmación positiva), lo cual es irracional en trading. Probablemente faltó una negación o hubo confusión entre 'descartar' y 'adoptar'.",
+   "categoria": "negacion",
+   "gravedad": "alta",
+   "correccion": "Revisar si se debe decir 'Por eso la adoptamos' o 'Por eso la descartamos, porque NO superó la prueba fuera de muestra'.",
+   "confianza": 0.9,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

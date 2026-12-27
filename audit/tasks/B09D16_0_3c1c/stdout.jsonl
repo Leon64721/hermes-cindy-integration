@@ -1,0 +1,166 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:9b", "session_id": "", "timestamp": 1798384581908}
+{"type": "text", "text": "{\"", "timestamp": 1798384583572}
+{"type": "text", "text": "regist", "timestamp": 1798384583628}
+{"type": "text", "text": "ros", "timestamp": 1798384583679}
+{"type": "text", "text": "\":[{\"", "timestamp": 1798384583730}
+{"type": "text", "text": "id", "timestamp": 1798384583829}
+{"type": "text", "text": "\":\"", "timestamp": 1798384583829}
+{"type": "text", "text": "T", "timestamp": 1798384583878}
+{"type": "text", "text": "4", "timestamp": 1798384583927}
+{"type": "text", "text": "3", "timestamp": 1798384583979}
+{"type": "text", "text": "A", "timestamp": 1798384584035}
+{"type": "text", "text": "\",\"", "timestamp": 1798384584091}
+{"type": "text", "text": "resultado", "timestamp": 1798384584153}
+{"type": "text", "text": "\":\"", "timestamp": 1798384584214}
+{"type": "text", "text": "2", "timestamp": 1798384584269}
+{"type": "text", "text": ",", "timestamp": 1798384584318}
+{"type": "text", "text": "9", "timestamp": 1798384584368}
+{"type": "text", "text": "\",\"", "timestamp": 1798384584426}
+{"type": "text", "text": "just", "timestamp": 1798384584478}
+{"type": "text", "text": "ificacion", "timestamp": 1798384584530}
+{"type": "text", "text": "\":\"", "timestamp": 1798384584583}
+{"type": "text", "text": "Extra", "timestamp": 1798384584634}
+{"type": "text", "text": "ido", "timestamp": 1798384584680}
+{"type": "text", "text": " de", "timestamp": 1798384584741}
+{"type": "text", "text": " '", "timestamp": 1798384584793}
+{"type": "text", "text": "La", "timestamp": 1798384584850}
+{"type": "text", "text": " com", "timestamp": 1798384584900}
+{"type": "text", "text": "ision", "timestamp": 1798384584951}
+{"type": "text", "text": " fue", "timestamp": 1798384584998}
+{"type": "text", "text": " de", "timestamp": 1798384585052}
+{"type": "text", "text": " 2", "timestamp": 1798384585153}
+{"type": "text", "text": ",", "timestamp": 1798384585202}
+{"type": "text", "text": "9", "timestamp": 1798384585254}
+{"type": "text", "text": " puntos", "timestamp": 1798384585306}
+{"type": "text", "text": "'", "timestamp": 1798384585355}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798384585404}
+{"type": "text", "text": "id", "timestamp": 1798384585508}
+{"type": "text", "text": "\":\"", "timestamp": 1798384585508}
+{"type": "text", "text": "T", "timestamp": 1798384585558}
+{"type": "text", "text": "3", "timestamp": 1798384585609}
+{"type": "text", "text": "4", "timestamp": 1798384585661}
+{"type": "text", "text": "B", "timestamp": 1798384585712}
+{"type": "text", "text": "\",\"", "timestamp": 1798384585761}
+{"type": "text", "text": "resultado", "timestamp": 1798384585811}
+{"type": "text", "text": "\":\"", "timestamp": 1798384585863}
+{"type": "text", "text": "8", "timestamp": 1798384585913}
+{"type": "text", "text": ",", "timestamp": 1798384585964}
+{"type": "text", "text": "7", "timestamp": 1798384586013}
+{"type": "text", "text": "6", "timestamp": 1798384586061}
+{"type": "text", "text": "\",\"", "timestamp": 1798384586113}
+{"type": "text", "text": "just", "timestamp": 1798384586162}
+{"type": "text", "text": "ificacion", "timestamp": 1798384586214}
+{"type": "text", "text": "\":\"", "timestamp": 1798384586261}
+{"type": "text", "text": "Extra", "timestamp": 1798384586313}
+{"type": "text", "text": "ido", "timestamp": 1798384586361}
+{"type": "text", "text": " de", "timestamp": 1798384586412}
+{"type": "text", "text": " '", "timestamp": 1798384586462}
+{"type": "text", "text": "La", "timestamp": 1798384586511}
+{"type": "text", "text": " com", "timestamp": 1798384586563}
+{"type": "text", "text": "ision", "timestamp": 1798384586614}
+{"type": "text", "text": " fue", "timestamp": 1798384586662}
+{"type": "text", "text": " de", "timestamp": 1798384586711}
+{"type": "text", "text": " 8", "timestamp": 1798384586814}
+{"type": "text", "text": ",", "timestamp": 1798384586862}
+{"type": "text", "text": "7", "timestamp": 1798384586915}
+{"type": "text", "text": "6", "timestamp": 1798384586963}
+{"type": "text", "text": " puntos", "timestamp": 1798384587017}
+{"type": "text", "text": "'", "timestamp": 1798384587064}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798384587117}
+{"type": "text", "text": "id", "timestamp": 1798384587218}
+{"type": "text", "text": "\":\"", "timestamp": 1798384587218}
+{"type": "text", "text": "T", "timestamp": 1798384587271}
+{"type": "text", "text": "1", "timestamp": 1798384587319}
+{"type": "text", "text": "3", "timestamp": 1798384587371}
+{"type": "text", "text": "C", "timestamp": 1798384587424}
+{"type": "text", "text": "\",\"", "timestamp": 1798384587476}
+{"type": "text", "text": "resultado", "timestamp": 1798384587529}
+{"type": "text", "text": "\":\"", "timestamp": 1798384587579}
+{"type": "text", "text": "6", "timestamp": 1798384587632}
+{"type": "text", "text": ",", "timestamp": 1798384587682}
+{"type": "text", "text": "1", "timestamp": 1798384587732}
+{"type": "text", "text": "\",\"", "timestamp": 1798384587786}
+{"type": "text", "text": "just", "timestamp": 1798384587840}
+{"type": "text", "text": "ificacion", "timestamp": 1798384587889}
+{"type": "text", "text": "\":\"", "timestamp": 1798384587941}
+{"type": "text", "text": "Extra", "timestamp": 1798384587993}
+{"type": "text", "text": "ido", "timestamp": 1798384588044}
+{"type": "text", "text": " de", "timestamp": 1798384588096}
+{"type": "text", "text": " '", "timestamp": 1798384588151}
+{"type": "text", "text": "Com", "timestamp": 1798384588202}
+{"type": "text", "text": "ision", "timestamp": 1798384588255}
+{"type": "text", "text": ":", "timestamp": 1798384592130}
+{"type": "text", "text": " 6", "timestamp": 1798384592131}
+{"type": "text", "text": ",", "timestamp": 1798384592131}
+{"type": "text", "text": "1", "timestamp": 1798384592131}
+{"type": "text", "text": " puntos", "timestamp": 1798384592131}
+{"type": "text", "text": " por", "timestamp": 1798384592131}
+{"type": "text", "text": " lado", "timestamp": 1798384592131}
+{"type": "text", "text": "'", "timestamp": 1798384592131}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798384592131}
+{"type": "text", "text": "id", "timestamp": 1798384592131}
+{"type": "text", "text": "\":\"", "timestamp": 1798384592131}
+{"type": "text", "text": "T", "timestamp": 1798384592131}
+{"type": "text", "text": "2", "timestamp": 1798384592131}
+{"type": "text", "text": "7", "timestamp": 1798384592131}
+{"type": "text", "text": "D", "timestamp": 1798384592131}
+{"type": "text", "text": "\",\"", "timestamp": 1798384592131}
+{"type": "text", "text": "resultado", "timestamp": 1798384592131}
+{"type": "text", "text": "\":\"", "timestamp": 1798384592131}
+{"type": "text", "text": "2", "timestamp": 1798384592131}
+{"type": "text", "text": ",", "timestamp": 1798384592131}
+{"type": "text", "text": "4", "timestamp": 1798384592131}
+{"type": "text", "text": "\",\"", "timestamp": 1798384592131}
+{"type": "text", "text": "just", "timestamp": 1798384592131}
+{"type": "text", "text": "ificacion", "timestamp": 1798384592131}
+{"type": "text", "text": "\":\"", "timestamp": 1798384592131}
+{"type": "text", "text": "Extra", "timestamp": 1798384592131}
+{"type": "text", "text": "ido", "timestamp": 1798384592131}
+{"type": "text", "text": " de", "timestamp": 1798384592131}
+{"type": "text", "text": " '", "timestamp": 1798384592131}
+{"type": "text", "text": "Com", "timestamp": 1798384592131}
+{"type": "text", "text": "ision", "timestamp": 1798384592131}
+{"type": "text", "text": ":", "timestamp": 1798384592131}
+{"type": "text", "text": " 2", "timestamp": 1798384592131}
+{"type": "text", "text": ",", "timestamp": 1798384592131}
+{"type": "text", "text": "4", "timestamp": 1798384592131}
+{"type": "text", "text": " puntos", "timestamp": 1798384592131}
+{"type": "text", "text": " por", "timestamp": 1798384592131}
+{"type": "text", "text": " lado", "timestamp": 1798384592131}
+{"type": "text", "text": "'", "timestamp": 1798384592131}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798384592131}
+{"type": "text", "text": "id", "timestamp": 1798384592131}
+{"type": "text", "text": "\":\"", "timestamp": 1798384592131}
+{"type": "text", "text": "T", "timestamp": 1798384592131}
+{"type": "text", "text": "5", "timestamp": 1798384592131}
+{"type": "text", "text": "2", "timestamp": 1798384592131}
+{"type": "text", "text": "E", "timestamp": 1798384592131}
+{"type": "text", "text": "\",\"", "timestamp": 1798384592131}
+{"type": "text", "text": "resultado", "timestamp": 1798384592131}
+{"type": "text", "text": "\":\"", "timestamp": 1798384592132}
+{"type": "text", "text": "7", "timestamp": 1798384592132}
+{"type": "text", "text": ",", "timestamp": 1798384592132}
+{"type": "text", "text": "3", "timestamp": 1798384592132}
+{"type": "text", "text": "9", "timestamp": 1798384592132}
+{"type": "text", "text": "\",\"", "timestamp": 1798384592132}
+{"type": "text", "text": "just", "timestamp": 1798384592132}
+{"type": "text", "text": "ificacion", "timestamp": 1798384592132}
+{"type": "text", "text": "\":\"", "timestamp": 1798384592132}
+{"type": "text", "text": "Extra", "timestamp": 1798384592132}
+{"type": "text", "text": "ido", "timestamp": 1798384592132}
+{"type": "text", "text": " de", "timestamp": 1798384592132}
+{"type": "text", "text": " '", "timestamp": 1798384592132}
+{"type": "text", "text": "La", "timestamp": 1798384592132}
+{"type": "text", "text": " com", "timestamp": 1798384592132}
+{"type": "text", "text": "ision", "timestamp": 1798384592132}
+{"type": "text", "text": " fue", "timestamp": 1798384592132}
+{"type": "text", "text": " de", "timestamp": 1798384592132}
+{"type": "text", "text": " 7", "timestamp": 1798384592132}
+{"type": "text", "text": ",", "timestamp": 1798384592132}
+{"type": "text", "text": "3", "timestamp": 1798384592132}
+{"type": "text", "text": "9", "timestamp": 1798384592132}
+{"type": "text", "text": " puntos", "timestamp": 1798384592132}
+{"type": "text", "text": "'", "timestamp": 1798384592132}
+{"type": "text", "text": "\"}", "timestamp": 1798384592132}
+{"type": "text", "text": "]}", "timestamp": 1798384592132}
+{"type": "result", "session_id": "local-b030ffe4e47c07f5ae0e89b69ba05c11e644f0a3379445d17a6de88f996afcb7", "exit_code": 0, "text": "{\"registros\":[{\"id\":\"T43A\",\"resultado\":\"2,9\",\"justificacion\":\"Extraido de 'La comision fue de 2,9 puntos'\"},{\"id\":\"T34B\",\"resultado\":\"8,76\",\"justificacion\":\"Extraido de 'La comision fue de 8,76 puntos'\"},{\"id\":\"T13C\",\"resultado\":\"6,1\",\"justificacion\":\"Extraido de 'Comision: 6,1 puntos por lado'\"},{\"id\":\"T27D\",\"resultado\":\"2,4\",\"justificacion\":\"Extraido de 'Comision: 2,4 puntos por lado'\"},{\"id\":\"T52E\",\"resultado\":\"7,39\",\"justificacion\":\"Extraido de 'La comision fue de 7,39 puntos'\"}]}", "tokens": {"input": 1259, "output": 170, "total": 1429, "cache_read": 769, "cache_write": 0}, "duration_ms": 10311, "timestamp": 1798384592220}

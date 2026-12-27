@@ -1,0 +1,59 @@
+{
+ "grupo": "C",
+ "caso": "P4-05",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 41.6,
+    "tokens": {
+     "input": 1727,
+     "output": 760,
+     "total": 2487,
+     "cache_read": 0,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"spread_en_precio\", \"evidencia\": \"return info[\\\"spread\\\"]\", \"problema\": \"El spread viene en puntos según la especificación, pero no se convierte a unidades de precio usando info['point']\", \"categoria\": \"interpretacion_api\", \"gravedad\": \"alta\", \"correccion\": \"return info['spread'] * info['point']\", \"confianza\": 0.95, \"requiere_fuente\": true}, {\"id_fragmento\": \"fecha_cotizacion\", \"evidencia\": \"datetime.fromtimestamp(cotizacion[\\\"tiempo\\\"], tz=timezone.utc)\", \"problema\": \"El timestamp 'tiempo' es en milisegundos según la spec, pero fromtimestamp espera segundos (dividir por 1000)\", \"categoria\": \"desplazamiento_temporal\", \"gravedad\": \"alta\", \"correccion\": \"return datetime.fromtimestamp(cotizacion['tiempo'] / 1000, tz=timezone.utc)\", \"confianza\": 1.0, \"requiere_fuente\": true}, {\"id_fragmento\": \"extraer_numeros\", \"evidencia\": \"re.findall(r\\\"\\\\d+\\\\.?\\\\d*\\\", texto)\", \"problema\": \"El regex no captura el signo menos antes de números negativos como '-3.5' -> capturaría solo 3.5\", \"categoria\": \"indices_y_parsing\", \"gravedad\": \"media\", \"correccion\": \"return [float(m) for m in re.findall(r\\\"[+-]?\\\\d+\\\\.?\\\\d*\\\", texto)]\", \"confianza\": 0.9, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "spread_en_precio",
+   "evidencia": "return info[\"spread\"]",
+   "problema": "El spread viene en puntos según la especificación, pero no se convierte a unidades de precio usando info['point']",
+   "categoria": "interpretacion_api",
+   "gravedad": "alta",
+   "correccion": "return info['spread'] * info['point']",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "fecha_cotizacion",
+   "evidencia": "datetime.fromtimestamp(cotizacion[\"tiempo\"], tz=timezone.utc)",
+   "problema": "El timestamp 'tiempo' es en milisegundos según la spec, pero fromtimestamp espera segundos (dividir por 1000)",
+   "categoria": "desplazamiento_temporal",
+   "gravedad": "alta",
+   "correccion": "return datetime.fromtimestamp(cotizacion['tiempo'] / 1000, tz=timezone.utc)",
+   "confianza": 1.0,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "extraer_numeros",
+   "evidencia": "re.findall(r\"\\d+\\.?\\d*\", texto)",
+   "problema": "El regex no captura el signo menos antes de números negativos como '-3.5' -> capturaría solo 3.5",
+   "categoria": "indices_y_parsing",
+   "gravedad": "media",
+   "correccion": "return [float(m) for m in re.findall(r\"[+-]?\\d+\\.?\\d*\", texto)]",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

@@ -1,0 +1,17 @@
+{
+ "con_extra_body": {
+  "status_adaptador": "OK",
+  "posts": 1,
+  "claves_cuerpo": [
+   "messages",
+   "model",
+   "reasoning_effort",
+   "response_format",
+   "stream",
+   "stream_options"
+  ],
+  "response_format_type": "json_schema",
+  "n_tools": 0
+ },
+ "config_restaurada": true
+}

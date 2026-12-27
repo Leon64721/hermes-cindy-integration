@@ -1,0 +1,49 @@
+{
+ "grupo": "C",
+ "caso": "P2-06",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 192.1,
+    "tokens": {
+     "input": 1526,
+     "output": 3931,
+     "total": 5457,
+     "cache_read": 0,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"S6\", \"evidencia\": \"Si el coeficiente es de cero coma cero tres y el retorno de hoy es de dos por ciento, el retorno esperado de manana es de cero coma seis por ciento.\", \"problema\": \"Cálculo aritmético incorrecto: 0.03 multiplicado por 2% da 0.06%, no 0.6%\", \"categoria\": \"numerico\", \"gravedad\": \"alta\", \"correccion\": \"El retorno esperado debe ser de cero coma cero seis por ciento (0.06%)\", \"confianza\": 1.0, \"requiere_fuente\": false}, {\"id_fragmento\": \"S7\", \"evidencia\": \"un valor cercano a dos indica fuerte autocorrelacion.\", \"problema\": \"Interpretación errónea del estadístico Durbin-Watson: un valor cercano a 2 indica ausencia de autocorrelación, no fuerte\", \"categoria\": \"indicador\", \"gravedad\": \"alta\", \"correccion\": \"Un valor cercano a 2 implica NO autocorrelación; cerca de 0 es positiva y cerca de 4 negativa\", \"confianza\": 1.0, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S6",
+   "evidencia": "Si el coeficiente es de cero coma cero tres y el retorno de hoy es de dos por ciento, el retorno esperado de manana es de cero coma seis por ciento.",
+   "problema": "Cálculo aritmético incorrecto: 0.03 multiplicado por 2% da 0.06%, no 0.6%",
+   "categoria": "numerico",
+   "gravedad": "alta",
+   "correccion": "El retorno esperado debe ser de cero coma cero seis por ciento (0.06%)",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S7",
+   "evidencia": "un valor cercano a dos indica fuerte autocorrelacion.",
+   "problema": "Interpretación errónea del estadístico Durbin-Watson: un valor cercano a 2 indica ausencia de autocorrelación, no fuerte",
+   "categoria": "indicador",
+   "gravedad": "alta",
+   "correccion": "Un valor cercano a 2 implica NO autocorrelación; cerca de 0 es positiva y cerca de 4 negativa",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

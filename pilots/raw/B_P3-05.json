@@ -1,0 +1,55 @@
+{
+ "grupo": "B",
+ "caso": "P3-05",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 19.7,
+    "carga_s": 0.0,
+    "prefill_s": 0.97,
+    "gen_s": 18.66,
+    "tok_in": 474,
+    "tok_out": 407,
+    "tok_s_gen": 21.8
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"M3\",\"evidencia\":\"Los resultados no incluyen spread, comisiones ni swaps.\",\"problema\":\"Omisión de costos de transacción en la evaluación de estrategias financieras, lo que lleva a una sobreestimación del rendimiento neto y un error de especificación grave.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Incluir el spread, las comisiones y los swaps en el cálculo de los retornos ajustados por costo para reflejar el rendimiento real.\",\"confianza\":1.0,\"requiere_fuente\":false},{\"id_fragmento\":\"M5\",\"evidencia\":\"Probamos 3000 combinaciones de parámetros y reportamos la de mejor Sharpe (1.8) sin ninguna corrección.\",\"problema\":\"Prueba excesiva (data mining) sin penalización, lo que infla artificialmente el rendimiento reportado y aumenta el riesgo de falsos positivos.\",\"categoria\":\"RIESGO_METODOLOGICO\",\"gravedad\":\"alta\",\"correccion\":\"Aplicar una corrección para pruebas múltiples (ej. Bonferroni o FDR) o realizar validación en un conjunto de datos completamente independiente no usado para la selección de parámetros.\",\"confianza\":0.95,\"requiere_fuente\":false},{\"id_fragmento\":\"M6\",\"evidencia\":\"El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.\",\"problema\":\"Falacia causal: correlación temporal no implica causalidad; la inferencia 'por lo tanto' es inválida sin evidencia de mecanismo o experimentación.\",\"categoria\":\"SUPUESTO_SIN_DEMOSTRAR\",\"gravedad\":\"media\",\"correccion\":\"Eliminar la afirmación causal directa y reformular como una asociación observada, buscando pruebas de causalidad (ej. Granger, instrumentales) o validación externa.\",\"confianza\":0.9,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M3",
+   "evidencia": "Los resultados no incluyen spread, comisiones ni swaps.",
+   "problema": "Omisión de costos de transacción en la evaluación de estrategias financieras, lo que lleva a una sobreestimación del rendimiento neto y un error de especificación grave.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Incluir el spread, las comisiones y los swaps en el cálculo de los retornos ajustados por costo para reflejar el rendimiento real.",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M5",
+   "evidencia": "Probamos 3000 combinaciones de parámetros y reportamos la de mejor Sharpe (1.8) sin ninguna corrección.",
+   "problema": "Prueba excesiva (data mining) sin penalización, lo que infla artificialmente el rendimiento reportado y aumenta el riesgo de falsos positivos.",
+   "categoria": "RIESGO_METODOLOGICO",
+   "gravedad": "alta",
+   "correccion": "Aplicar una corrección para pruebas múltiples (ej. Bonferroni o FDR) o realizar validación en un conjunto de datos completamente independiente no usado para la selección de parámetros.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M6",
+   "evidencia": "El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.",
+   "problema": "Falacia causal: correlación temporal no implica causalidad; la inferencia 'por lo tanto' es inválida sin evidencia de mecanismo o experimentación.",
+   "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+   "gravedad": "media",
+   "correccion": "Eliminar la afirmación causal directa y reformular como una asociación observada, buscando pruebas de causalidad (ej. Granger, instrumentales) o validación externa.",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

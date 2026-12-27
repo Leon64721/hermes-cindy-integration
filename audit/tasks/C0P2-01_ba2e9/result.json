@@ -1,0 +1,66 @@
+{
+ "task_id": "C0P2-01_ba2e9",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "S7",
+    "evidencia": "Recordemos que el RSI resta dos medias móviles exponenciales.",
+    "problema": "Error conceptual grave: el RSI no es una resta de medias móviles exponenciales; es un oscilador de momento calculado como el ratio entre la ganancia media y la pérdida media normalizado.",
+    "categoria": "indicador",
+    "gravedad": "alta",
+    "correccion": "Cambiar a 'Recordemos que el RSI es un índice relativo de fuerza basado en los cambios promedio del precio.'",
+    "confianza": 0.98,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "S2",
+    "evidencia": "El backtest va de 2013 a 2019, es decir 6 años de datos.",
+    "problema": "Cálculo incorrecto: el periodo entre 2013 y 2019 inclusive son 7 años (2019-2013+1), no 6.",
+    "categoria": "numerico",
+    "gravedad": "media",
+    "correccion": "Revisar el cálculo temporal; si es rango inclusivo, es de 7 años.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S4",
+    "evidencia": "El ratio de Charpe fue de 1,12 y el drowdown máximo del 20 por ciento.",
+    "problema": "Error ortográfico en terminología técnica: 'Charpe' debe ser 'Sharpe'.",
+    "categoria": "termino",
+    "gravedad": "baja",
+    "correccion": "Corregir a 'ratio de Sharpe'.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 350,
+  "malformed_lines": 0,
+  "session_id": "local-2e0cf7f0834124964cb3aa4be50be5bebb47760f0582ff1640e59dd0604c0eb3",
+  "tokens": {
+   "input": 1500,
+   "output": 359,
+   "total": 1859,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 62171,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 63.911,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

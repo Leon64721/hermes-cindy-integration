@@ -1,0 +1,92 @@
+﻿E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\test_adapter_fixtures.py:29: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\workspace_synth\\a.txt' mode='w' encoding='utf-8'>
+  open(os.path.join(WS, "a.txt"), "w").write("sintetico")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+test_01_valido (test_adapter_fixtures.T.test_01_valido) ... E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\cindy_hermes.py:192: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\tmp\\tmp3e3im3v6\\Tf587c706e07a\\query.txt' mode='w' encoding='utf-8'>
+  open(qf, "w", encoding="utf-8").write(q)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_02_json_invalido (test_adapter_fixtures.T.test_02_json_invalido) ... E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\cindy_hermes.py:192: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\tmp\\tmp3e3im3v6\\Taa838b08df1d\\query.txt' mode='w' encoding='utf-8'>
+  open(qf, "w", encoding="utf-8").write(q)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_03_incompleto_esquema (test_adapter_fixtures.T.test_03_incompleto_esquema) ... E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\cindy_hermes.py:192: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\tmp\\tmp3e3im3v6\\Tfb3aff6d1426\\query.txt' mode='w' encoding='utf-8'>
+  open(qf, "w", encoding="utf-8").write(q)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_03b_sin_evento_result (test_adapter_fixtures.T.test_03b_sin_evento_result) ... E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\cindy_hermes.py:192: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\tmp\\tmp3e3im3v6\\Tdacec7348863\\query.txt' mode='w' encoding='utf-8'>
+  open(qf, "w", encoding="utf-8").write(q)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_04_timeout (test_adapter_fixtures.T.test_04_timeout) ... E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\cindy_hermes.py:192: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\tmp\\tmp3e3im3v6\\T1f8208dfa54a\\query.txt' mode='w' encoding='utf-8'>
+  open(qf, "w", encoding="utf-8").write(q)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_05_error_de_proceso (test_adapter_fixtures.T.test_05_error_de_proceso) ... E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\cindy_hermes.py:192: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\tmp\\tmp3e3im3v6\\T4ede66a25ec0\\query.txt' mode='w' encoding='utf-8'>
+  open(qf, "w", encoding="utf-8").write(q)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_05b_result_con_error (test_adapter_fixtures.T.test_05b_result_con_error) ... E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\cindy_hermes.py:192: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\tmp\\tmp3e3im3v6\\Tb283a32e7fbc\\query.txt' mode='w' encoding='utf-8'>
+  open(qf, "w", encoding="utf-8").write(q)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_06_salida_enorme (test_adapter_fixtures.T.test_06_salida_enorme) ... E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\cindy_hermes.py:192: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\tmp\\tmp3e3im3v6\\Te97b18e1734f\\query.txt' mode='w' encoding='utf-8'>
+  open(qf, "w", encoding="utf-8").write(q)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_07_duplicada (test_adapter_fixtures.T.test_07_duplicada) ... E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\cindy_hermes.py:192: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\tmp\\tmp3e3im3v6\\T78d84cc92324\\query.txt' mode='w' encoding='utf-8'>
+  open(qf, "w", encoding="utf-8").write(q)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_08_rutas_no_autorizadas (test_adapter_fixtures.T.test_08_rutas_no_autorizadas) ... ok
+test_08b_junction (test_adapter_fixtures.T.test_08b_junction) ... E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\test_adapter_fixtures.py:55: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\tmp\\tmph9g4r03u\\x.txt' mode='w' encoding='utf-8'>
+  outside = tempfile.mkdtemp(dir=TMPBASE); open(os.path.join(outside, "x.txt"), "w").write("fuera"); jn = os.path.join(WS, "junc_" + uuid.uuid4().hex[:6])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_09_interrupcion (test_adapter_fixtures.T.test_09_interrupcion) ... E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\cindy_hermes.py:192: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\tmp\\tmp3e3im3v6\\T01c4a1874024\\query.txt' mode='w' encoding='utf-8'>
+  open(qf, "w", encoding="utf-8").write(q)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_10_recursion (test_adapter_fixtures.T.test_10_recursion) ... ok
+test_11_concurrencia (test_adapter_fixtures.T.test_11_concurrencia) ... E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\test_adapter_fixtures.py:65: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\tmp\\tmp3e3im3v6\\.adapter.lock' mode='w' encoding='utf-8'>
+  a = self.A(Fake()); lock = os.path.join(self.root, ".adapter.lock"); open(lock, "w").write(str(os.getpid()))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\cindy_hermes.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\tmp\\tmp3e3im3v6\\.adapter.lock' mode='r' encoding='utf-8'>
+  try: pid = int(open(path).read().strip() or 0)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_12_campos_invalidos (test_adapter_fixtures.T.test_12_campos_invalidos) ... ok
+test_13_comando_seguro_y_salida_es_dato (test_adapter_fixtures.T.test_13_comando_seguro_y_salida_es_dato) ... E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\cindy_hermes.py:192: ResourceWarning: unclosed file <_io.TextIOWrapper name='E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\tmp\\tmp3e3im3v6\\T2b7ccacf094f\\query.txt' mode='w' encoding='utf-8'>
+  open(qf, "w", encoding="utf-8").write(q)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_14_runner_real_timeout_y_limite (test_adapter_fixtures.T.test_14_runner_real_timeout_y_limite) ... E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\test_adapter_fixtures.py:83: ResourceWarning: unclosed file <_io.BufferedReader name=5>
+  rr = ch.real_runner([py, "-c", "import time; time.sleep(30)"], {"SystemRoot": os.environ["SystemRoot"]}, WS, 2, c); self.assertTrue(rr.timed_out)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\test_adapter_fixtures.py:83: ResourceWarning: unclosed file <_io.BufferedReader name=4>
+  rr = ch.real_runner([py, "-c", "import time; time.sleep(30)"], {"SystemRoot": os.environ["SystemRoot"]}, WS, 2, c); self.assertTrue(rr.timed_out)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\test_adapter_fixtures.py:84: ResourceWarning: unclosed file <_io.BufferedReader name=5>
+  rr = ch.real_runner([py, "-c", "import sys; sys.stdout.write('x'*3000000)"], {"SystemRoot": os.environ["SystemRoot"]}, WS, 20, c); self.assertTrue(rr.too_large)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\test_adapter_fixtures.py:84: ResourceWarning: unclosed file <_io.BufferedReader name=4>
+  rr = ch.real_runner([py, "-c", "import sys; sys.stdout.write('x'*3000000)"], {"SystemRoot": os.environ["SystemRoot"]}, WS, 20, c); self.assertTrue(rr.too_large)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\test_adapter_fixtures.py:86: ResourceWarning: unclosed file <_io.BufferedReader name=5>
+  rr = ch.real_runner([py, "-c", "import time; time.sleep(30)"], {"SystemRoot": os.environ["SystemRoot"]}, WS, 20, c2); self.assertTrue(rr.cancelled)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters\test_adapter_fixtures.py:86: ResourceWarning: unclosed file <_io.BufferedReader name=4>
+  rr = ch.real_runner([py, "-c", "import time; time.sleep(30)"], {"SystemRoot": os.environ["SystemRoot"]}, WS, 20, c2); self.assertTrue(rr.cancelled)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_cancela_bajo_4gib_y_registra_tiempos (test_memguard.T.test_cancela_bajo_4gib_y_registra_tiempos) ... ok
+test_classify_umbrales (test_memguard.T.test_classify_umbrales) ... ok
+test_lectura_real_y_sobrecarga (test_memguard.T.test_lectura_real_y_sobrecarga) ... ok
+test_no_inicia_escalon_en_hold (test_memguard.T.test_no_inicia_escalon_en_hold) ... ok
+test_normal_sin_cancelacion (test_memguard.T.test_normal_sin_cancelacion) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 22 tests in 9.227s
+System.Management.Automation.RemoteException
+OK
+
+[REAL] muestras en 3,2 s: 11 | RAM ini/min/fin: 17.7 17.7 17.72

@@ -1,0 +1,91 @@
+{
+ "fecha": "2026-12-27T13:02:11",
+ "estado_global": "PASS",
+ "comprobaciones": [
+  {
+   "comprobacion": "privilegios",
+   "estado": "PASS",
+   "detalle": "proceso sin administrador"
+  },
+  {
+   "comprobacion": "ejecutable_hermes",
+   "estado": "PASS",
+   "detalle": "C:\\Users\\LEON6\\AppData\\Local\\hermes\\bin\\hermes.exe"
+  },
+  {
+   "comprobacion": "version_hermes",
+   "estado": "PASS",
+   "detalle": "Hermes Agent v1.1.1 (2026.9.24) · stable  (esperada 1.1.1; si cambia, revalidar B04/B05)"
+  },
+  {
+   "comprobacion": "perfil_aislado",
+   "estado": "PASS",
+   "detalle": "E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\hermes_home_test"
+  },
+  {
+   "comprobacion": "sin_proveedores_externos_en_config",
+   "estado": "PASS",
+   "detalle": "sin referencias externas en config.yaml del sandbox"
+  },
+  {
+   "comprobacion": "modelo_disponible",
+   "estado": "PASS",
+   "detalle": "qwen3.5:9b digest coincide"
+  },
+  {
+   "comprobacion": "endpoint_local",
+   "estado": "PASS",
+   "detalle": "http://127.0.0.1:11434 (loopback)"
+  },
+  {
+   "comprobacion": "variables_proveedores_en_entorno_de_cindy",
+   "estado": "INFO",
+   "detalle": "presentes (solo nombres): GEMINI_API_KEY,OPENAI_API_KEY,OPENAI_BASE_URL. Justificadas: otros proyectos las usan; no se tocan"
+  },
+  {
+   "comprobacion": "variables_que_llegan_a_adaptador_hermes_gateway",
+   "estado": "PASS",
+   "detalle": "ninguna (entorno explicito del adaptador; el gateway lo hereda del cliente Hermes)"
+  },
+  {
+   "comprobacion": "herramientas_autorizadas",
+   "estado": "PASS",
+   "detalle": "toolsets permitidos ['file']; perfil por defecto -t clarify (0 herramientas)"
+  },
+  {
+   "comprobacion": "ram_disponible",
+   "estado": "PASS",
+   "detalle": "17.6 GiB (>=8 para qwen3.5:9b con ctx 64k)"
+  },
+  {
+   "comprobacion": "guardian_memoria",
+   "estado": "PASS",
+   "detalle": "clasificacion actual NORMAL; modulo importable"
+  },
+  {
+   "comprobacion": "directorio_autorizado",
+   "estado": "PASS",
+   "detalle": "E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\workspace_synth"
+  },
+  {
+   "comprobacion": "tarea_anterior_en_curso",
+   "estado": "PASS",
+   "detalle": "sin bloqueo"
+  },
+  {
+   "comprobacion": "gateway_hermes",
+   "estado": "INFO",
+   "detalle": "gateway propio del sandbox con --idle-exit (sale solo tras 600 s sin actividad): estado running"
+  },
+  {
+   "comprobacion": "hermes_exe_residuales",
+   "estado": "PASS",
+   "detalle": "ninguno"
+  },
+  {
+   "comprobacion": "modelos_cargados_en_ollama",
+   "estado": "PASS",
+   "detalle": "ninguno (memoria libre)"
+  }
+ ]
+}

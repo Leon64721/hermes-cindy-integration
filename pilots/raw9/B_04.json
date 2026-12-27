@@ -1,0 +1,35 @@
+{
+ "cond": "B",
+ "tarea": 4,
+ "familia": "evidencia_suficiente",
+ "esperado": {
+  "T69A": "NO_SIGNIFICATIVO",
+  "T27B": "INSUFICIENTE",
+  "T61C": "SIGNIFICATIVO",
+  "T14D": "INSUFICIENTE",
+  "T49E": "NO_SIGNIFICATIVO"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 11.3,
+    "ttft_s": 0.71,
+    "tok_in": 272,
+    "tok_out": 214
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T69A\",\"resultado\":\"NO_SIGNIFICATIVO\",\"justificacion\":\"n_operaciones=30 (no <30) y p_valor=0.7 (>=0.05).\"},{\"id\":\"T27B\",\"resultado\":\"INSUFICIENTE\",\"justificacion\":\"n_operaciones=12 (<30), se aplica regla 2 antes de evaluar p_valor.\"},{\"id\":\"T61C\",\"resultado\":\"SIGNIFICATIVO\",\"justificacion\":\"n_operaciones=45 (>=30) y p_valor=0.001 (<0.05).\"},{\"id\":\"T14D\",\"resultado\":\"INSUFICIENTE\",\"justificacion\":\"n_operaciones=29 (<30), se aplica regla 2 antes de evaluar p_valor.\"},{\"id\":\"T49E\",\"resultado\":\"NO_SIGNIFICATIVO\",\"justificacion\":\"n_operaciones=45 (>=30) y p_valor=0.7 (>=0.05).\"}]}"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "cond": "B",
+ "tarea": 15,
+ "familia": "clasificacion_con_ausentes",
+ "esperado": {
+  "T86A": "REVISAR",
+  "T42B": "REVISAR",
+  "T24C": "REVISAR",
+  "T87D": "MEDIO",
+  "T39E": "REVISAR"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 6.4,
+    "ttft_s": 0.64,
+    "tok_in": 249,
+    "tok_out": 116
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 4,
+    "incorrectos": 1,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {
+     "T87D": {
+      "esperado": "MEDIO",
+      "obtenido": "ALTO"
+     }
+    }
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T86A\",\"resultado\":\"REVISAR\",\"justificacion\":\"Pais QZ\"}, {\"id\":\"T42B\",\"resultado\":\"REVISAR\",\"justificacion\":\"Pais QZ\"}, {\"id\":\"T24C\",\"resultado\":\"REVISAR\",\"justificacion\":\"Importe null\"}, {\"id\":\"T87D\",\"resultado\":\"ALTO\",\"justificacion\":\"Importe >= 1000\"}, {\"id\":\"T39E\",\"resultado\":\"REVISAR\",\"justificacion\":\"Pais XR\"}]}"
+  }
+ ]
+}

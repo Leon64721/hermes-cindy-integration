@@ -1,0 +1,28 @@
+{
+ "cond": "D",
+ "tarea": 5,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 11.3,
+    "status": "OK",
+    "tok_in": 1250,
+    "tok_out": 156,
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "validacion": {
+    "json_sintactico": true,
+    "esquema_ok": true,
+    "ids_exactos": true,
+    "aciertos": 5,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": true
+   },
+   "crudo": "{\"resultados\": [{\"id\": \"R606\", \"clasificacion\": \"REVISAR\", \"justificacion\": \"País XR requiere revisión\"}, {\"id\": \"R872\", \"clasificacion\": \"MEDIO\", \"justificacion\": \"País no es XR/QZ e importe >= 100 (y < 1000)\"}, {\"id\": \"R214\", \"clasificacion\": \"REVISAR\", \"justificacion\": \"País QZ requiere revisión\"}, {\"id\": \"R362\", \"clasificacion\": \"ALTO\", \"justificacion\": \"País no es XR/QZ e importe >= 1000\"}, {\"id\": \"R503\", \"clasificacion\": \"REVISAR\", \"justificacion\": \"País XR requiere revisión\"}], \"verificado\": true}"
+  }
+ ]
+}

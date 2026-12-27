@@ -1,0 +1,29 @@
+{
+ "cond": "B",
+ "tarea": 2,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 10.5,
+    "ttft_s": 0.12,
+    "carga_s": 0.01,
+    "prefill_s": 0.1,
+    "gen_s": 10.37,
+    "tok_in": 244,
+    "tok_out": 203
+   },
+   "validacion": {
+    "json_sintactico": true,
+    "esquema_ok": true,
+    "ids_exactos": true,
+    "aciertos": 5,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": true
+   },
+   "crudo": "{\"resultados\":[{\"id\":\"R425\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais ES (no aplica regla 1), importe 2217 >= 1000.\"},{\"id\":\"R907\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais ES (no aplica regla 1), importe 3700 >= 1000.\"},{\"id\":\"R923\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais QZ cumple condición de la regla 1.\"},{\"id\":\"R354\",\"clasificacion\":\"MEDIO\",\"justificacion\":\"Pais PE (no aplica regla 1), importe 689 < 1000 pero >= 100.\"},{\"id\":\"R457\",\"clasificacion\":\"BAJO\",\"justificacion\":\"Pais ES (no aplica regla 1), importe 86 < 100.\"}],\"verificado\":true}"
+  }
+ ]
+}

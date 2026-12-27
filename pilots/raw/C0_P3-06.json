@@ -1,0 +1,69 @@
+{
+ "grupo": "C0",
+ "caso": "P3-06",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 70.7,
+    "tokens": {
+     "input": 1523,
+     "output": 539,
+     "total": 2062,
+     "cache_read": 1015,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"M2\", \"evidencia\": \"Suponemos que el efecto se mantendrá igual cuando la volatilidad cambie de régimen.\", \"problema\": \"Asume linealidad o invarianza de parámetros ante cambios de régimen sin prueba empírica o justificación teórica formal.\", \"categoria\": \"SUPUESTO_SIN_DEMOSTRAR\", \"gravedad\": \"media\", \"correccion\": \"Pruebe el efecto con submuestras de distintos regímenes de volatilidad o modele la interacción con una variable dummy de régimen.\", \"confianza\": 0.85, \"requiere_fuente\": false}, {\"id_fragmento\": \"M3\", \"evidencia\": \"Normalizamos los precios con la media y la desviación estándar de todo el período 2013-2021, y luego dividimos en entrenamiento hasta 2019 y prueba desde 2019.\", \"problema\": \"La normalización usa estadísticas globales (todo el período) para entrenar y probar, lo que introduce fuga de datos hacia adelante (look-ahead bias).\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Recalcular media y desviación estándar solo con datos de entrenamiento o usar un escalador normalizado por bloque cronológico.\", \"confianza\": 0.92, \"requiere_fuente\": false}, {\"id_fragmento\": \"M5\", \"evidencia\": \"Ajustamos los parámetros sobre 2019-2021, que es también nuestro período de evaluación final.\", \"problema\": \"Tuning hiperparamétrico en datos usados para validación final provoca optimización excesiva y sesgo de supervivencia en la evaluación.\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Use un conjunto separado de prueba (hold-out) que nunca se vio durante el ajuste, o haga validación cruzada temporalmente anidada.\", \"confianza\": 0.98, \"requiere_fuente\": false}, {\"id_fragmento\": \"M4\", \"evidencia\": \"De 200 símbolos analizados, mostramos solo los 3 con mejor desempeño.\", \"problema\": \"Selección de subsuelos post-evaluación para presentar solo resultados favorables sesga la inferencia y las conclusiones generales.\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"media\", \"correccion\": \"Reporte métricas agregadas sobre todos los símbolos (mediana, cuartiles) y haga análisis de sensibilidad con subconjuntos aleatorios de símbolos.\", \"confianza\": 0.89, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M2",
+   "evidencia": "Suponemos que el efecto se mantendrá igual cuando la volatilidad cambie de régimen.",
+   "problema": "Asume linealidad o invarianza de parámetros ante cambios de régimen sin prueba empírica o justificación teórica formal.",
+   "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+   "gravedad": "media",
+   "correccion": "Pruebe el efecto con submuestras de distintos regímenes de volatilidad o modele la interacción con una variable dummy de régimen.",
+   "confianza": 0.85,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M3",
+   "evidencia": "Normalizamos los precios con la media y la desviación estándar de todo el período 2013-2021, y luego dividimos en entrenamiento hasta 2019 y prueba desde 2019.",
+   "problema": "La normalización usa estadísticas globales (todo el período) para entrenar y probar, lo que introduce fuga de datos hacia adelante (look-ahead bias).",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Recalcular media y desviación estándar solo con datos de entrenamiento o usar un escalador normalizado por bloque cronológico.",
+   "confianza": 0.92,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M5",
+   "evidencia": "Ajustamos los parámetros sobre 2019-2021, que es también nuestro período de evaluación final.",
+   "problema": "Tuning hiperparamétrico en datos usados para validación final provoca optimización excesiva y sesgo de supervivencia en la evaluación.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Use un conjunto separado de prueba (hold-out) que nunca se vio durante el ajuste, o haga validación cruzada temporalmente anidada.",
+   "confianza": 0.98,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M4",
+   "evidencia": "De 200 símbolos analizados, mostramos solo los 3 con mejor desempeño.",
+   "problema": "Selección de subsuelos post-evaluación para presentar solo resultados favorables sesga la inferencia y las conclusiones generales.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "media",
+   "correccion": "Reporte métricas agregadas sobre todos los símbolos (mediana, cuartiles) y haga análisis de sensibilidad con subconjuntos aleatorios de símbolos.",
+   "confianza": 0.89,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

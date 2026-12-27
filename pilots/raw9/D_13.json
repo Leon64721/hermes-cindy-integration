@@ -1,0 +1,36 @@
+{
+ "cond": "D",
+ "tarea": 13,
+ "familia": "porcentajes",
+ "esperado": {
+  "T21A": "NULL",
+  "T15B": "0.56",
+  "T57C": "0.25",
+  "T14D": "0.222",
+  "T58E": "NULL"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 11.6,
+    "status": "OK",
+    "tok_in": 1204,
+    "tok_out": 163,
+    "herramientas_ejecutadas": []
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\": [{\"id\": \"T21A\", \"resultado\": \"NULL\", \"justificacion\": \"Texto 'no informado' sin porcentaje numérico.\"}, {\"id\": \"T15B\", \"resultado\": \"0.56\", \"justificacion\": \"'por ciento' interpretado como fracción decimal directa (56/100).\"}, {\"id\": \"T57C\", \"resultado\": \"0.25\", \"justificacion\": \"'por ciento' interpretado como fracción decimal directa (25/100).\"}, {\"id\": \"T14D\", \"resultado\": \"0.222\", \"justificacion\": \">22,2%' convertido a 0.222.\"}, {\"id\": \"T58E\", \"resultado\": \"NULL\", \"justificacion\": \"Texto 'no informado' sin porcentaje numérico.\"}]}"
+  }
+ ]
+}

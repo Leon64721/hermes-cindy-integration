@@ -1,0 +1,45 @@
+{
+ "grupo": "B",
+ "caso": "P4-02",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 12.8,
+    "carga_s": 0.0,
+    "prefill_s": 1.84,
+    "gen_s": 10.92,
+    "tok_in": 891,
+    "tok_out": 236,
+    "tok_s_gen": 21.6
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"retorno_total\",\"evidencia\":\"return sum(retornos)\",\"problema\":\"La especificación requiere el retorno compuesto (producto de (1+r) menos 1), pero el código devuelve la suma simple de los retornos, lo cual es matemáticamente incorrecto para métricas de trading.\",\"categoria\":\"estadistica\",\"gravedad\":\"alta\",\"correccion\":\"return (prod(1 + r for r in retornos)) - 1\",\"confianza\":1.0,\"requiere_fuente\":true},{\"id_fragmento\":\"precision_recall\",\"evidencia\":\"recall = tp / (tp + fp) if (tp + fp) else 0.0\",\"problema\":\"El denominador para el recall es incorrecto; debe ser (TP+FN), no (TP+FP). El código actual calcula precision y recall con la misma fórmula.\",\"categoria\":\"estadistica\",\"gravedad\":\"alta\",\"correccion\":\"recall = tp / (tp + fn) if (tp + fn) else 0.0\",\"confianza\":1.0,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "retorno_total",
+   "evidencia": "return sum(retornos)",
+   "problema": "La especificación requiere el retorno compuesto (producto de (1+r) menos 1), pero el código devuelve la suma simple de los retornos, lo cual es matemáticamente incorrecto para métricas de trading.",
+   "categoria": "estadistica",
+   "gravedad": "alta",
+   "correccion": "return (prod(1 + r for r in retornos)) - 1",
+   "confianza": 1.0,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "precision_recall",
+   "evidencia": "recall = tp / (tp + fp) if (tp + fp) else 0.0",
+   "problema": "El denominador para el recall es incorrecto; debe ser (TP+FN), no (TP+FP). El código actual calcula precision y recall con la misma fórmula.",
+   "categoria": "estadistica",
+   "gravedad": "alta",
+   "correccion": "recall = tp / (tp + fn) if (tp + fn) else 0.0",
+   "confianza": 1.0,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

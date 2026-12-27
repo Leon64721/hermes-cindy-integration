@@ -1,0 +1,7 @@
+{"t": 1798341572.6766026, "m": "GET", "path": "/api/v1/models", "client": "127.0.0.1"}
+{"t": 1798341572.7299643, "m": "GET", "path": "/api/v1/models", "client": "127.0.0.1"}
+{"t": 1798341572.7603455, "m": "GET", "path": "/api/v1/models", "client": "127.0.0.1"}
+{"t": 1798341572.7616873, "m": "GET", "path": "/v1/models/mock-model", "client": "127.0.0.1"}
+{"t": 1798341572.7628675, "m": "GET", "path": "/v1/models", "client": "127.0.0.1"}
+{"t": 1798341572.780856, "m": "POST", "path": "/api/show", "client": "127.0.0.1", "model": null, "stream": false, "n_messages": 0, "n_tools": 0, "tool_names": [], "body_bytes": 21, "system_bytes": 0, "has_auth_header": true, "user_sha256_12": "e3b0c44298fc", "user_len": 0, "body_keys": ["name"], "reasoning_effort": null, "temperature": null, "max_tokens": null, "stream_options": null, "response_format_type": null, "note": "ruta no soportada"}
+{"t": 1798341572.8699405, "m": "POST", "path": "/v1/chat/completions", "client": "127.0.0.1", "model": "mock-model", "stream": true, "n_messages": 2, "n_tools": 0, "tool_names": [], "body_bytes": 4331, "system_bytes": 4033, "has_auth_header": true, "user_sha256_12": "021bfd58190e", "user_len": 66, "body_keys": ["messages", "model", "reasoning_effort", "stream", "stream_options"], "reasoning_effort": "medium", "temperature": null, "max_tokens": null, "stream_options": {"include_usage": true}, "response_format_type": null, "mode": "ok"}

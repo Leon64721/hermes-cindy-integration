@@ -1,0 +1,69 @@
+{
+ "grupo": "C0",
+ "caso": "P2-06",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 60.1,
+    "tokens": {
+     "input": 1508,
+     "output": 455,
+     "total": 1963,
+     "cache_read": 992,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"S2\", \"evidencia\": \"2010 a 2017...4 años de datos\", \"problema\": \"Cálculo incorrecto: el periodo entre 2010 y 2017 abarca aproximadamente 8 años, no 4.\", \"categoria\": \"numerico\", \"gravedad\": \"alta\", \"correccion\": \"Modificar a 'aproximadamente 8 años de datos'.\", \"confianza\": 0.95, \"requiere_fuente\": false}, {\"id_fragmento\": \"S4\", \"evidencia\": \"Ratio de Sharpe-ratio de Sharp...draw down máximo máximo\", \"problema\": \"Redundancia en la terminología ('Sharpe-ratio' y 'maximo máximo' repetidos innecesariamente) y falta de claridad técnica.\", \"categoria\": \"termino\", \"gravedad\": \"media\", \"correccion\": \"Unificar a 'Ratio de Sharpe' y eliminar el segundo 'máximo'.\", \"confianza\": 0.8, \"requiere_fuente\": false}, {\"id_fragmento\": \"S7\", \"evidencia\": \"MACD mide la fuerza relativa entre las subidas y las bajadas\", \"problema\": \"Definición imprecisa o errónea del MACD: mide el cambio de momento (momentum), no la fuerza relativa directa entre subidas/bajadas como se sugiere.\", \"categoria\": \"indicador\", \"gravedad\": \"media\", \"correccion\": \"Corregir la definición a 'El MACD es un indicador de momentum que sigue la tendencia mediante la separación de medias móviles'.\", \"confianza\": 0.85, \"requiere_fuente\": false}, {\"id_fragmento\": \"S9\", \"evidencia\": \"la comisión era como dieciocho o veinte...no estoy seguro ahora mismo\", \"problema\": \"Expresión ambigua y falta de certeza en el dato numérico reportado.\", \"categoria\": \"ambiguo\", \"gravedad\": \"baja\", \"correccion\": \"Solicitar la fuente exacta del coste por operación o especificar el rango con claridad (ej. '18-20').\", \"confianza\": 0.7, \"requiere_fuente\": true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S2",
+   "evidencia": "2010 a 2017...4 años de datos",
+   "problema": "Cálculo incorrecto: el periodo entre 2010 y 2017 abarca aproximadamente 8 años, no 4.",
+   "categoria": "numerico",
+   "gravedad": "alta",
+   "correccion": "Modificar a 'aproximadamente 8 años de datos'.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S4",
+   "evidencia": "Ratio de Sharpe-ratio de Sharp...draw down máximo máximo",
+   "problema": "Redundancia en la terminología ('Sharpe-ratio' y 'maximo máximo' repetidos innecesariamente) y falta de claridad técnica.",
+   "categoria": "termino",
+   "gravedad": "media",
+   "correccion": "Unificar a 'Ratio de Sharpe' y eliminar el segundo 'máximo'.",
+   "confianza": 0.8,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S7",
+   "evidencia": "MACD mide la fuerza relativa entre las subidas y las bajadas",
+   "problema": "Definición imprecisa o errónea del MACD: mide el cambio de momento (momentum), no la fuerza relativa directa entre subidas/bajadas como se sugiere.",
+   "categoria": "indicador",
+   "gravedad": "media",
+   "correccion": "Corregir la definición a 'El MACD es un indicador de momentum que sigue la tendencia mediante la separación de medias móviles'.",
+   "confianza": 0.85,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S9",
+   "evidencia": "la comisión era como dieciocho o veinte...no estoy seguro ahora mismo",
+   "problema": "Expresión ambigua y falta de certeza en el dato numérico reportado.",
+   "categoria": "ambiguo",
+   "gravedad": "baja",
+   "correccion": "Solicitar la fuente exacta del coste por operación o especificar el rango con claridad (ej. '18-20').",
+   "confianza": 0.7,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

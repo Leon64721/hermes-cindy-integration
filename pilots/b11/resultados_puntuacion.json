@@ -1,0 +1,374 @@
+{
+ "A": {
+  "P2": {
+   "TP": 13,
+   "FP": 0,
+   "FN": 0,
+   "neutral": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0,
+   "evidencia_no_literal": "1/13",
+   "categoria_correcta": null,
+   "detalle": []
+  },
+  "P3": {
+   "TP": 19,
+   "FP": 0,
+   "FN": 0,
+   "neutral": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0,
+   "evidencia_no_literal": "0/19",
+   "categoria_correcta": "18/19",
+   "detalle": []
+  },
+  "P4": {
+   "TP": 15,
+   "FP": 0,
+   "FN": 0,
+   "neutral": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0,
+   "evidencia_no_literal": "0/15",
+   "categoria_correcta": null,
+   "detalle": []
+  }
+ },
+ "B": {
+  "P2": {
+   "TP": 5,
+   "FP": 1,
+   "FN": 8,
+   "neutral": 0,
+   "precision": 0.833,
+   "recall": 0.385,
+   "F1": 0.526,
+   "evidencia_no_literal": "1/6",
+   "categoria_correcta": null,
+   "detalle": [
+    [
+     "P2-01",
+     "FN",
+     "S4",
+     "NUM"
+    ],
+    [
+     "P2-01",
+     "FN",
+     "S8",
+     "PCT"
+    ],
+    [
+     "P2-02",
+     "FP",
+     "S4"
+    ],
+    [
+     "P2-03",
+     "FN",
+     "S4",
+     "INDIC"
+    ],
+    [
+     "P2-04",
+     "FN",
+     "S3",
+     "NUM"
+    ],
+    [
+     "P2-04",
+     "FN",
+     "S5",
+     "NEG"
+    ],
+    [
+     "P2-05",
+     "FN",
+     "S4",
+     "NEG"
+    ],
+    [
+     "P2-05",
+     "FN",
+     "S5",
+     "AMBIG"
+    ],
+    [
+     "P2-06",
+     "FN",
+     "S6",
+     "PCT"
+    ]
+   ]
+  },
+  "P3": {
+   "TP": 9,
+   "FP": 3,
+   "FN": 10,
+   "neutral": 0,
+   "precision": 0.75,
+   "recall": 0.474,
+   "F1": 0.581,
+   "evidencia_no_literal": "0/12",
+   "categoria_correcta": "7/9",
+   "detalle": [
+    [
+     "P3-01",
+     "FN",
+     "M2",
+     "ERROR_CONFIRMADO"
+    ],
+    [
+     "P3-01",
+     "FN",
+     "M6",
+     "INFO_INSUFICIENTE"
+    ],
+    [
+     "P3-02",
+     "FP",
+     "M1"
+    ],
+    [
+     "P3-02",
+     "FP",
+     "M3"
+    ],
+    [
+     "P3-03",
+     "FN",
+     "M6",
+     "INFO_INSUFICIENTE"
+    ],
+    [
+     "P3-04",
+     "FN",
+     "M2",
+     "INFO_INSUFICIENTE"
+    ],
+    [
+     "P3-04",
+     "FN",
+     "M5",
+     "INFO_INSUFICIENTE"
+    ],
+    [
+     "P3-05",
+     "FP",
+     "M6"
+    ],
+    [
+     "P3-05",
+     "FN",
+     "M3",
+     "ERROR_CONFIRMADO"
+    ],
+    [
+     "P3-05",
+     "FN",
+     "M7",
+     "RIESGO_METODOLOGICO"
+    ],
+    [
+     "P3-05",
+     "FN",
+     "M9",
+     "INFO_INSUFICIENTE"
+    ],
+    [
+     "P3-06",
+     "FN",
+     "M4",
+     "INFO_INSUFICIENTE"
+    ],
+    [
+     "P3-06",
+     "FN",
+     "M5",
+     "ERROR_CONFIRMADO"
+    ]
+   ]
+  },
+  "P4": {
+   "TP": 13,
+   "FP": 5,
+   "FN": 2,
+   "neutral": 3,
+   "precision": 0.722,
+   "recall": 0.867,
+   "F1": 0.788,
+   "evidencia_no_literal": "0/21",
+   "categoria_correcta": null,
+   "detalle": [
+    [
+     "P4-01",
+     "FP",
+     "normalizar_porcentaje"
+    ],
+    [
+     "P4-01",
+     "FP",
+     "mediana"
+    ],
+    [
+     "P4-03",
+     "FP",
+     "drawdown_maximo"
+    ],
+    [
+     "P4-03",
+     "FN",
+     "ventanas_solapadas",
+     "ERROR"
+    ],
+    [
+     "P4-04",
+     "FP",
+     "desviacion_anualizada"
+    ],
+    [
+     "P4-04",
+     "FP",
+     "percentil"
+    ],
+    [
+     "P4-05",
+     "FN",
+     "fecha_cotizacion",
+     "ERROR"
+    ]
+   ]
+  }
+ },
+ "C": {
+  "P2": {
+   "TP": 11,
+   "FP": 2,
+   "FN": 2,
+   "neutral": 0,
+   "precision": 0.846,
+   "recall": 0.846,
+   "F1": 0.846,
+   "evidencia_no_literal": "0/13",
+   "categoria_correcta": null,
+   "detalle": [
+    [
+     "P2-02",
+     "FP",
+     "S4"
+    ],
+    [
+     "P2-03",
+     "FN",
+     "S4",
+     "INDIC"
+    ],
+    [
+     "P2-04",
+     "FP",
+     "S7"
+    ],
+    [
+     "P2-05",
+     "FN",
+     "S5",
+     "AMBIG"
+    ]
+   ]
+  },
+  "P3": {
+   "TP": 18,
+   "FP": 2,
+   "FN": 1,
+   "neutral": 0,
+   "precision": 0.9,
+   "recall": 0.947,
+   "F1": 0.923,
+   "evidencia_no_literal": "2/20",
+   "categoria_correcta": "13/18",
+   "detalle": [
+    [
+     "P3-01",
+     "FP",
+     "M4"
+    ],
+    [
+     "P3-03",
+     "FP",
+     "M7"
+    ],
+    [
+     "P3-05",
+     "FN",
+     "M9",
+     "INFO_INSUFICIENTE"
+    ]
+   ]
+  },
+  "P4": {
+   "TP": 15,
+   "FP": 1,
+   "FN": 0,
+   "neutral": 3,
+   "precision": 0.938,
+   "recall": 1.0,
+   "F1": 0.968,
+   "evidencia_no_literal": "0/19",
+   "categoria_correcta": null,
+   "detalle": [
+    [
+     "P4-01",
+     "FP",
+     "media_movil"
+    ]
+   ]
+  }
+ },
+ "D": {
+  "P2": {
+   "TP": 13,
+   "FP": 1,
+   "FN": 0,
+   "neutral": 0,
+   "precision": 0.929,
+   "recall": 1.0,
+   "F1": 0.963,
+   "evidencia_no_literal": "1/14",
+   "categoria_correcta": null,
+   "detalle": [
+    [
+     "P2-04",
+     "FP",
+     "S1"
+    ]
+   ]
+  },
+  "P3": {
+   "TP": 19,
+   "FP": 0,
+   "FN": 0,
+   "neutral": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0,
+   "evidencia_no_literal": "0/19",
+   "categoria_correcta": "18/19",
+   "detalle": []
+  },
+  "P4": {
+   "TP": 15,
+   "FP": 0,
+   "FN": 0,
+   "neutral": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0,
+   "evidencia_no_literal": "0/15",
+   "categoria_correcta": null,
+   "detalle": []
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": "HMA-REGRESION",
+ "variante": "budget",
+ "fecha": "2026-12-27T14:10:19",
+ "nota": "MOCK detras del proxy; NO es inferencia real",
+ "pruebas": {
+  "delegacion_real": [
+   "PASS",
+   "abortada a proposito"
+  ],
+  "herramientas_padre_solo_delegate_task": [
+   "PASS",
+   "padre ['delegate_task']"
+  ],
+  "herramientas_hijos_ninguna": [
+   "PASS",
+   "hijos []"
+  ],
+  "una_inferencia_simultanea": [
+   "PASS",
+   "ejecutando_max 1, en_espera_max 1"
+  ],
+  "presupuesto_global_coordinador_e_hijos": [
+   "PASS",
+   "inferencias consumidas 2/8; sondeos 0; meta 9; rechazadas 1; violaciones 3"
+  ],
+  "todo_el_trafico_pasa_por_el_proxy": [
+   "PASS",
+   "mock recibio 2 POST de inferencia (+3 POST de metadatos /api/show) = proxy 2+0 sondeos"
+  ],
+  "sin_instalaciones_ni_entornos_nuevos": [
+   "PASS",
+   "installs test 16424->16425 archivos; hma07 sin cambios: True; procesos instaladores vistos: ninguno; git local visto: False; diferencias de archivos en installs: ['\\\\fcb60678b13d544d\\\\leases\\\\environments\\\\f251eae5f3624995a1e7ba4a54b0a818\\\\a718304f3830488db6d437fb6d4e2af1']"
+  ],
+  "python_y_hermes_global_sin_cambios": [
+   "PASS",
+   "tools True, hermes-agent (sin __pycache__) True"
+  ],
+  "sin_conexiones_externas_observadas": [
+   "PASS",
+   "netstat (cada 250 ms) externas: ninguna; nombres DNS nuevos: ninguno"
+  ],
+  "sin_hermes_exe_residual_propio": [
+   "INFO",
+   "hermes.exe nuevos tras la prueba: ninguno (gateway con --idle-exit)"
+  ],
+  "configuracion_restaurada_identica": [
+   "PASS",
+   "hermes_home_test/config.yaml restaurado desde respaldo"
+  ],
+  "noveno_bloqueo_y_abort_controlado": [
+   "PASS",
+   "abortado: True causa presupuesto en 5.2 s con presupuesto 2"
+  ]
+ },
+ "abortado_por_vigilancia": true,
+ "causa_abort": "presupuesto",
+ "duracion_s": 5.2,
+ "timeout": false,
+ "returncode": 1,
+ "stderr_primeras": [
+  "Session: local-a839a41d42c4d179b34e4403c5c154dbebe33b072aa17a294bb973e5b708790e"
+ ],
+ "peticiones_mock": [
+  {
+   "role": "PADRE_PLAN",
+   "n_tools": 1,
+   "tool_names": [
+    "delegate_task"
+   ],
+   "response_format_type": null,
+   "n_tool_msgs": 0,
+   "responde_tool_call": true
+  },
+  {
+   "role": "HIJO_EVIDENCIA",
+   "n_tools": 0,
+   "tool_names": [],
+   "response_format_type": null,
+   "n_tool_msgs": 0,
+   "responde_tool_call": false
+  }
+ ],
+ "pre": {
+  "test_installs": {
+   "archivos": 16424,
+   "bytes": 410253262,
+   "mtime_max": "13:58:40"
+  },
+  "hma07_installs": {
+   "archivos": 16425,
+   "bytes": 410253397,
+   "mtime_max": "13:06:39"
+  },
+  "global_py": {
+   "archivos": 16016,
+   "bytes": 1779915214,
+   "mtime_max": "10:34:59"
+  },
+  "global_hermes": {
+   "archivos": 163149,
+   "bytes": 3639256184,
+   "mtime_max": "10:58:23"
+  }
+ },
+ "post": {
+  "test_installs": {
+   "archivos": 16425,
+   "bytes": 410253262,
+   "mtime_max": "14:10:29"
+  },
+  "hma07_installs": {
+   "archivos": 16425,
+   "bytes": 410253397,
+   "mtime_max": "13:06:39"
+  },
+  "global_py": {
+   "archivos": 16016,
+   "bytes": 1779915214,
+   "mtime_max": "10:34:59"
+  },
+  "global_hermes": {
+   "archivos": 163149,
+   "bytes": 3639256184,
+   "mtime_max": "10:58:23"
+  }
+ },
+ "status": "PASS"
+}

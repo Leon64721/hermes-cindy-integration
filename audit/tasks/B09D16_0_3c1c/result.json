@@ -1,0 +1,61 @@
+{
+ "task_id": "B09D16_0_3c1c",
+ "status": "OK",
+ "findings": {
+  "registros": [
+   {
+    "id": "T43A",
+    "resultado": "2,9",
+    "justificacion": "Extraido de 'La comision fue de 2,9 puntos'"
+   },
+   {
+    "id": "T34B",
+    "resultado": "8,76",
+    "justificacion": "Extraido de 'La comision fue de 8,76 puntos'"
+   },
+   {
+    "id": "T13C",
+    "resultado": "6,1",
+    "justificacion": "Extraido de 'Comision: 6,1 puntos por lado'"
+   },
+   {
+    "id": "T27D",
+    "resultado": "2,4",
+    "justificacion": "Extraido de 'Comision: 2,4 puntos por lado'"
+   },
+   {
+    "id": "T52E",
+    "resultado": "7,39",
+    "justificacion": "Extraido de 'La comision fue de 7,39 puntos'"
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 166,
+  "malformed_lines": 0,
+  "session_id": "local-b030ffe4e47c07f5ae0e89b69ba05c11e644f0a3379445d17a6de88f996afcb7",
+  "tokens": {
+   "input": 1259,
+   "output": 170,
+   "total": 1429,
+   "cache_read": 769,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 10311,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 12.055,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

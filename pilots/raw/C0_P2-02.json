@@ -1,0 +1,28 @@
+{
+ "grupo": "C0",
+ "caso": "P2-02",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": false,
+   "error": "BAD_JSON",
+   "metricas": {
+    "total_s": 55.4,
+    "tokens": {
+     "input": 1504,
+     "output": 416,
+     "total": 1920,
+     "cache_read": 988,
+     "cache_write": 0
+    },
+    "status": "BAD_JSON",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": ""
+  }
+ ],
+ "hallazgos": null,
+ "reintento_usado": false,
+ "primer_intento_valido": false
+}

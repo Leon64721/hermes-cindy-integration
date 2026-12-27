@@ -1,0 +1,59 @@
+{
+ "grupo": "C",
+ "caso": "P4-02",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 85.5,
+    "tokens": {
+     "input": 1895,
+     "output": 1681,
+     "total": 3576,
+     "cache_read": 0,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"precision_recall\", \"evidencia\": \"recall = tp / (tp + fp) if (tp + fp) else 0.0\", \"problema\": \"El recall usa (tp+fp) como denominador en lugar de (tp+fn), lo que devuelve un valor incorrecto cuando hay falsos negativos\", \"categoria\": \"cálculo incorrecto\", \"gravedad\": \"alta\", \"correccion\": \"recall = tp / (tp + fn) if (tp + fn) else 0.0\", \"confianza\": 1.0, \"requiere_fuente\": false}, {\"id_fragmento\": \"retorno_total\", \"evidencia\": \"return sum(retornos)\", \"problema\": \"Retorna la suma aritmética en lugar del retorno compuesto (producto de (1+r) menos 1)\", \"categoria\": \"funcionalidad incorrecta\", \"gravedad\": \"alta\", \"correccion\": \"import math; return math.prod([1 + r for r in retornos]) - 1 if retornos else 0.0\", \"confianza\": 1.0, \"requiere_fuente\": false}, {\"id_fragmento\": \"tasa_acierto_pct\", \"evidencia\": \"if g > 0: ganadoras += 1\", \"problema\": \"No valida NaN antes de comparar con 0, provocando ValueError si entra un valor NaN (contradicción con la especificación)\", \"categoria\": \"carga silenciosa\", \"gravedad\": \"media\", \"correccion\": \"import math; if any(math.isnan(g) for g in ganancias): raise ValueError('NaN no permitido'); ganadoras = sum(1 for g in ganancias if g > 0)\", \"confianza\": 0.9, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "precision_recall",
+   "evidencia": "recall = tp / (tp + fp) if (tp + fp) else 0.0",
+   "problema": "El recall usa (tp+fp) como denominador en lugar de (tp+fn), lo que devuelve un valor incorrecto cuando hay falsos negativos",
+   "categoria": "cálculo incorrecto",
+   "gravedad": "alta",
+   "correccion": "recall = tp / (tp + fn) if (tp + fn) else 0.0",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "retorno_total",
+   "evidencia": "return sum(retornos)",
+   "problema": "Retorna la suma aritmética en lugar del retorno compuesto (producto de (1+r) menos 1)",
+   "categoria": "funcionalidad incorrecta",
+   "gravedad": "alta",
+   "correccion": "import math; return math.prod([1 + r for r in retornos]) - 1 if retornos else 0.0",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "tasa_acierto_pct",
+   "evidencia": "if g > 0: ganadoras += 1",
+   "problema": "No valida NaN antes de comparar con 0, provocando ValueError si entra un valor NaN (contradicción con la especificación)",
+   "categoria": "carga silenciosa",
+   "gravedad": "media",
+   "correccion": "import math; if any(math.isnan(g) for g in ganancias): raise ValueError('NaN no permitido'); ganadoras = sum(1 for g in ganancias if g > 0)",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

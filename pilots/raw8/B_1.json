@@ -1,0 +1,29 @@
+{
+ "cond": "B",
+ "tarea": 1,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 10.5,
+    "ttft_s": 0.11,
+    "carga_s": 0.0,
+    "prefill_s": 0.08,
+    "gen_s": 10.43,
+    "tok_in": 243,
+    "tok_out": 206
+   },
+   "validacion": {
+    "json_sintactico": true,
+    "esquema_ok": true,
+    "ids_exactos": true,
+    "aciertos": 5,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": true
+   },
+   "crudo": "{\"resultados\":[{\"id\":\"R908\",\"clasificacion\":\"MEDIO\",\"justificacion\":\"Pais ES (no XR/QZ), importe 601 >= 100 pero < 1000\"},{\"id\":\"R265\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais XR cumple regla 1 de prioridad\"},{\"id\":\"R203\",\"clasificacion\":\"MEDIO\",\"justificacion\":\"Pais CL (no XR/QZ), importe 563 >= 100 pero < 1000\"},{\"id\":\"R467\",\"clasificacion\":\"MEDIO\",\"justificacion\":\"Pais PE (no XR/QZ), importe 838 >= 100 pero < 1000\"},{\"id\":\"R209\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais PE (no XR/QZ), importe 4797 >= 1000\"}],\"verificado\":true}"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "grupo": "C0",
+ "caso": "P2-04",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 54.3,
+    "tokens": {
+     "input": 1482,
+     "output": 409,
+     "total": 1891,
+     "cache_read": 992,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"S3\", \"evidencia\": \"264 operaciones, de las cuales 143 ganadoras, un 68,2 por ciento de acierto.\", \"problema\": \"Matemática incorrecta: 143 dividido entre 264 es 0.541 (54,1%), no 68,2%.\", \"categoria\": \"numérico\", \"gravedad\": \"alta\", \"correccion\": \"Cambiar el porcentaje a 54,1% o ajustar el total de operaciones/ventas a 210 para mantener 68,2% con 143 ganadoras.\", \"confianza\": 0.99, \"requiere_fuente\": true}, {\"id_fragmento\": \"S4\", \"evidencia\": \"El drawdown máximo del 15 por ciento.\", \"problema\": \"Ambiguidad sobre si el drawdown es 15 puntos porcentuales o 15,0% relativo; sin contexto no se confirma cuál.\", \"categoria\": \"numérico\", \"gravedad\": \"baja\", \"correccion\": \"Especificar claramente: 'un drawdown máximo del 15% de la cuenta' o 'un movimiento adverso de 15 puntos'.\", \"confianza\": 0.6, \"requiere_fuente\": true}, {\"id_fragmento\": \"S8\", \"evidencia\": \"Por eso la descartamos, porque sí superó la prueba fuera de muestra.\", \"problema\": \"Contradicción lógica: no se puede descartar una estrategia que pasó el out-of-sample test; falta negación o reversión explícita.\", \"categoria\": \"negacion\", \"gravedad\": \"alta\", \"correccion\": \"Corregir a: 'Por eso la aceptamos' si pasó, o quitar 'porque sí superó' si fue descartada. Añadir contexto de por qué se descartó (ej. overfitting).\", \"confianza\": 0.95, \"requiere_fuente\": true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S3",
+   "evidencia": "264 operaciones, de las cuales 143 ganadoras, un 68,2 por ciento de acierto.",
+   "problema": "Matemática incorrecta: 143 dividido entre 264 es 0.541 (54,1%), no 68,2%.",
+   "categoria": "numérico",
+   "gravedad": "alta",
+   "correccion": "Cambiar el porcentaje a 54,1% o ajustar el total de operaciones/ventas a 210 para mantener 68,2% con 143 ganadoras.",
+   "confianza": 0.99,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "S4",
+   "evidencia": "El drawdown máximo del 15 por ciento.",
+   "problema": "Ambiguidad sobre si el drawdown es 15 puntos porcentuales o 15,0% relativo; sin contexto no se confirma cuál.",
+   "categoria": "numérico",
+   "gravedad": "baja",
+   "correccion": "Especificar claramente: 'un drawdown máximo del 15% de la cuenta' o 'un movimiento adverso de 15 puntos'.",
+   "confianza": 0.6,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "S8",
+   "evidencia": "Por eso la descartamos, porque sí superó la prueba fuera de muestra.",
+   "problema": "Contradicción lógica: no se puede descartar una estrategia que pasó el out-of-sample test; falta negación o reversión explícita.",
+   "categoria": "negacion",
+   "gravedad": "alta",
+   "correccion": "Corregir a: 'Por eso la aceptamos' si pasó, o quitar 'porque sí superó' si fue descartada. Añadir contexto de por qué se descartó (ej. overfitting).",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

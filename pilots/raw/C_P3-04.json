@@ -1,0 +1,59 @@
+{
+ "grupo": "C",
+ "caso": "P3-04",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 50.8,
+    "tokens": {
+     "input": 1458,
+     "output": 983,
+     "total": 2441,
+     "cache_read": 0,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"M2\", \"evidencia\": \"Probamos 2000 combinaciones de parámetros y reportamos la de mejor Sharpe (2.1) sin ninguna corrección.\", \"problema\": \"Selección de modelo sin corrección por múltiples pruebas, sesgo de sobreajuste extremo\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Reportar todos los resultados o aplicar corrección FDR/Bonferroni al conjunto completo de pruebas\", \"confianza\": 0.95, \"requiere_fuente\": false}, {\"id_fragmento\": \"M3\", \"evidencia\": \"Ajustamos los parámetros sobre 2018-2022, que es también nuestro período de evaluación final.\", \"problema\": \"Overfitting en el periodo de prueba (look-ahead bias), los parámetros se optimizan con datos usados para validación\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Separar datos de entrenamiento de validación; ajustar parámetros solo en periodos no sobrepuestos a evaluación\", \"confianza\": 0.92, \"requiere_fuente\": false}, {\"id_fragmento\": \"M6\", \"evidencia\": \"El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.\", \"problema\": \"Inferencia causal basada únicamente en correlación temporal; 'siempre' sin cuantificación estadística\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Probar causalidad con métodos apropiados (Granger causality, instrumental variables) o reformular como correlacional\", \"confianza\": 0.9, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M2",
+   "evidencia": "Probamos 2000 combinaciones de parámetros y reportamos la de mejor Sharpe (2.1) sin ninguna corrección.",
+   "problema": "Selección de modelo sin corrección por múltiples pruebas, sesgo de sobreajuste extremo",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Reportar todos los resultados o aplicar corrección FDR/Bonferroni al conjunto completo de pruebas",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M3",
+   "evidencia": "Ajustamos los parámetros sobre 2018-2022, que es también nuestro período de evaluación final.",
+   "problema": "Overfitting en el periodo de prueba (look-ahead bias), los parámetros se optimizan con datos usados para validación",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Separar datos de entrenamiento de validación; ajustar parámetros solo en periodos no sobrepuestos a evaluación",
+   "confianza": 0.92,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M6",
+   "evidencia": "El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.",
+   "problema": "Inferencia causal basada únicamente en correlación temporal; 'siempre' sin cuantificación estadística",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Probar causalidad con métodos apropiados (Granger causality, instrumental variables) o reformular como correlacional",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

@@ -1,0 +1,29 @@
+{
+ "task_id": "B04err_7597ce01",
+ "status": "TIMEOUT",
+ "findings": null,
+ "evidence": {
+  "return_code": 1,
+  "events": 1,
+  "malformed_lines": 0,
+  "session_id": "",
+  "tokens": null,
+  "hermes_duration_ms": null,
+  "model_reported": "mock-model"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [
+  "tiempo maximo excedido"
+ ],
+ "duration": 45.144,
+ "model_used": "mock-model",
+ "provider_used": "custom@http://127.0.0.1:11555/v1",
+ "tools_executed": []
+}

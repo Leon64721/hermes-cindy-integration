@@ -1,0 +1,61 @@
+{
+ "task_id": "B09D10_0_95d7",
+ "status": "OK",
+ "findings": {
+  "registros": [
+   {
+    "id": "T73A",
+    "resultado": "MEDIO",
+    "justificacion": "Importe 806 entre 100 y 999; país MX no requiere revisión."
+   },
+   {
+    "id": "T66B",
+    "resultado": "BAJO",
+    "justificacion": "Importe 72 menor a 100; país CL no requiere revisión."
+   },
+   {
+    "id": "T20C",
+    "resultado": "MEDIO",
+    "justificacion": "Importe 543 entre 100 y 999; país PE no requiere revisión."
+   },
+   {
+    "id": "T17D",
+    "resultado": "MEDIO",
+    "justificacion": "Importe 606 entre 100 y 999; país MX no requiere revisión."
+   },
+   {
+    "id": "T18E",
+    "resultado": "REVISAR",
+    "justificacion": "País XR está en la lista de revisión."
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 174,
+  "malformed_lines": 0,
+  "session_id": "local-1920c999539c04d25756ed708dc4e75cbbd51f4c89abd1b3e814885f9cfef525",
+  "tokens": {
+   "input": 1257,
+   "output": 184,
+   "total": 1441,
+   "cache_read": 764,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 10891,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 12.66,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

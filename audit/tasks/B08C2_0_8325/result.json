@@ -1,0 +1,61 @@
+{
+ "task_id": "B08C2_0_8325",
+ "status": "OK",
+ "findings": {
+  "resultados": [
+   {
+    "id": "R425",
+    "clasificacion": "ALTO",
+    "justificacion": "Pais ES, importe 2217 >= 1000"
+   },
+   {
+    "id": "R907",
+    "clasificacion": "ALTO",
+    "justificacion": "Pais ES, importe 3700 >= 1000"
+   },
+   {
+    "id": "R923",
+    "clasificacion": "REVISAR",
+    "justificacion": "Pais QZ => REVISAR"
+   },
+   {
+    "id": "R354",
+    "clasificacion": "MEDIO",
+    "justificacion": "Pais PE, importe 689 (entre 100 y 999)"
+   },
+   {
+    "id": "R457",
+    "clasificacion": "BAJO",
+    "justificacion": "Pais ES, importe 86 < 100"
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 158,
+  "malformed_lines": 0,
+  "session_id": "local-9429878244e356109864710a4e724ab6a2b1a50bd9c0cf6620795c82021155b4",
+  "tokens": {
+   "input": 1248,
+   "output": 166,
+   "total": 1414,
+   "cache_read": 735,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 10267,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 12.153,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

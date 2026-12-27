@@ -1,0 +1,23 @@
+{
+ "ram_inicial_gib": 17.21,
+ "minimo_observado_gib": 11.01,
+ "t_minimo_s": 15.919,
+ "t_cancelacion_s": null,
+ "t_liberacion_s": null,
+ "ram_final_gib": 11.1,
+ "memoria_recuperada_gib": 0.08,
+ "comprometida_max_gib": 30.69,
+ "limite_compromiso_gib": 55.93,
+ "muestras": 135,
+ "intervalo_s": 0.3,
+ "paginacion": "NO MUESTREADA por el guardian (sin contador barato en biblioteca estandar)",
+ "eventos": [
+  {
+   "t": 0.0,
+   "evento": "inicio",
+   "ram_disponible_gib": 17.21,
+   "comprometida_gib": 22.8,
+   "limite_gib": 55.93
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "grupo": "C",
+ "caso": "P4-06",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 211.3,
+    "tokens": {
+     "input": 1438,
+     "output": 4336,
+     "total": 5774,
+     "cache_read": 939,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"registrar_operacion\", \"evidencia\": \"def registrar_operacion(op, historial=[]):\", \"problema\": \"Argumento mutable por defecto compartido entre invocaciones si no se proporciona una lista nueva\", \"categoria\": \"Inicialización\", \"gravedad\": \"alta\", \"correccion\": \"Cambiar historial=None y asignar nueva lista dentro de la función si es None\", \"confianza\": 1.0, \"requiere_fuente\": false}, {\"id_fragmento\": \"senal_compra\", \"evidencia\": \"return 1 if precios[t + 1] > precios[t] else 0\", \"problema\": \"Look-ahead bias: usa valor futuro t+1 para calcular señal en tiempo t\", \"categoria\": \"Estadística / Comparaciones\", \"gravedad\": \"alta\", \"correccion\": \"Comparar precio en t con t-1 o ajustar índice temporal según disponibilidad de datos\", \"confianza\": 1.0, \"requiere_fuente\": false}, {\"id_fragmento\": \"media_ultimos\", \"evidencia\": \"return sum(xs[-n:]) / n\", \"problema\": \"División por cero ocurre si el argumento n es igual a 0\", \"categoria\": \"Casos vacíos\", \"gravedad\": \"media\", \"correccion\": \"Agregar validación if n == 0: return None o manejar caso vacío explícitamente\", \"confianza\": 1.0, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "registrar_operacion",
+   "evidencia": "def registrar_operacion(op, historial=[]):",
+   "problema": "Argumento mutable por defecto compartido entre invocaciones si no se proporciona una lista nueva",
+   "categoria": "Inicialización",
+   "gravedad": "alta",
+   "correccion": "Cambiar historial=None y asignar nueva lista dentro de la función si es None",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "senal_compra",
+   "evidencia": "return 1 if precios[t + 1] > precios[t] else 0",
+   "problema": "Look-ahead bias: usa valor futuro t+1 para calcular señal en tiempo t",
+   "categoria": "Estadística / Comparaciones",
+   "gravedad": "alta",
+   "correccion": "Comparar precio en t con t-1 o ajustar índice temporal según disponibilidad de datos",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "media_ultimos",
+   "evidencia": "return sum(xs[-n:]) / n",
+   "problema": "División por cero ocurre si el argumento n es igual a 0",
+   "categoria": "Casos vacíos",
+   "gravedad": "media",
+   "correccion": "Agregar validación if n == 0: return None o manejar caso vacío explícitamente",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

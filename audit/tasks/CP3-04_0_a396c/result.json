@@ -1,0 +1,66 @@
+{
+ "task_id": "CP3-04_0_a396c",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Probamos 2000 combinaciones de parámetros y reportamos la de mejor Sharpe (2.1) sin ninguna corrección.",
+    "problema": "Selección de modelo sin corrección por múltiples pruebas, sesgo de sobreajuste extremo",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Reportar todos los resultados o aplicar corrección FDR/Bonferroni al conjunto completo de pruebas",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "Ajustamos los parámetros sobre 2018-2022, que es también nuestro período de evaluación final.",
+    "problema": "Overfitting en el periodo de prueba (look-ahead bias), los parámetros se optimizan con datos usados para validación",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Separar datos de entrenamiento de validación; ajustar parámetros solo en periodos no sobrepuestos a evaluación",
+    "confianza": 0.92,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M6",
+    "evidencia": "El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.",
+    "problema": "Inferencia causal basada únicamente en correlación temporal; 'siempre' sin cuantificación estadística",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Probar causalidad con métodos apropiados (Granger causality, instrumental variables) o reformular como correlacional",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 351,
+  "malformed_lines": 0,
+  "session_id": "local-5ae76aa225478d3c627f7c251c17c40bd1f75b3e1fddcfef6aef8602548c7693",
+  "tokens": {
+   "input": 1458,
+   "output": 983,
+   "total": 2441,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 49128,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 50.813,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

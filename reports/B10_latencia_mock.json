@@ -1,0 +1,71 @@
+{
+ "fecha": "2026-12-27T10:28:45",
+ "tomas": [
+  {
+   "toma": "FRIA",
+   "n": 0,
+   "total_s": 15.88,
+   "pre_s": 15.49,
+   "post_s": 0.38,
+   "status": "OK",
+   "duracion_adaptador_s": 15.861
+  },
+  {
+   "toma": "CALIENTE",
+   "n": 1,
+   "total_s": 2.13,
+   "pre_s": 1.9,
+   "post_s": 0.24,
+   "status": "OK",
+   "duracion_adaptador_s": 2.116
+  },
+  {
+   "toma": "CALIENTE",
+   "n": 2,
+   "total_s": 2.04,
+   "pre_s": 1.84,
+   "post_s": 0.2,
+   "status": "OK",
+   "duracion_adaptador_s": 2.022
+  },
+  {
+   "toma": "CALIENTE",
+   "n": 3,
+   "total_s": 2.16,
+   "pre_s": 1.9,
+   "post_s": 0.26,
+   "status": "OK",
+   "duracion_adaptador_s": 2.143
+  },
+  {
+   "toma": "CALIENTE",
+   "n": 4,
+   "total_s": 2.13,
+   "pre_s": 1.88,
+   "post_s": 0.25,
+   "status": "OK",
+   "duracion_adaptador_s": 2.114
+  },
+  {
+   "toma": "CALIENTE",
+   "n": 5,
+   "total_s": 2.13,
+   "pre_s": 1.9,
+   "post_s": 0.23,
+   "status": "OK",
+   "duracion_adaptador_s": 2.115
+  },
+  {
+   "toma": "CALIENTE",
+   "n": 6,
+   "total_s": 2.14,
+   "pre_s": 1.91,
+   "post_s": 0.23,
+   "status": "OK",
+   "duracion_adaptador_s": 2.119
+  }
+ ],
+ "caliente_pre_mediana_s": 1.9,
+ "caliente_post_mediana_s": 0.24,
+ "caliente_total_mediana_s": 2.13
+}

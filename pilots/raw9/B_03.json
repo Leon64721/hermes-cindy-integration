@@ -1,0 +1,35 @@
+{
+ "cond": "B",
+ "tarea": 3,
+ "familia": "porcentajes",
+ "esperado": {
+  "T98A": "0.5",
+  "T89B": "0.84",
+  "T80C": "0.62",
+  "T43D": "0.8",
+  "T51E": "0.06"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 10.4,
+    "ttft_s": 0.61,
+    "tok_in": 200,
+    "tok_out": 198
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T98A\",\"resultado\":\"0.50\",\"justificacion\":\"50 % se convierte a 0.50 dividiendo entre 100.\"},{\"id\":\"T89B\",\"resultado\":\"0.84\",\"justificacion\":\"84 por ciento se convierte a 0.84 dividiendo entre 100.\"},{\"id\":\"T80C\",\"resultado\":\"0.62\",\"justificacion\":\"62 por ciento se convierte a 0.62 dividiendo entre 100.\"},{\"id\":\"T43D\",\"resultado\":\"0.80\",\"justificacion\":\"80 por ciento se convierte a 0.80 dividiendo entre 100.\"},{\"id\":\"T51E\",\"resultado\":\"0.06\",\"justificacion\":\"6 % se convierte a 0.06 dividiendo entre 100.\"}]}"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "cond": "B",
+ "tarea": 8,
+ "familia": "porcentajes",
+ "esperado": {
+  "T46A": "0.3",
+  "T84B": "0.36",
+  "T14C": "0.19",
+  "T30D": "0.07",
+  "T62E": "0.21"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 10.0,
+    "ttft_s": 0.63,
+    "tok_in": 199,
+    "tok_out": 191
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T46A\",\"resultado\":\"0.30\",\"justificacion\":\"30 por ciento equivale a 30/100 = 0.30\"},{\"id\":\"T84B\",\"resultado\":\"0.36\",\"justificacion\":\"36 % equivale a 36/100 = 0.36\"},{\"id\":\"T14C\",\"resultado\":\"0.19\",\"justificacion\":\"19 % equivale a 19/100 = 0.19\"},{\"id\":\"T30D\",\"resultado\":\"0.07\",\"justificacion\":\"7 por ciento equivale a 7/100 = 0.07\"},{\"id\":\"T62E\",\"resultado\":\"0.21\",\"justificacion\":\"21 % equivale a 21/100 = 0.21\"}]}"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+Eres revisor metodologico de textos de investigacion cuantitativa. Para cada fragmento con un problema, clasificalo en una de estas categorias: ERROR_CONFIRMADO (error comprobable con el propio texto), RIESGO_METODOLOGICO (practica que puede sesgar el resultado), SUPUESTO_SIN_DEMOSTRAR (se asume sin evidencia), INFO_INSUFICIENTE (falta informacion para evaluar). No reportes fragmentos metodologicamente correctos. El campo 'categoria' debe ser exactamente una de esas cuatro etiquetas.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+M1: Normalizamos los precios con la media y la desviación estándar de todo el período 2011-2024, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017.
+M2: Corregimos por 10 comparaciones con Bonferroni y reportamos el p-valor ajustado.
+M3: Los resultados no incluyen spread, comisiones ni swaps.
+M4: Reservamos 2017-2024 como holdout sin abrirlo hasta el final y fijamos los parámetros antes de mirarlo.
+M5: Probamos 3000 combinaciones de parámetros y reportamos la de mejor Sharpe (1.8) sin ninguna corrección.
+M6: El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.
+Responde SOLO con un objeto JSON con las claves: hallazgos

@@ -1,0 +1,56 @@
+{
+ "task_id": "CP2-06_0_5a8d3",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "S6",
+    "evidencia": "Si el coeficiente es de cero coma cero tres y el retorno de hoy es de dos por ciento, el retorno esperado de manana es de cero coma seis por ciento.",
+    "problema": "Cálculo aritmético incorrecto: 0.03 multiplicado por 2% da 0.06%, no 0.6%",
+    "categoria": "numerico",
+    "gravedad": "alta",
+    "correccion": "El retorno esperado debe ser de cero coma cero seis por ciento (0.06%)",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S7",
+    "evidencia": "un valor cercano a dos indica fuerte autocorrelacion.",
+    "problema": "Interpretación errónea del estadístico Durbin-Watson: un valor cercano a 2 indica ausencia de autocorrelación, no fuerte",
+    "categoria": "indicador",
+    "gravedad": "alta",
+    "correccion": "Un valor cercano a 2 implica NO autocorrelación; cerca de 0 es positiva y cerca de 4 negativa",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 243,
+  "malformed_lines": 0,
+  "session_id": "local-3a583bb9d7bfa7ebb617302bc6e35b0709dffedd637f06948a33736441b00b34",
+  "tokens": {
+   "input": 1526,
+   "output": 3931,
+   "total": 5457,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 190471,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 192.081,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

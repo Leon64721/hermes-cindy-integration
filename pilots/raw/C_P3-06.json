@@ -1,0 +1,89 @@
+{
+ "grupo": "C",
+ "caso": "P3-06",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 87.5,
+    "tokens": {
+     "input": 1521,
+     "output": 1772,
+     "total": 3293,
+     "cache_read": 966,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"M2\", \"evidencia\": \"Suponemos que el efecto se mantendrá igual cuando la volatilidad cambie de régimen.\", \"problema\": \"Afirmación asumida sin evidencia empírica; la linealidad del impacto entre regímenes no está verificada.\", \"categoria\": \"SUPUESTO_SIN_DEMOSTRAR\", \"gravedad\": \"alta\", \"correccion\": \"Presentar análisis comparativo por régimen o prueba de estabilidad estructural (test de cambio de régimen).\", \"confianza\": 0.95, \"requiere_fuente\": false}, {\"id_fragmento\": \"M3\", \"evidencia\": \"Normalizamos los precios con la media y la desviación estándar de todo el período 2013-2021.\", \"problema\": \"Fuga de datos: estadísticos de normalización incluyen información del conjunto de prueba.\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Calcular parámetros de normalización solo con datos de entrenamiento (hasta 2019).\", \"confianza\": 0.98, \"requiere_fuente\": false}, {\"id_fragmento\": \"M4\", \"evidencia\": \"De 200 símbolos analizados, mostramos solo los 3 con mejor desempeño.\", \"problema\": \"Sesgo de selección: no se reporta el rendimiento global ni la tasa de éxito de otros activos.\", \"categoria\": \"RIESGO_METODOLOGICO\", \"gravedad\": \"media\", \"correccion\": \"Incluir métricas agregadas sobre todos los símbolos y estadísticas de backtest completo.\", \"confianza\": 0.92, \"requiere_fuente\": false}, {\"id_fragmento\": \"M5\", \"evidencia\": \"Ajustamos los parámetros sobre 2019-2021, que es también nuestro período de evaluación final.\", \"problema\": \"Overfitting en datos de prueba: optimización de hiperparámetros contaminando el conjunto evaluador.\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Realizar ajuste de parámetros solo con validación cruzada temporal o holdout separado no usado para reportes finales.\", \"confianza\": 0.96, \"requiere_fuente\": false}, {\"id_fragmento\": \"M7\", \"evidencia\": \"Corregimos por 10 comparaciones con Bonferroni y reportamos el p-valor ajustado.\", \"problema\": \"Posible subcorrección si existieron pruebas adicionales no mencionadas (modelos anidados, selección de variables).\", \"categoria\": \"INFO_INSUFICIENTE\", \"gravedad\": \"media\", \"correccion\": \"Documentar todas las comparaciones efectivamente realizadas; considerar corrección FDR o permutación si hay dependencia.\", \"confianza\": 0.75, \"requiere_fuente\": true}, {\"id_fragmento\": \"M8\", \"evidencia\": \"Los resultados no incluyen spread, comisiones ni swaps.\", \"problema\": \"Rendimiento reportado ignora costos transaccionales reales, inflando métricas de rentabilidad.\", \"categoria\": \"RIESGO_METODOLOGICO\", \"gravedad\": \"alta\", \"correccion\": \"Incorporar estimaciones realistas de costos y reponer el backtest con fricción incluida.\", \"confianza\": 0.97, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M2",
+   "evidencia": "Suponemos que el efecto se mantendrá igual cuando la volatilidad cambie de régimen.",
+   "problema": "Afirmación asumida sin evidencia empírica; la linealidad del impacto entre regímenes no está verificada.",
+   "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+   "gravedad": "alta",
+   "correccion": "Presentar análisis comparativo por régimen o prueba de estabilidad estructural (test de cambio de régimen).",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M3",
+   "evidencia": "Normalizamos los precios con la media y la desviación estándar de todo el período 2013-2021.",
+   "problema": "Fuga de datos: estadísticos de normalización incluyen información del conjunto de prueba.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Calcular parámetros de normalización solo con datos de entrenamiento (hasta 2019).",
+   "confianza": 0.98,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M4",
+   "evidencia": "De 200 símbolos analizados, mostramos solo los 3 con mejor desempeño.",
+   "problema": "Sesgo de selección: no se reporta el rendimiento global ni la tasa de éxito de otros activos.",
+   "categoria": "RIESGO_METODOLOGICO",
+   "gravedad": "media",
+   "correccion": "Incluir métricas agregadas sobre todos los símbolos y estadísticas de backtest completo.",
+   "confianza": 0.92,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M5",
+   "evidencia": "Ajustamos los parámetros sobre 2019-2021, que es también nuestro período de evaluación final.",
+   "problema": "Overfitting en datos de prueba: optimización de hiperparámetros contaminando el conjunto evaluador.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Realizar ajuste de parámetros solo con validación cruzada temporal o holdout separado no usado para reportes finales.",
+   "confianza": 0.96,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M7",
+   "evidencia": "Corregimos por 10 comparaciones con Bonferroni y reportamos el p-valor ajustado.",
+   "problema": "Posible subcorrección si existieron pruebas adicionales no mencionadas (modelos anidados, selección de variables).",
+   "categoria": "INFO_INSUFICIENTE",
+   "gravedad": "media",
+   "correccion": "Documentar todas las comparaciones efectivamente realizadas; considerar corrección FDR o permutación si hay dependencia.",
+   "confianza": 0.75,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "M8",
+   "evidencia": "Los resultados no incluyen spread, comisiones ni swaps.",
+   "problema": "Rendimiento reportado ignora costos transaccionales reales, inflando métricas de rentabilidad.",
+   "categoria": "RIESGO_METODOLOGICO",
+   "gravedad": "alta",
+   "correccion": "Incorporar estimaciones realistas de costos y reponer el backtest con fricción incluida.",
+   "confianza": 0.97,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

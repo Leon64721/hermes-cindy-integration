@@ -1,0 +1,163 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:9b", "session_id": "", "timestamp": 1798384513913}
+{"type": "text", "text": "{\"", "timestamp": 1798384515407}
+{"type": "text", "text": "regist", "timestamp": 1798384515463}
+{"type": "text", "text": "ros", "timestamp": 1798384515514}
+{"type": "text", "text": "\":[{\"", "timestamp": 1798384515563}
+{"type": "text", "text": "id", "timestamp": 1798384515663}
+{"type": "text", "text": "\":\"", "timestamp": 1798384515663}
+{"type": "text", "text": "T", "timestamp": 1798384515713}
+{"type": "text", "text": "2", "timestamp": 1798384515762}
+{"type": "text", "text": "1", "timestamp": 1798384515812}
+{"type": "text", "text": "A", "timestamp": 1798384515863}
+{"type": "text", "text": "\",\"", "timestamp": 1798384515911}
+{"type": "text", "text": "resultado", "timestamp": 1798384515962}
+{"type": "text", "text": "\":\"", "timestamp": 1798384516013}
+{"type": "text", "text": "NULL", "timestamp": 1798384516061}
+{"type": "text", "text": "\",\"", "timestamp": 1798384516112}
+{"type": "text", "text": "just", "timestamp": 1798384516162}
+{"type": "text", "text": "ificacion", "timestamp": 1798384516212}
+{"type": "text", "text": "\":\"", "timestamp": 1798384516262}
+{"type": "text", "text": "Texto", "timestamp": 1798384516312}
+{"type": "text", "text": " '", "timestamp": 1798384516362}
+{"type": "text", "text": "no", "timestamp": 1798384516412}
+{"type": "text", "text": " informado", "timestamp": 1798384516461}
+{"type": "text", "text": "'", "timestamp": 1798384516513}
+{"type": "text", "text": " sin", "timestamp": 1798384516562}
+{"type": "text", "text": " porcentaje", "timestamp": 1798384516613}
+{"type": "text", "text": " num", "timestamp": 1798384516661}
+{"type": "text", "text": "érico", "timestamp": 1798384516712}
+{"type": "text", "text": ".\"", "timestamp": 1798384516762}
+{"type": "text", "text": "},{\"", "timestamp": 1798384516811}
+{"type": "text", "text": "id", "timestamp": 1798384516913}
+{"type": "text", "text": "\":\"", "timestamp": 1798384516913}
+{"type": "text", "text": "T", "timestamp": 1798384516960}
+{"type": "text", "text": "1", "timestamp": 1798384517011}
+{"type": "text", "text": "5", "timestamp": 1798384517062}
+{"type": "text", "text": "B", "timestamp": 1798384517112}
+{"type": "text", "text": "\",\"", "timestamp": 1798384517164}
+{"type": "text", "text": "resultado", "timestamp": 1798384517214}
+{"type": "text", "text": "\":\"", "timestamp": 1798384517262}
+{"type": "text", "text": "0", "timestamp": 1798384517314}
+{"type": "text", "text": ".", "timestamp": 1798384517362}
+{"type": "text", "text": "5", "timestamp": 1798384517412}
+{"type": "text", "text": "6", "timestamp": 1798384517462}
+{"type": "text", "text": "\",\"", "timestamp": 1798384517513}
+{"type": "text", "text": "just", "timestamp": 1798384517561}
+{"type": "text", "text": "ificacion", "timestamp": 1798384517611}
+{"type": "text", "text": "\":\"'", "timestamp": 1798384517661}
+{"type": "text", "text": "por", "timestamp": 1798384517711}
+{"type": "text", "text": " ciento", "timestamp": 1798384517762}
+{"type": "text", "text": "'", "timestamp": 1798384517813}
+{"type": "text", "text": " interpret", "timestamp": 1798384517863}
+{"type": "text", "text": "ado", "timestamp": 1798384517913}
+{"type": "text", "text": " como", "timestamp": 1798384517962}
+{"type": "text", "text": " fr", "timestamp": 1798384518012}
+{"type": "text", "text": "acción", "timestamp": 1798384518060}
+{"type": "text", "text": " decimal", "timestamp": 1798384518114}
+{"type": "text", "text": " directa", "timestamp": 1798384518163}
+{"type": "text", "text": " (", "timestamp": 1798384518212}
+{"type": "text", "text": "5", "timestamp": 1798384518261}
+{"type": "text", "text": "6", "timestamp": 1798384518313}
+{"type": "text", "text": "/", "timestamp": 1798384518360}
+{"type": "text", "text": "1", "timestamp": 1798384518411}
+{"type": "text", "text": "0", "timestamp": 1798384518461}
+{"type": "text", "text": "0", "timestamp": 1798384518512}
+{"type": "text", "text": ").", "timestamp": 1798384518561}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798384518613}
+{"type": "text", "text": "id", "timestamp": 1798384518712}
+{"type": "text", "text": "\":\"", "timestamp": 1798384518712}
+{"type": "text", "text": "T", "timestamp": 1798384518761}
+{"type": "text", "text": "5", "timestamp": 1798384518811}
+{"type": "text", "text": "7", "timestamp": 1798384518861}
+{"type": "text", "text": "C", "timestamp": 1798384518913}
+{"type": "text", "text": "\",\"", "timestamp": 1798384518961}
+{"type": "text", "text": "resultado", "timestamp": 1798384519011}
+{"type": "text", "text": "\":\"", "timestamp": 1798384519062}
+{"type": "text", "text": "0", "timestamp": 1798384519108}
+{"type": "text", "text": ".", "timestamp": 1798384519162}
+{"type": "text", "text": "2", "timestamp": 1798384519207}
+{"type": "text", "text": "5", "timestamp": 1798384519263}
+{"type": "text", "text": "\",\"", "timestamp": 1798384519317}
+{"type": "text", "text": "just", "timestamp": 1798384519364}
+{"type": "text", "text": "ificacion", "timestamp": 1798384519413}
+{"type": "text", "text": "\":\"'", "timestamp": 1798384519463}
+{"type": "text", "text": "por", "timestamp": 1798384519514}
+{"type": "text", "text": " ciento", "timestamp": 1798384519564}
+{"type": "text", "text": "'", "timestamp": 1798384519612}
+{"type": "text", "text": " interpret", "timestamp": 1798384519660}
+{"type": "text", "text": "ado", "timestamp": 1798384519712}
+{"type": "text", "text": " como", "timestamp": 1798384519762}
+{"type": "text", "text": " fr", "timestamp": 1798384519809}
+{"type": "text", "text": "acción", "timestamp": 1798384519862}
+{"type": "text", "text": " decimal", "timestamp": 1798384519912}
+{"type": "text", "text": " directa", "timestamp": 1798384519962}
+{"type": "text", "text": " (", "timestamp": 1798384520012}
+{"type": "text", "text": "2", "timestamp": 1798384520063}
+{"type": "text", "text": "5", "timestamp": 1798384520113}
+{"type": "text", "text": "/", "timestamp": 1798384520163}
+{"type": "text", "text": "1", "timestamp": 1798384520215}
+{"type": "text", "text": "0", "timestamp": 1798384520263}
+{"type": "text", "text": "0", "timestamp": 1798384520313}
+{"type": "text", "text": ").", "timestamp": 1798384520363}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798384520411}
+{"type": "text", "text": "id", "timestamp": 1798384520515}
+{"type": "text", "text": "\":\"", "timestamp": 1798384520515}
+{"type": "text", "text": "T", "timestamp": 1798384520562}
+{"type": "text", "text": "1", "timestamp": 1798384520612}
+{"type": "text", "text": "4", "timestamp": 1798384520661}
+{"type": "text", "text": "D", "timestamp": 1798384520763}
+{"type": "text", "text": "\",\"", "timestamp": 1798384520763}
+{"type": "text", "text": "resultado", "timestamp": 1798384520813}
+{"type": "text", "text": "\":\"", "timestamp": 1798384520862}
+{"type": "text", "text": "0", "timestamp": 1798384520914}
+{"type": "text", "text": ".", "timestamp": 1798384520962}
+{"type": "text", "text": "2", "timestamp": 1798384521012}
+{"type": "text", "text": "2", "timestamp": 1798384521061}
+{"type": "text", "text": "2", "timestamp": 1798384521111}
+{"type": "text", "text": "\",\"", "timestamp": 1798384521160}
+{"type": "text", "text": "just", "timestamp": 1798384521212}
+{"type": "text", "text": "ificacion", "timestamp": 1798384521260}
+{"type": "text", "text": "\":", "timestamp": 1798384521348}
+{"type": "text", "text": "\">", "timestamp": 1798384521399}
+{"type": "text", "text": "2", "timestamp": 1798384521449}
+{"type": "text", "text": "2", "timestamp": 1798384521496}
+{"type": "text", "text": ",", "timestamp": 1798384521547}
+{"type": "text", "text": "2", "timestamp": 1798384521598}
+{"type": "text", "text": "%'", "timestamp": 1798384521645}
+{"type": "text", "text": " convertido", "timestamp": 1798384521695}
+{"type": "text", "text": " a", "timestamp": 1798384521744}
+{"type": "text", "text": " 0", "timestamp": 1798384521844}
+{"type": "text", "text": ".", "timestamp": 1798384521894}
+{"type": "text", "text": "2", "timestamp": 1798384521945}
+{"type": "text", "text": "2", "timestamp": 1798384521993}
+{"type": "text", "text": "2", "timestamp": 1798384522044}
+{"type": "text", "text": ".\"", "timestamp": 1798384522092}
+{"type": "text", "text": "}", "timestamp": 1798384522144}
+{"type": "text", "text": ",{\"", "timestamp": 1798384522229}
+{"type": "text", "text": "id", "timestamp": 1798384522329}
+{"type": "text", "text": "\":\"", "timestamp": 1798384522330}
+{"type": "text", "text": "T", "timestamp": 1798384522379}
+{"type": "text", "text": "5", "timestamp": 1798384522428}
+{"type": "text", "text": "8", "timestamp": 1798384522476}
+{"type": "text", "text": "E", "timestamp": 1798384522576}
+{"type": "text", "text": "\",\"", "timestamp": 1798384522577}
+{"type": "text", "text": "resultado", "timestamp": 1798384522625}
+{"type": "text", "text": "\":\"", "timestamp": 1798384522677}
+{"type": "text", "text": "NULL", "timestamp": 1798384522724}
+{"type": "text", "text": "\",\"", "timestamp": 1798384522774}
+{"type": "text", "text": "just", "timestamp": 1798384522827}
+{"type": "text", "text": "ificacion", "timestamp": 1798384522876}
+{"type": "text", "text": "\":\"", "timestamp": 1798384522924}
+{"type": "text", "text": "Texto", "timestamp": 1798384522976}
+{"type": "text", "text": " '", "timestamp": 1798384523025}
+{"type": "text", "text": "no", "timestamp": 1798384523076}
+{"type": "text", "text": " informado", "timestamp": 1798384523127}
+{"type": "text", "text": "'", "timestamp": 1798384523177}
+{"type": "text", "text": " sin", "timestamp": 1798384523227}
+{"type": "text", "text": " porcentaje", "timestamp": 1798384523275}
+{"type": "text", "text": " num", "timestamp": 1798384523326}
+{"type": "text", "text": "érico", "timestamp": 1798384523376}
+{"type": "text", "text": ".\"", "timestamp": 1798384523423}
+{"type": "text", "text": "}", "timestamp": 1798384523476}
+{"type": "text", "text": "]}", "timestamp": 1798384523535}
+{"type": "result", "session_id": "local-82d26ad48c2929bf74407a8932502356a4c7272517b0d94ab60e3464bddebf59", "exit_code": 0, "text": "{\"registros\":[{\"id\":\"T21A\",\"resultado\":\"NULL\",\"justificacion\":\"Texto 'no informado' sin porcentaje numérico.\"},{\"id\":\"T15B\",\"resultado\":\"0.56\",\"justificacion\":\"'por ciento' interpretado como fracción decimal directa (56/100).\"},{\"id\":\"T57C\",\"resultado\":\"0.25\",\"justificacion\":\"'por ciento' interpretado como fracción decimal directa (25/100).\"},{\"id\":\"T14D\",\"resultado\":\"0.222\",\"justificacion\":\">22,2%' convertido a 0.222.\"},{\"id\":\"T58E\",\"resultado\":\"NULL\",\"justificacion\":\"Texto 'no informado' sin porcentaje numérico.\"}]}", "tokens": {"input": 1204, "output": 163, "total": 1367, "cache_read": 766, "cache_write": 0}, "duration_ms": 9758, "timestamp": 1798384523672}

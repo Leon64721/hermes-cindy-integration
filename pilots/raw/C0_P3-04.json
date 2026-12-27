@@ -1,0 +1,89 @@
+{
+ "grupo": "C0",
+ "caso": "P3-04",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 91.6,
+    "tokens": {
+     "input": 1460,
+     "output": 710,
+     "total": 2170,
+     "cache_read": 1015,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"M1\", \"evidencia\": \"783 operaciones entre 2013 y 2018\", \"problema\": \"No se especifica el tamaño muestral por año, la frecuencia de las operaciones ni si incluye todas las transacciones posibles del universo estudiado.\", \"categoria\": \"INFO_INSUFICIENTE\", \"gravedad\": \"media\", \"correccion\": \"Reportar cantidad total de días o meses disponibles y el porcentaje cubierto por la muestra.\", \"confianza\": 0.9, \"requiere_fuente\": false}, {\"id_fragmento\": \"M2\", \"evidencia\": \"reportamos la de mejor Sharpe (2.1) sin ninguna corrección\", \"problema\": \"Prueba de datos: selección del parámetro que maximiza el rendimiento en los datos históricos sin corrección por sobreajuste.\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Aplicar validación cruzada temporal o bootstrap, reportando también Sharpe de prueba y penalización por complejidad (info-crítico).\", \"confianza\": 0.95, \"requiere_fuente\": false}, {\"id_fragmento\": \"M3\", \"evidencia\": \"Ajustamos los parámetros sobre 2018-2022, que es también nuestro período de evaluación final.\", \"problema\": \"Sobreatuamiento temporal (look-ahead bias): el ajuste se hace en datos futuros usados para evaluar.\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Separar rigurosamente el periodo de entrenamiento y validación; ajustar solo en tiempo real o usar un modelo no ajustado a los resultados finales.\", \"confianza\": 0.9, \"requiere_fuente\": false}, {\"id_fragmento\": \"M4\", \"evidencia\": \"Corregimos por 12 comparaciones con Bonferroni\", \"problema\": \"Bonferroni suele ser demasiado conservador en contextos de múltiples tests de series temporales; no se especifica la naturaleza de las comparaciones (independencia o dependiente).\", \"categoria\": \"RIESGO_METODOLOGICO\", \"gravedad\": \"media\", \"correccion\": \"Especificar hipótesis cero, correlación entre pruebas y considerar métodos alternativos (FDR, BH) si las pruebas son dependientes.\", \"confianza\": 0.85, \"requiere_fuente\": false}, {\"id_fragmento\": \"M5\", \"evidencia\": \"El resultado es estadísticamente significativo\", \"problema\": \"La significancia estadística por sí sola no implica relevancia práctica; falta el tamaño del efecto y su intervalo de confianza.\", \"categoria\": \"INFO_INSUFICIENTE\", \"gravedad\": \"baja\", \"correccion\": \"Incluir magnitud del efecto (ej. delta de Sharpe) y su error estándar o IC del 95%.\", \"confianza\": 0.75, \"requiere_fuente\": false}, {\"id_fragmento\": \"M6\", \"evidencia\": \"por lo tanto el indicador causa los rallies\", \"problema\": \"Correlación/causalidad confusa: inferir causalidad solo a partir de co-movimiento temporal sin prueba exógena, control de variables o diseño natural.\", \"categoria\": \"ERROR_CONFIRMADO\", \"gravedad\": \"alta\", \"correccion\": \"Implementar pruebas causales (Granger, IV, DID) o experimentos naturales para validar el mecanismo propuesto.\", \"confianza\": 0.95, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M1",
+   "evidencia": "783 operaciones entre 2013 y 2018",
+   "problema": "No se especifica el tamaño muestral por año, la frecuencia de las operaciones ni si incluye todas las transacciones posibles del universo estudiado.",
+   "categoria": "INFO_INSUFICIENTE",
+   "gravedad": "media",
+   "correccion": "Reportar cantidad total de días o meses disponibles y el porcentaje cubierto por la muestra.",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M2",
+   "evidencia": "reportamos la de mejor Sharpe (2.1) sin ninguna corrección",
+   "problema": "Prueba de datos: selección del parámetro que maximiza el rendimiento en los datos históricos sin corrección por sobreajuste.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Aplicar validación cruzada temporal o bootstrap, reportando también Sharpe de prueba y penalización por complejidad (info-crítico).",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M3",
+   "evidencia": "Ajustamos los parámetros sobre 2018-2022, que es también nuestro período de evaluación final.",
+   "problema": "Sobreatuamiento temporal (look-ahead bias): el ajuste se hace en datos futuros usados para evaluar.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Separar rigurosamente el periodo de entrenamiento y validación; ajustar solo en tiempo real o usar un modelo no ajustado a los resultados finales.",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M4",
+   "evidencia": "Corregimos por 12 comparaciones con Bonferroni",
+   "problema": "Bonferroni suele ser demasiado conservador en contextos de múltiples tests de series temporales; no se especifica la naturaleza de las comparaciones (independencia o dependiente).",
+   "categoria": "RIESGO_METODOLOGICO",
+   "gravedad": "media",
+   "correccion": "Especificar hipótesis cero, correlación entre pruebas y considerar métodos alternativos (FDR, BH) si las pruebas son dependientes.",
+   "confianza": 0.85,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M5",
+   "evidencia": "El resultado es estadísticamente significativo",
+   "problema": "La significancia estadística por sí sola no implica relevancia práctica; falta el tamaño del efecto y su intervalo de confianza.",
+   "categoria": "INFO_INSUFICIENTE",
+   "gravedad": "baja",
+   "correccion": "Incluir magnitud del efecto (ej. delta de Sharpe) y su error estándar o IC del 95%.",
+   "confianza": 0.75,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M6",
+   "evidencia": "por lo tanto el indicador causa los rallies",
+   "problema": "Correlación/causalidad confusa: inferir causalidad solo a partir de co-movimiento temporal sin prueba exógena, control de variables o diseño natural.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Implementar pruebas causales (Granger, IV, DID) o experimentos naturales para validar el mecanismo propuesto.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

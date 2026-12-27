@@ -1,0 +1,56 @@
+Eres revisor de codigo Python de un laboratorio de estadistica y trading. NO ejecutes nada. Revisa cada funcion y detecta errores funcionales: indices, desplazamientos temporales (look-ahead), comparaciones, valores predeterminados, inicializacion, unidades, redondeo, estadistica, interpretacion de resultados de una API, casos vacios y errores silenciosos. Usa como id_fragmento el NOMBRE de la funcion con el problema. Reporta SOLO funciones cuyo comportamiento VIOLA su especificacion; las sugerencias opcionales de robustez, estilo o rendimiento NO son defectos y no deben reportarse.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+ESPECIFICACION:
+varianza_muestral(x): varianza muestral (divisor n-1). Menos de 2 valores -> ValueError.
+desviacion_anualizada(ret_diarios, dias=252): desviacion tipica muestral (n-1) de los retornos diarios multiplicada por la raiz cuadrada de dias. Menos de 2 valores -> 0.0.
+percentil(valores, p): percentil p (0 a 100) por el metodo del rango mas cercano: ordenar, k = max(1, ceil(p/100 * n)), devolver el elemento k-esimo (base 1). Lista vacia o p fuera de [0,100] -> ValueError.
+z_scores(x): lista de (xi - media)/desviacion muestral. Si la desviacion es 0 o hay menos de 2 valores, devuelve una lista de ceros del mismo largo. Lista vacia -> [].
+intervalo_confianza_media(x, z=1.96): devuelve (inferior, superior) = media -/+ z * s / raiz(n), con s desviacion muestral. Menos de 2 valores -> ValueError.
+
+CODIGO:
+import math
+import statistics
+
+
+def varianza_muestral(x):
+    if len(x) < 2:
+        raise ValueError("se necesitan al menos 2 valores")
+    m = sum(x) / len(x)
+    return sum((v - m) ** 2 for v in x) / len(x)
+
+
+def desviacion_anualizada(ret_diarios, dias=252):
+    if len(ret_diarios) < 2:
+        return 0.0
+    return statistics.stdev(ret_diarios) * math.sqrt(dias)
+
+
+def percentil(valores, p):
+    if not valores:
+        raise ValueError("lista vacia")
+    if p < 0 or p > 100:
+        raise ValueError("p fuera de rango")
+    ordenados = sorted(valores)
+    k = max(1, math.ceil(p / 100 * len(ordenados)))
+    return ordenados[k - 1]
+
+
+def z_scores(x):
+    if len(x) < 2:
+        return [0.0] * len(x)
+    media = statistics.mean(x)
+    desv = statistics.stdev(x) or 1.0
+    return [(v - media) / desv for v in x]
+
+
+def intervalo_confianza_media(x, z=1.96):
+    if len(x) < 2:
+        raise ValueError("se necesitan al menos 2 valores")
+    media = sum(x) / len(x)
+    s = statistics.stdev(x)
+    error = z * s / len(x)
+    return media - error, media + error
+
+Responde SOLO con un objeto JSON con las claves: hallazgos

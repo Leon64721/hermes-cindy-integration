@@ -1,0 +1,45 @@
+{
+ "grupo": "B",
+ "caso": "P2-03",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 13.8,
+    "carga_s": 0.0,
+    "prefill_s": 0.98,
+    "gen_s": 12.8,
+    "tok_in": 474,
+    "tok_out": 282,
+    "tok_s_gen": 22.0
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"S2\",\"evidencia\":\"El backtest va de 2024 a 2014, es decir 10 años de datos.\",\"problema\":\"Rango temporal inválido: el año final (2024) es posterior al inicial (2014), lo que contradice la lógica cronológica de un backtest y la afirmación de '10 años'.\",\"categoria\":\"temporal\",\"gravedad\":\"alta\",\"correccion\":\"El backtest va de 2014 a 2024, es decir 10 años de datos.\",\"confianza\":0.95,\"requiere_fuente\":true},{\"id_fragmento\":\"S7\",\"evidencia\":\"Recordemos que el RSI resta dos medias móviles exponenciales.\",\"problema\":\"Definición técnica incorrecta: el Índice de Fuerza Relativa (RSI) se calcula como la relación entre ganancias y pérdidas promedio, no como la resta de dos medias móviles exponenciales (que describe un MACD).\",\"categoria\":\"termino\",\"gravedad\":\"alta\",\"correccion\":\"Recordemos que el RSI mide la velocidad y magnitud de los cambios en el precio mediante una media de ganancias y pérdidas.\",\"confianza\":0.98,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S2",
+   "evidencia": "El backtest va de 2024 a 2014, es decir 10 años de datos.",
+   "problema": "Rango temporal inválido: el año final (2024) es posterior al inicial (2014), lo que contradice la lógica cronológica de un backtest y la afirmación de '10 años'.",
+   "categoria": "temporal",
+   "gravedad": "alta",
+   "correccion": "El backtest va de 2014 a 2024, es decir 10 años de datos.",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "S7",
+   "evidencia": "Recordemos que el RSI resta dos medias móviles exponenciales.",
+   "problema": "Definición técnica incorrecta: el Índice de Fuerza Relativa (RSI) se calcula como la relación entre ganancias y pérdidas promedio, no como la resta de dos medias móviles exponenciales (que describe un MACD).",
+   "categoria": "termino",
+   "gravedad": "alta",
+   "correccion": "Recordemos que el RSI mide la velocidad y magnitud de los cambios en el precio mediante una media de ganancias y pérdidas.",
+   "confianza": 0.98,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

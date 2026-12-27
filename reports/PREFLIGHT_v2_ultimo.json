@@ -1,0 +1,138 @@
+{
+ "fecha": "2026-12-27T14:11:55",
+ "secciones": {
+  "INFERENCE": "WARN",
+  "DEPENDENCIES": "WARN",
+  "DELEGATION": "WARN",
+  "NETWORK": "WARN",
+  "RESOURCES": "PASS"
+ },
+ "estado_global": "WARN",
+ "detalle": {
+  "INFERENCE": [
+   {
+    "comprobacion": "privilegios",
+    "estado": "PASS",
+    "detalle": "sin administrador"
+   },
+   {
+    "comprobacion": "ejecutable_hermes",
+    "estado": "PASS",
+    "detalle": "C:\\Users\\LEON6\\AppData\\Local\\hermes\\bin\\hermes.exe"
+   },
+   {
+    "comprobacion": "modelo_disponible",
+    "estado": "PASS",
+    "detalle": "qwen3.5:9b digest coincide"
+   },
+   {
+    "comprobacion": "sin_proveedores_externos_en_config",
+    "estado": "PASS",
+    "detalle": "config.yaml del perfil sin referencias externas ni fallback"
+   },
+   {
+    "comprobacion": "variables_de_proveedores_que_llegan_a_Hermes",
+    "estado": "PASS",
+    "detalle": "ninguna"
+   },
+   {
+    "comprobacion": "proxy_contador",
+    "estado": "WARN",
+    "detalle": "no hay proxy activo (normal fuera de un experimento multiagente); el piloto exige proxy activo con presupuesto sin agotar"
+   }
+  ],
+  "DEPENDENCIES": [
+   {
+    "comprobacion": "HERMES_HOME_autorizado",
+    "estado": "PASS",
+    "detalle": "E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\hermes_home_test (entorno conocido)"
+   },
+   {
+    "comprobacion": "entorno_python_propio_existe",
+    "estado": "PASS",
+    "detalle": "installs/fcb60678b13d544d/environments presente"
+   },
+   {
+    "comprobacion": "sin_sincronizacion_pendiente",
+    "estado": "PASS",
+    "detalle": "facts.json presente (generacion de dependencias registrada); marcador de completado pendiente ausente. NO se puede comprobar a futuro si una actualizacion del checkout exigira sincronizar"
+   },
+   {
+    "comprobacion": "security.allow_lazy_installs",
+    "estado": "WARN",
+    "detalle": "no fijado en config (defecto True): el lanzador debe fijar HERMES_DISABLE_LAZY_INSTALLS=1 en el entorno del proceso"
+   },
+   {
+    "comprobacion": "HERMES_DISABLE_LAZY_INSTALLS_en_entorno_del_adaptador",
+    "estado": "PASS",
+    "detalle": "fijado en build_env()"
+   },
+   {
+    "comprobacion": "plugins_y_catalogos",
+    "estado": "WARN",
+    "detalle": "actualizacion automatica de plugins NO desactivada en este perfil (se desactiva solo durante experimentos multiagente)"
+   },
+   {
+    "comprobacion": "entorno_hma07_aislado",
+    "estado": "INFO",
+    "detalle": "sandbox\\hermes_home_hma07 conservado como evidencia; NO usar"
+   }
+  ],
+  "DELEGATION": [
+   {
+    "comprobacion": "herramientas_del_perfil_LITE",
+    "estado": "PASS",
+    "detalle": "toolsets permitidos por el adaptador ['file']: 'delegation' NO esta en el mapa (perfil LITE no delega)"
+   },
+   {
+    "comprobacion": "bloque_delegation_en_config",
+    "estado": "INFO",
+    "detalle": "ausente en el perfil (se anade temporalmente durante el experimento y se restaura)"
+   },
+   {
+    "comprobacion": "herramientas_padre_e_hijos_efectivas",
+    "estado": "WARN",
+    "detalle": "solo verificables EN EJECUCION (regresion hma_regresion_hermes.py: padre [delegate_task], hijos []); este preflight no lanza Hermes"
+   }
+  ],
+  "NETWORK": [
+   {
+    "comprobacion": "aislamiento_de_red_del_SO",
+    "estado": "WARN",
+    "detalle": "SIN aislamiento de red del sistema operativo (cortafuegos requiere administrador). La ausencia de conexiones externas NO esta garantizada: solo mitigada (variable de bloqueo de instalaciones, proxies muertos, config) y observada (netstat + cache DNS)"
+   },
+   {
+    "comprobacion": "endpoint_de_inferencia",
+    "estado": "PASS",
+    "detalle": "127.0.0.1 (loopback); el proxy NO es aislamiento de red"
+   }
+  ],
+  "RESOURCES": [
+   {
+    "comprobacion": "ram_disponible",
+    "estado": "PASS",
+    "detalle": "16.9 GiB"
+   },
+   {
+    "comprobacion": "guardian_memoria",
+    "estado": "PASS",
+    "detalle": "clasificacion NORMAL; modulo importable (el guardian de ejecucion lo lanza el runner)"
+   },
+   {
+    "comprobacion": "directorio_autorizado",
+    "estado": "PASS",
+    "detalle": "E:\\PROYECTOS\\_AI_INFRASTRUCTURE\\HERMES\\sandbox\\workspace_synth"
+   },
+   {
+    "comprobacion": "modelos_cargados",
+    "estado": "PASS",
+    "detalle": "ninguno"
+   },
+   {
+    "comprobacion": "hermes_exe_y_gateways_residuales",
+    "estado": "PASS",
+    "detalle": "ninguno"
+   }
+  ]
+ }
+}

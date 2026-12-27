@@ -1,0 +1,61 @@
+{
+ "task_id": "B09D2_0_5bb3",
+ "status": "OK",
+ "findings": {
+  "registros": [
+   {
+    "id": "T12A",
+    "resultado": "2024-08-26",
+    "justificacion": "Fecha válida DD/MM/AAAA convertida a ISO."
+   },
+   {
+    "id": "T52B",
+    "resultado": "INVALIDA",
+    "justificacion": "31 de febrero no existe en el calendario (aún es año bisesto 2024, pero la fecha supera los días del mes)."
+   },
+   {
+    "id": "T31C",
+    "resultado": "2026-03-26",
+    "justificacion": "Fecha válida DD/MM/AAAA convertida a ISO."
+   },
+   {
+    "id": "T64D",
+    "resultado": "2024-11-28",
+    "justificacion": "Fecha válida DD/MM/AAAA convertida a ISO."
+   },
+   {
+    "id": "T68E",
+    "resultado": "2025-02-15",
+    "justificacion": "Fecha válida DD/MM/AAAA convertida a ISO."
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 193,
+  "malformed_lines": 0,
+  "session_id": "local-d0c647a57bfe761b75da9ac6f15bac00ea07ad8c73c976c3567402fc216f762e",
+  "tokens": {
+   "input": 1226,
+   "output": 193,
+   "total": 1419,
+   "cache_read": 762,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 11464,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 13.252,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

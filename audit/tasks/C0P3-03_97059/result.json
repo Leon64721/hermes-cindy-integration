@@ -1,0 +1,66 @@
+{
+ "task_id": "C0P3-03_97059",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "M1",
+    "evidencia": "2017-2022 como holdout sin abrirlo hasta el final y fijamos los parámetros antes de mirarlo",
+    "problema": "No se especifica la fuente o base de datos de donde se obtuvieron estos datos, lo que impide verificar su procedencia.",
+    "categoria": "INFO_INSUFICIENTE",
+    "gravedad": "media",
+    "correccion": "Añadir referencia a la fuente original de los datos (por ejemplo, 'Datos extraídos del repositorio X').",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "M2",
+    "evidencia": "semilla 8203 y la versión del código registrada",
+    "problema": "Falta especificar qué métricas se reportaron para las 455 operaciones, lo que dificulta evaluar si el resultado es robusto a cambios en la configuración.",
+    "categoria": "INFO_INSUFICIENTE",
+    "gravedad": "media",
+    "correccion": "Detallar las métricas específicas (por ejemplo, 'precisión del modelo', 'tiempo de ejecución') reportadas para cada operación.",
+    "confianza": 0.92,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "Aplicamos costes de 1 puntos por lado y reportamos el resultado con y sin costes",
+    "problema": "El término 'puntos' es ambiguo; no se aclara si se refiere a una moneda específica, un sistema de puntos o unidades abstractas.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Aclarar la unidad de medida (por ejemplo, '1 punto = $0.05' o definir el sistema de puntos utilizado).",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 383,
+  "malformed_lines": 0,
+  "session_id": "local-cc902f765d8264ca186336edb4fcdbb7fa0393599378d2b28597e8e3faebb55d",
+  "tokens": {
+   "input": 1391,
+   "output": 385,
+   "total": 1776,
+   "cache_read": 1015,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 49373,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 50.888,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

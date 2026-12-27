@@ -1,0 +1,14 @@
+Eres revisor de transcripciones de videos tecnicos de trading cuantitativo (el texto proviene de subtitulos automaticos). Revisa cada fragmento y detecta errores numericos, porcentajes incorrectos, nombres tecnicos mal transcritos, confusion entre indicadores, negaciones omitidas o invertidas, referencias temporales contradictorias, parametros que cambian respecto a lo dicho antes y datos ambiguos. Categorias permitidas: numerico, porcentaje, termino, indicador, negacion, temporal, parametro, ambiguo.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+S1: Vamos a montar una simulacion de Monte Carlo remuestreando el orden de los trades de un backtest de tres anos, entre dos mil veintidos y dos mil veinticinco.
+S2: Tenemos doscientos trades con una ganancia media de cuarenta dolares y una perdida media de treinta, con un acierto del cincuenta y cinco por ciento.
+S3: Eso nos da una esperanza matematica de quince dolares por operacion.
+S4: Barajamos el orden mil veces y calculamos el drawdown maximo en cada barajado.
+S5: Importante: el orden de los trades afecta a la ganancia total final, y por eso el drawdown cambia entre barajados.
+S6: Tomamos el percentil noventa y cinco de los drawdowns simulados como estimacion conservadora.
+S7: Como el backtest cubre solo dos anos, de dos mil veintidos a dos mil veinticinco, doscientos trades es una muestra razonable.
+S8: Tambien miramos la curtosis de la distribucion de retornos, que mide su asimetria.
+S9: Si el percentil noventa y cinco del drawdown supera nuestro limite de riesgo, reducimos el tamano de posicion.
+Responde SOLO con un objeto JSON con las claves: hallazgos

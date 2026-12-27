@@ -1,0 +1,35 @@
+{
+ "task_id": "CP3-02_0_756f8",
+ "status": "OK",
+ "findings": {
+  "hallazgos": []
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 8,
+  "malformed_lines": 0,
+  "session_id": "local-34037644aa71d20d633d229f1ecb67879d00388c695f4290c1905cb7e9422b4a",
+  "tokens": {
+   "input": 1538,
+   "output": 8717,
+   "total": 10255,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 425104,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 426.754,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

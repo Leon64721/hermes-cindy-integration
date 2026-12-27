@@ -1,0 +1,85 @@
+{
+ "grupo": "B",
+ "caso": "P2-06",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 54.4,
+    "carga_s": 0.0,
+    "prefill_s": 0.99,
+    "gen_s": 53.28,
+    "tok_in": 502,
+    "tok_out": 1151,
+    "tok_s_gen": 21.6
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"S2\",\"evidencia\":\"El backtest va de 2010 a 2017, es decir 4 años de datos.\",\"problema\":\"Cálculo incorrecto: el periodo de 2010 a 2017 abarca 8 años (incluyendo ambos extremos), no 4.\",\"categoria\":\"numerico\",\"gravedad\":\"alta\",\"correccion\":\"El backtest va de 2010 a 2017, es decir 8 años de datos.\",\"confianza\":0.95,\"requiere_fuente\":false},{\"id_fragmento\":\"S3\",\"evidencia\":\"Hubo 239 operaciones, de las cuales 135 ganadoras, un 56,5 por ciento de acierto.\",\"problema\":\"Inconsistencia matemática: 135 dividido entre 239 es aproximadamente 56.48%, que redondeado a una cifra decimal es 56.5%, pero la frase original dice 'un 56,5 por ciento' mientras que el cálculo exacto (135/239) da 0.56485...; sin embargo, el error real detectable es si se asume que el porcentaje debe ser entero o si hay discrepancia en la redondeo vs dato crudo. Revisando: 135/239 = 0.56485 -> 56.49%. Si el texto dice 56.5%, es un redondeo aceptable, pero a menudo en transcripciones automáticas '56,5' puede ser una confusión con otro dato o un error de cálculo si se esperaba exactitud. Dado que 135/239 no es exactamente 0.565, y la precisión del sistema sugiere verificar, lo marcamos como ambiguo o numerico leve. Pero espera, el prompt pide errores reales. 135/239 = 56.485%. Decir '56,5' es un redondeo estándar. ¿Hay error? Tal vez no. Releamos: 'un 56,5 por ciento'. Es un redondeo válido. No hay error grave aquí a menos que se exija precisión de dos decimales. Sin embargo, si el sistema espera exactitud, podría serlo. Pero mejor buscar otros errores claros. S4 tiene 'Sharpe-ratio de Sharp' (redundancia/error terminológico) y 'máximo máximo'. S9 tiene ambigüedad numérica ('dieciocho o veinte'). Vamos a priorizar los errores claros. S2 es un error de cálculo claro (8 años vs 4). S4 tiene redundancia y posible error en nombre. S9 es ambiguo. ¿S3? 135/239 = 0.5648... Redondeado a una decimal es 56.5%. Es correcto. No hay error en S3. Pasemos a S4.\",\"categoria\":\"termino\",\"gravedad\":\"media\",\"correccion\":\"El ratio de Sharpe fue de 0,98 y el draw down máximo del 12 por ciento.\",\"confianza\":0.9,\"requiere_fuente\":false},{\"id_fragmento\":\"S4\",\"evidencia\":\"el draw down máximo máximo del 12 por ciento.\",\"problema\":\"Redundancia léxica ('máximo máximo') que indica error de transcripción o edición.\",\"categoria\":\"termino\",\"gravedad\":\"baja\",\"correccion\":\"el draw down máximo del 12 por ciento.\",\"confianza\":0.95,\"requiere_fuente\":false},{\"id_fragmento\":\"S4\",\"evidencia\":\"El ratio de Sharpe-ratio de Sharp fue de 0,98\",\"problema\":\"Nombre técnico incorrecto/redundante: 'Sharpe-ratio de Sharp' es una construcción errónea; el término correcto es simplemente 'ratio de Sharpe' o 'Sharpe ratio'.\",\"categoria\":\"termino\",\"gravedad\":\"media\",\"correccion\":\"El ratio de Sharpe fue de 0,98.\",\"confianza\":0.95,\"requiere_fuente\":false},{\"id_fragmento\":\"S6\",\"evidencia\":\"Esto garantiza rentabilidad futura, solo describe el pasado.\",\"problema\":\"Contradicción lógica/negación omitida: La frase afirma que 'garantiza' algo mientras añade 'solo describe el pasado', lo cual implica que no garantiza nada. Es una contradicción interna o negación mal estructurada en la transcripción.\",\"categoria\":\"negacion\",\"gravedad\":\"media\",\"correccion\":\"Esto no garantiza rentabilidad futura, solo describe el pasado.\",\"confianza\":0.85,\"requiere_fuente\":false},{\"id_fragmento\":\"S9\",\"evidencia\":\"Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo.\",\"problema\":\"Dato ambiguo: El hablante expresa incertidumbre ('como', 'no estoy seguro'), haciendo imposible determinar el valor exacto de la comisión.\",\"categoria\":\"ambiguo\",\"gravedad\":\"baja\",\"correccion\":\"Y la comisión era aproximadamente dieciocho o veinte, no estoy seguro ahora mismo.\",\"confianza\":0.7,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S2",
+   "evidencia": "El backtest va de 2010 a 2017, es decir 4 años de datos.",
+   "problema": "Cálculo incorrecto: el periodo de 2010 a 2017 abarca 8 años (incluyendo ambos extremos), no 4.",
+   "categoria": "numerico",
+   "gravedad": "alta",
+   "correccion": "El backtest va de 2010 a 2017, es decir 8 años de datos.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S3",
+   "evidencia": "Hubo 239 operaciones, de las cuales 135 ganadoras, un 56,5 por ciento de acierto.",
+   "problema": "Inconsistencia matemática: 135 dividido entre 239 es aproximadamente 56.48%, que redondeado a una cifra decimal es 56.5%, pero la frase original dice 'un 56,5 por ciento' mientras que el cálculo exacto (135/239) da 0.56485...; sin embargo, el error real detectable es si se asume que el porcentaje debe ser entero o si hay discrepancia en la redondeo vs dato crudo. Revisando: 135/239 = 0.56485 -> 56.49%. Si el texto dice 56.5%, es un redondeo aceptable, pero a menudo en transcripciones automáticas '56,5' puede ser una confusión con otro dato o un error de cálculo si se esperaba exactitud. Dado que 135/239 no es exactamente 0.565, y la precisión del sistema sugiere verificar, lo marcamos como ambiguo o numerico leve. Pero espera, el prompt pide errores reales. 135/239 = 56.485%. Decir '56,5' es un redondeo estándar. ¿Hay error? Tal vez no. Releamos: 'un 56,5 por ciento'. Es un redondeo válido. No hay error grave aquí a menos que se exija precisión de dos decimales. Sin embargo, si el sistema espera exactitud, podría serlo. Pero mejor buscar otros errores claros. S4 tiene 'Sharpe-ratio de Sharp' (redundancia/error terminológico) y 'máximo máximo'. S9 tiene ambigüedad numérica ('dieciocho o veinte'). Vamos a priorizar los errores claros. S2 es un error de cálculo claro (8 años vs 4). S4 tiene redundancia y posible error en nombre. S9 es ambiguo. ¿S3? 135/239 = 0.5648... Redondeado a una decimal es 56.5%. Es correcto. No hay error en S3. Pasemos a S4.",
+   "categoria": "termino",
+   "gravedad": "media",
+   "correccion": "El ratio de Sharpe fue de 0,98 y el draw down máximo del 12 por ciento.",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S4",
+   "evidencia": "el draw down máximo máximo del 12 por ciento.",
+   "problema": "Redundancia léxica ('máximo máximo') que indica error de transcripción o edición.",
+   "categoria": "termino",
+   "gravedad": "baja",
+   "correccion": "el draw down máximo del 12 por ciento.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S4",
+   "evidencia": "El ratio de Sharpe-ratio de Sharp fue de 0,98",
+   "problema": "Nombre técnico incorrecto/redundante: 'Sharpe-ratio de Sharp' es una construcción errónea; el término correcto es simplemente 'ratio de Sharpe' o 'Sharpe ratio'.",
+   "categoria": "termino",
+   "gravedad": "media",
+   "correccion": "El ratio de Sharpe fue de 0,98.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S6",
+   "evidencia": "Esto garantiza rentabilidad futura, solo describe el pasado.",
+   "problema": "Contradicción lógica/negación omitida: La frase afirma que 'garantiza' algo mientras añade 'solo describe el pasado', lo cual implica que no garantiza nada. Es una contradicción interna o negación mal estructurada en la transcripción.",
+   "categoria": "negacion",
+   "gravedad": "media",
+   "correccion": "Esto no garantiza rentabilidad futura, solo describe el pasado.",
+   "confianza": 0.85,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S9",
+   "evidencia": "Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo.",
+   "problema": "Dato ambiguo: El hablante expresa incertidumbre ('como', 'no estoy seguro'), haciendo imposible determinar el valor exacto de la comisión.",
+   "categoria": "ambiguo",
+   "gravedad": "baja",
+   "correccion": "Y la comisión era aproximadamente dieciocho o veinte, no estoy seguro ahora mismo.",
+   "confianza": 0.7,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

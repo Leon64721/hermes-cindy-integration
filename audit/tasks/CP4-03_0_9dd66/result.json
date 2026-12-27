@@ -1,0 +1,66 @@
+{
+ "task_id": "CP4-03_0_9dd66",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "desv_muestral",
+    "evidencia": "m = sum(xs) / len(xs)",
+    "problema": "Division por cero si xs está vacío (len(xs)=0). Si len(xs)==1, el denominador en la desviación será 0",
+    "categoria": "funcional",
+    "gravedad": "alta",
+    "corrección": "Validar que len(xs) > 1 antes de calcular; lanzar ValueError si no",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "registrar_operacion",
+    "evidencia": "historial.append(op)",
+    "problema": "Modifica en lugar de crear un nuevo objeto si historial no es None, causando efectos secundarios",
+    "categoria": "funcional",
+    "gravedad": "media",
+    "corrección": "Copiar la lista original antes de modificar (e.g., list(historial))",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "pips_a_precio",
+    "evidencia": "simbolo.endswith('JPY')",
+    "problema": "Assume que símbolo es un string; fallará si recibe None o tipos no compatibles",
+    "categoria": "lógica",
+    "gravedad": "media",
+    "corrección": "Agregar tipo() == str o isinstance(simbolo, str) antes de usar endswith()",
+    "confianza": 0.8,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 294,
+  "malformed_lines": 0,
+  "session_id": "local-5983f1ef020760d7363d259409cc61047b6e1cc442a9d6096b358315d4ab342a",
+  "tokens": {
+   "input": 1522,
+   "output": 3255,
+   "total": 4777,
+   "cache_read": 966,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 156443,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 158.049,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

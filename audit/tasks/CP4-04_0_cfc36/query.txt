@@ -1,0 +1,28 @@
+Eres revisor de codigo Python de un laboratorio de estadistica y trading. NO ejecutes nada. Revisa cada funcion y detecta errores funcionales: indices, desplazamientos temporales (look-ahead), comparaciones, valores predeterminados, inicializacion, unidades, redondeo, estadistica, interpretacion de resultados de una API, casos vacios y errores silenciosos. Usa como id_fragmento el NOMBRE de la funcion con el problema. Reporta solo funciones con error real.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+TIPO_DEFECTO, TIPO_COMPLETO, TIPO_LIMITADO = 1, 2, 3
+def consultar_token(clase, pid):
+    # clase 'tipo' devuelve TIPO_*; clase 'elevado' devuelve 0 o 1
+    return _API[clase][pid]
+def esta_elevado(pid):
+    return bool(consultar_token('tipo', pid))
+
+def acotar(x, lo, hi):
+    return max(lo, min(x, hi))
+
+def senal_compra(precios, t):
+    # decide con la informacion disponible hasta t
+    if t >= 1:
+        return 1 if precios[t] > precios[t - 1] else 0
+    return 0
+
+def desv_muestral(xs):
+    m = sum(xs) / len(xs)
+    return (sum((x - m) ** 2 for x in xs) / len(xs)) ** 0.5
+
+def tasa_acierto(ganadoras, total):
+    return ganadoras / total * 100
+
+Responde SOLO con un objeto JSON con las claves: hallazgos

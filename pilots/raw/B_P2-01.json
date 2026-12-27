@@ -1,0 +1,55 @@
+{
+ "grupo": "B",
+ "caso": "P2-01",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 31.0,
+    "carga_s": 11.72,
+    "prefill_s": 2.24,
+    "gen_s": 17.07,
+    "tok_in": 494,
+    "tok_out": 360,
+    "tok_s_gen": 21.1
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"S4\",\"evidencia\":\"El ratio de Charpe fue de 1,12 y el drowdown máximo del 20 por ciento.\",\"problema\":\"Error ortográfico en 'Charpe' (debe ser Sharpe) y error ortográfico en 'drowdown' (debe ser drawdown).\",\"categoria\":\"termino\",\"gravedad\":\"media\",\"correccion\":\"El ratio de Sharpe fue de 1,12 y el drawdown máximo del 20 por ciento.\",\"confianza\":0.95,\"requiere_fuente\":false},{\"id_fragmento\":\"S7\",\"evidencia\":\"Recordemos que el RSI resta dos medias móviles exponenciales.\",\"problema\":\"Definición técnica incorrecta: el RSI (Índice de Fuerza Relativa) se calcula como la relación entre ganancias y pérdidas, no como la resta de medias móviles exponenciales (que define a una MACD).\",\"categoria\":\"indicador\",\"gravedad\":\"alta\",\"correccion\":\"Recordemos que el RSI compara las ganancias y las pérdidas relativas.\",\"confianza\":0.98,\"requiere_fuente\":false},{\"id_fragmento\":\"S9\",\"evidencia\":\"Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo.\",\"problema\":\"Datos ambiguos por falta de unidad (¿dólares? porcentaje?) y expresión vaga ('como', 'no estoy seguro').\",\"categoria\":\"ambiguo\",\"gravedad\":\"media\",\"correccion\":\"Se requiere especificar la moneda y eliminar la incertidumbre para validar el dato.\",\"confianza\":0.85,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S4",
+   "evidencia": "El ratio de Charpe fue de 1,12 y el drowdown máximo del 20 por ciento.",
+   "problema": "Error ortográfico en 'Charpe' (debe ser Sharpe) y error ortográfico en 'drowdown' (debe ser drawdown).",
+   "categoria": "termino",
+   "gravedad": "media",
+   "correccion": "El ratio de Sharpe fue de 1,12 y el drawdown máximo del 20 por ciento.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S7",
+   "evidencia": "Recordemos que el RSI resta dos medias móviles exponenciales.",
+   "problema": "Definición técnica incorrecta: el RSI (Índice de Fuerza Relativa) se calcula como la relación entre ganancias y pérdidas, no como la resta de medias móviles exponenciales (que define a una MACD).",
+   "categoria": "indicador",
+   "gravedad": "alta",
+   "correccion": "Recordemos que el RSI compara las ganancias y las pérdidas relativas.",
+   "confianza": 0.98,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S9",
+   "evidencia": "Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo.",
+   "problema": "Datos ambiguos por falta de unidad (¿dólares? porcentaje?) y expresión vaga ('como', 'no estoy seguro').",
+   "categoria": "ambiguo",
+   "gravedad": "media",
+   "correccion": "Se requiere especificar la moneda y eliminar la incertidumbre para validar el dato.",
+   "confianza": 0.85,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

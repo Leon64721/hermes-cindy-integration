@@ -1,0 +1,35 @@
+{
+ "cond": "B",
+ "tarea": 17,
+ "familia": "fechas",
+ "esperado": {
+  "T73A": "2026-09-27",
+  "T74B": "INVALIDA",
+  "T69C": "2024-07-15",
+  "T82D": "2026-05-25",
+  "T32E": "2025-09-21"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 9.0,
+    "ttft_s": 0.63,
+    "tok_in": 222,
+    "tok_out": 171
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T73A\",\"resultado\":\"2026-09-27\",\"justificacion\":\"Fecha válida convertida de formato textual.\"},{\"id\":\"T74B\",\"resultado\":\"INVALIDA\",\"justificacion\":\"El 31 de febrero no existe en el calendario.\"},{\"id\":\"T69C\",\"resultado\":\"2024-07-15\",\"justificacion\":\"Fecha válida convertida de formato DD/MM/AAAA.\"},{\"id\":\"T82D\",\"resultado\":\"2026-05-25\",\"justificacion\":\"Fecha válida convertida de formato DD/MM/AAAA.\"},{\"id\":\"T32E\",\"resultado\":\"2025-09-21\",\"justificacion\":\"Fecha válida convertida de formato DD/MM/AAAA.\"}]}"
+  }
+ ]
+}

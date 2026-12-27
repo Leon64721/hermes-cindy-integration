@@ -1,0 +1,62 @@
+{
+ "task_id": "B08D2_0_1aa3",
+ "status": "OK",
+ "findings": {
+  "resultados": [
+   {
+    "id": "R425",
+    "clasificacion": "ALTO",
+    "justificacion": "Pais ES no es especial, importe 2217 >= 1000."
+   },
+   {
+    "id": "R907",
+    "clasificacion": "ALTO",
+    "justificacion": "Pais ES no es especial, importe 3700 >= 1000."
+   },
+   {
+    "id": "R923",
+    "clasificacion": "REVISAR",
+    "justificacion": "Pais QZ cumple regla 1 (prioridad)."
+   },
+   {
+    "id": "R354",
+    "clasificacion": "MEDIO",
+    "justificacion": "Pais PE no es especial, importe 689 < 1000 pero >= 100."
+   },
+   {
+    "id": "R457",
+    "clasificacion": "BAJO",
+    "justificacion": "Pais ES no es especial, importe 86 < 100."
+   }
+  ],
+  "verificado": true
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 182,
+  "malformed_lines": 0,
+  "session_id": "local-877bf87ddd52412338819d65978f67f077d7372861506dddc8bdb14ba98f5a45",
+  "tokens": {
+   "input": 1248,
+   "output": 191,
+   "total": 1439,
+   "cache_read": 749,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 11304,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 13.061,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

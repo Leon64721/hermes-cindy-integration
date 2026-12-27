@@ -1,0 +1,22 @@
+{
+ "grupo": "C",
+ "caso": "P4-04",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": false,
+   "error": "TIMEOUT",
+   "metricas": {
+    "total_s": 435.4,
+    "tokens": null,
+    "status": "TIMEOUT",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": ""
+  }
+ ],
+ "hallazgos": null,
+ "reintento_usado": false,
+ "primer_intento_valido": false
+}

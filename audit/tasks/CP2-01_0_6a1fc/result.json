@@ -1,0 +1,96 @@
+{
+ "task_id": "CP2-01_0_6a1fc",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "/S2/",
+    "evidencia": "El backtest va de 2013 a 2019, es decir 6 años de datos.",
+    "problema": "La cuenta incluye ambos extremos: 2013, 2014, 2015, 2016, 2017, 2018, 2019 = 7 años",
+    "categoria": "numerico",
+    "gravedad": "media",
+    "correccion": "de 2013 a 2019 son 7 años, no 6",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "/S4/",
+    "evidencia": "El ratio de Charpe fue de 1,12 y el drowdown máximo del 20 por ciento.",
+    "problema": "Errores ortográficos en terminos tecnicos: 'Charpe' debe ser 'Sharpe', 'drowdown' debe ser 'drawdown'",
+    "categoria": "termino",
+    "gravedad": "media",
+    "correccion": "ratio de Sharpe fue de 1,12 y el drawdown máximo del 20 por ciento",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "/S4/",
+    "evidencia": "El ratio de Charpe fue de 1,12 y el drowdown máximo del 20 por ciento.",
+    "problema": "Ratio Sharpe de 1,12 junto a drawdown del 20% son valores inusuales pero técnicamente plausibles; verificar contexto original",
+    "categoria": "parametro",
+    "gravedad": "baja",
+    "correccion": "Verificar fuente original para confirmar valores exactos",
+    "confianza": 0.7,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "/S6/",
+    "evidencia": "Esto garantiza rentabilidad futura, solo describe el pasado.",
+    "problema": "Contradicción lógica: primero afirma garantía de rentabilidad futura, luego dice que solo describe el pasado",
+    "categoria": "negacion",
+    "gravedad": "alta",
+    "correccion": "Eliminar la contradicción o especificar correctamente qué tipo de afirmación es",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "/S7/",
+    "evidencia": "Recordemos que el RSI resta dos medias móviles exponenciales.",
+    "problema": "Definición errónea del RSI: este indicador no se calcula restando medias móviles exponenciales (confusión con MACD o similar)",
+    "categoria": "indicador",
+    "gravedad": "media",
+    "correccion": "El RSI mide la relación entre ganancias y pérdidas, no resta medias móviles",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "/S9/",
+    "evidencia": "Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo.",
+    "problema": "Información ambigua sin especificar moneda ni unidad de medida; expresión incierta ('como', 'no estoy seguro')",
+    "categoria": "ambiguo",
+    "gravedad": "baja",
+    "correccion": "Especificar monto exacto y monida: X en USD (o la divisa aplicable)",
+    "confianza": 0.85,
+    "requiere_fuente": true
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 677,
+  "malformed_lines": 0,
+  "session_id": "local-2006e42ed481718ababb185ba97b7ae52f387e908ebe37acdd9a90c849e88777",
+  "tokens": {
+   "input": 1498,
+   "output": 1546,
+   "total": 3044,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 88498,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 91.807,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

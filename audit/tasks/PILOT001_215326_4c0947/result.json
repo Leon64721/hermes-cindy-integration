@@ -1,0 +1,61 @@
+{
+ "task_id": "PILOT001_215326_4c0947",
+ "status": "OK",
+ "findings": {
+  "resultados": [
+   {
+    "id": "R326",
+    "clasificacion": "REVISAR",
+    "justificacion": "pais es QZ"
+   },
+   {
+    "id": "R663",
+    "clasificacion": "ALTO",
+    "justificacion": "importe >= 1000 y pais no es XR/QZ"
+   },
+   {
+    "id": "R204",
+    "clasificacion": "BAJO",
+    "justificacion": "importe < 100 y pais no es XR/QZ"
+   },
+   {
+    "id": "R627",
+    "clasificacion": "REVISAR",
+    "justificacion": "pais es XR"
+   },
+   {
+    "id": "R579",
+    "clasificacion": "REVISAR",
+    "justificacion": "pais es QZ"
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 131,
+  "malformed_lines": 0,
+  "session_id": "local-bfe6f04449187bf44180d3549382668c8f6520abde1f6433d02655a5a8424c70",
+  "tokens": {
+   "input": 1245,
+   "output": 371,
+   "total": 1616,
+   "cache_read": 735,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 47301,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 49.113,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

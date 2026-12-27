@@ -1,0 +1,66 @@
+{
+ "task_id": "CP4-04_0_433ba",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "varianza_muestral",
+    "evidencia": "return sum((v - m) ** 2 for v in x) / len(x)",
+    "problema": "Divide por n (len(x)) en lugar de n-1, violando especificación de varianza muestral.",
+    "categoria": "estadística",
+    "gravedad": "alta",
+    "correccion": "Cambiar divisor a len(x) - 1.",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "z_scores",
+    "evidencia": "desv = statistics.stdev(x) or 1.0",
+    "problema": "statistics.stdev eleva excepción si todos los datos son idénticos (n>=2); el código crashea en lugar de devolver lista de ceros.",
+    "categoria": "errores funcionales",
+    "gravedad": "alta",
+    "correccion": "Capturar la excepción o calcular varianza manualmente verificando identidad antes de dividir.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "intervalo_confianza_media",
+    "evidencia": "error = z * s / len(x)",
+    "problema": "Usa n en lugar de raíz(n) para el error estándar, inflaciendo incorrectamente la estimación de confianza.",
+    "categoria": "estadística",
+    "gravedad": "alta",
+    "correccion": "Cambiar a math.sqrt(len(x)) o math.sqrt(len(ordenados)).",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 313,
+  "malformed_lines": 0,
+  "session_id": "local-c4d6933f26701649b425fe47648463b5bcd1cdcb792a13353c8d72ccb9922905",
+  "tokens": {
+   "input": 1929,
+   "output": 3310,
+   "total": 5239,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 161804,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 163.464,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

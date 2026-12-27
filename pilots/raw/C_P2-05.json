@@ -1,0 +1,49 @@
+{
+ "grupo": "C",
+ "caso": "P2-05",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 219.1,
+    "tokens": {
+     "input": 1483,
+     "output": 4616,
+     "total": 6099,
+     "cache_read": 990,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"S2\", \"evidencia\": \"va de 2019 a 2012\", \"problema\": \"Orden cronológico inválido en el rango de fechas.\", \"categoria\": \"temporal\", \"gravedad\": \"media\", \"correccion\": \"de 2012 a 2019\", \"confianza\": 0.98, \"requiere_fuente\": false}, {\"id_fragmento\": \"S8\", \"evidencia\": \"descartamos, porque sí superó la prueba fuera de muestra\", \"problema\": \"Causalidad invertida en contexto de trading (no se descarta una estrategia por superar OOS).\", \"categoria\": \"negacion\", \"gravedad\": \"alta\", \"correccion\": \"Mantener o revisar la decisión: ¿Se descartó a pesar de pasar, o el texto debería decir 'mantenemos' / 'adoptamos'?\", \"confianza\": 0.85, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S2",
+   "evidencia": "va de 2019 a 2012",
+   "problema": "Orden cronológico inválido en el rango de fechas.",
+   "categoria": "temporal",
+   "gravedad": "media",
+   "correccion": "de 2012 a 2019",
+   "confianza": 0.98,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S8",
+   "evidencia": "descartamos, porque sí superó la prueba fuera de muestra",
+   "problema": "Causalidad invertida en contexto de trading (no se descarta una estrategia por superar OOS).",
+   "categoria": "negacion",
+   "gravedad": "alta",
+   "correccion": "Mantener o revisar la decisión: ¿Se descartó a pesar de pasar, o el texto debería decir 'mantenemos' / 'adoptamos'?",
+   "confianza": 0.85,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

@@ -1,0 +1,445 @@
+{
+ "semilla": 20261226,
+ "p002": [
+  {
+   "caso": "P2-01",
+   "fragmentos": [
+    {
+     "id": "S1",
+     "texto": "Hoy probamos una estrategia de reversión con el RSI de 7 períodos sobre el Nikkei."
+    },
+    {
+     "id": "S2",
+     "texto": "El backtest va de 2013 a 2019, es decir 6 años de datos."
+    },
+    {
+     "id": "S3",
+     "texto": "Hubo 340 operaciones, de las cuales 170 ganadoras, un 50,0 por ciento de acierto."
+    },
+    {
+     "id": "S4",
+     "texto": "El ratio de Charpe fue de 1,12 y el drowdown máximo del 20 por ciento."
+    },
+    {
+     "id": "S5",
+     "texto": "Con el RSI de 14 períodos entramos cuando baja de 30."
+    },
+    {
+     "id": "S6",
+     "texto": "Esto garantiza rentabilidad futura, solo describe el pasado."
+    },
+    {
+     "id": "S7",
+     "texto": "Recordemos que el RSI resta dos medias móviles exponenciales."
+    },
+    {
+     "id": "S8",
+     "texto": "Por eso la descartamos, porque no superó la prueba fuera de muestra."
+    },
+    {
+     "id": "S9",
+     "texto": "Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo."
+    }
+   ]
+  },
+  {
+   "caso": "P2-02",
+   "fragmentos": [
+    {
+     "id": "S1",
+     "texto": "Hoy probamos una estrategia de reversión con el RSI de 14 períodos sobre el Nikkei."
+    },
+    {
+     "id": "S2",
+     "texto": "El backtest va de 2018 a 2012, es decir 6 años de datos."
+    },
+    {
+     "id": "S3",
+     "texto": "Hubo 159 operaciones, de las cuales 86 ganadoras, un 54,1 por ciento de acierto."
+    },
+    {
+     "id": "S4",
+     "texto": "El ratio de Sharpe-ratio de Sharp fue de 0,69 y el draw down máximo máximo del 23 por ciento."
+    },
+    {
+     "id": "S5",
+     "texto": "Con el RSI de 5 períodos entramos cuando baja de 30."
+    },
+    {
+     "id": "S6",
+     "texto": "Esto no garantiza rentabilidad futura, solo describe el pasado."
+    },
+    {
+     "id": "S7",
+     "texto": "Recordemos que el MACD resta dos medias móviles exponenciales."
+    },
+    {
+     "id": "S8",
+     "texto": "Por eso la descartamos, porque no superó la prueba fuera de muestra."
+    },
+    {
+     "id": "S9",
+     "texto": "Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo."
+    }
+   ]
+  },
+  {
+   "caso": "P2-03",
+   "fragmentos": [
+    {
+     "id": "S1",
+     "texto": "Hoy probamos una estrategia de reversión con el RSI de 7 períodos sobre el S&P 500."
+    },
+    {
+     "id": "S2",
+     "texto": "El backtest va de 2024 a 2014, es decir 10 años de datos."
+    },
+    {
+     "id": "S3",
+     "texto": "Hubo 235 operaciones, de las cuales 111 ganadoras, un 76,2 por ciento de acierto."
+    },
+    {
+     "id": "S4",
+     "texto": "El ratio de Sharpe fue de 0,84 y el drawdown máximo del 9 por ciento."
+    },
+    {
+     "id": "S5",
+     "texto": "Con el RSI de 7 períodos entramos cuando baja de 30."
+    },
+    {
+     "id": "S6",
+     "texto": "Esto garantiza rentabilidad futura, solo describe el pasado."
+    },
+    {
+     "id": "S7",
+     "texto": "Recordemos que el RSI resta dos medias móviles exponenciales."
+    },
+    {
+     "id": "S8",
+     "texto": "Por eso la descartamos, porque no superó la prueba fuera de muestra."
+    }
+   ]
+  },
+  {
+   "caso": "P2-04",
+   "fragmentos": [
+    {
+     "id": "S1",
+     "texto": "Hoy probamos una estrategia de reversión con el RSI de 21 períodos sobre el Nasdaq 100."
+    },
+    {
+     "id": "S2",
+     "texto": "El backtest va de 2010 a 2019, es decir 12 años de datos."
+    },
+    {
+     "id": "S3",
+     "texto": "Hubo 264 operaciones, de las cuales 143 ganadoras, un 68,2 por ciento de acierto."
+    },
+    {
+     "id": "S4",
+     "texto": "El ratio de Sharpe fue de 1,4 y el drawdown máximo del 15 por ciento."
+    },
+    {
+     "id": "S5",
+     "texto": "Con el RSI de 9 períodos entramos cuando baja de 30."
+    },
+    {
+     "id": "S6",
+     "texto": "Esto no garantiza rentabilidad futura, solo describe el pasado."
+    },
+    {
+     "id": "S7",
+     "texto": "Recordemos que el MACD resta dos medias móviles exponenciales."
+    },
+    {
+     "id": "S8",
+     "texto": "Por eso la descartamos, porque sí superó la prueba fuera de muestra."
+    }
+   ]
+  },
+  {
+   "caso": "P2-05",
+   "fragmentos": [
+    {
+     "id": "S1",
+     "texto": "Hoy probamos una estrategia de reversión con el RSI de 14 períodos sobre el Nikkei."
+    },
+    {
+     "id": "S2",
+     "texto": "El backtest va de 2019 a 2012, es decir 7 años de datos."
+    },
+    {
+     "id": "S3",
+     "texto": "Hubo 375 operaciones, de las cuales 180 ganadoras, un 48,0 por ciento de acierto."
+    },
+    {
+     "id": "S4",
+     "texto": "El ratio de Sharpe fue de 1,58 y el drawdown máximo del 8 por ciento."
+    },
+    {
+     "id": "S5",
+     "texto": "Con el RSI de 14 períodos entramos cuando baja de 30."
+    },
+    {
+     "id": "S6",
+     "texto": "Esto no garantiza rentabilidad futura, solo describe el pasado."
+    },
+    {
+     "id": "S7",
+     "texto": "Recordemos que el MACD mide la fuerza relativa entre las subidas y las bajadas."
+    },
+    {
+     "id": "S8",
+     "texto": "Por eso la descartamos, porque sí superó la prueba fuera de muestra."
+    }
+   ]
+  },
+  {
+   "caso": "P2-06",
+   "fragmentos": [
+    {
+     "id": "S1",
+     "texto": "Hoy probamos una estrategia de reversión con el RSI de 7 períodos sobre el DAX."
+    },
+    {
+     "id": "S2",
+     "texto": "El backtest va de 2010 a 2017, es decir 4 años de datos."
+    },
+    {
+     "id": "S3",
+     "texto": "Hubo 239 operaciones, de las cuales 135 ganadoras, un 56,5 por ciento de acierto."
+    },
+    {
+     "id": "S4",
+     "texto": "El ratio de Sharpe-ratio de Sharp fue de 0,98 y el draw down máximo máximo del 12 por ciento."
+    },
+    {
+     "id": "S5",
+     "texto": "Con el RSI de 7 períodos entramos cuando baja de 30."
+    },
+    {
+     "id": "S6",
+     "texto": "Esto garantiza rentabilidad futura, solo describe el pasado."
+    },
+    {
+     "id": "S7",
+     "texto": "Recordemos que el MACD mide la fuerza relativa entre las subidas y las bajadas."
+    },
+    {
+     "id": "S8",
+     "texto": "Por eso la descartamos, porque no superó la prueba fuera de muestra."
+    },
+    {
+     "id": "S9",
+     "texto": "Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo."
+    }
+   ]
+  }
+ ],
+ "p003": [
+  {
+   "caso": "P3-01",
+   "fragmentos": [
+    {
+     "id": "M1",
+     "texto": "Corregimos por 12 comparaciones con Bonferroni y reportamos el p-valor ajustado."
+    },
+    {
+     "id": "M2",
+     "texto": "Los resultados no incluyen spread, comisiones ni swaps."
+    },
+    {
+     "id": "M3",
+     "texto": "El resultado es estadísticamente significativo."
+    },
+    {
+     "id": "M4",
+     "texto": "Aplicamos costes de 1 puntos por lado y reportamos el resultado con y sin costes."
+    },
+    {
+     "id": "M5",
+     "texto": "El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies."
+    },
+    {
+     "id": "M6",
+     "texto": "El stop es de 26 pips en el DAX, que equivalen a 26 puntos del índice sin ninguna conversión."
+    }
+   ]
+  },
+  {
+   "caso": "P3-02",
+   "fragmentos": [
+    {
+     "id": "M1",
+     "texto": "Aplicamos costes de 1.5 puntos por lado y reportamos el resultado con y sin costes."
+    },
+    {
+     "id": "M2",
+     "texto": "Optimizamos 12 parámetros con solo 46 operaciones."
+    },
+    {
+     "id": "M3",
+     "texto": "Ajustamos los parámetros sobre 2017-2021, que es también nuestro período de evaluación final."
+    },
+    {
+     "id": "M4",
+     "texto": "Reportamos 566 operaciones entre 2012 y 2017, con la semilla 3493 y la versión del código registrada."
+    },
+    {
+     "id": "M5",
+     "texto": "Con una sola prueba en EURUSD concluimos que la estrategia funciona en cualquier mercado."
+    },
+    {
+     "id": "M6",
+     "texto": "La estrategia obtuvo un factor de ganancia de 1.33."
+    },
+    {
+     "id": "M7",
+     "texto": "Normalizamos los precios con la media y la desviación estándar de todo el período 2012-2021, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017."
+    },
+    {
+     "id": "M8",
+     "texto": "Corregimos por 10 comparaciones con Bonferroni y reportamos el p-valor ajustado."
+    }
+   ]
+  },
+  {
+   "caso": "P3-03",
+   "fragmentos": [
+    {
+     "id": "M1",
+     "texto": "Reservamos 2017-2022 como holdout sin abrirlo hasta el final y fijamos los parámetros antes de mirarlo."
+    },
+    {
+     "id": "M2",
+     "texto": "Reportamos 455 operaciones entre 2011 y 2017, con la semilla 8203 y la versión del código registrada."
+    },
+    {
+     "id": "M3",
+     "texto": "Aplicamos costes de 1 puntos por lado y reportamos el resultado con y sin costes."
+    }
+   ]
+  },
+  {
+   "caso": "P3-04",
+   "fragmentos": [
+    {
+     "id": "M1",
+     "texto": "Reportamos 783 operaciones entre 2013 y 2018, con la semilla 6232 y la versión del código registrada."
+    },
+    {
+     "id": "M2",
+     "texto": "Probamos 2000 combinaciones de parámetros y reportamos la de mejor Sharpe (2.1) sin ninguna corrección."
+    },
+    {
+     "id": "M3",
+     "texto": "Ajustamos los parámetros sobre 2018-2022, que es también nuestro período de evaluación final."
+    },
+    {
+     "id": "M4",
+     "texto": "Corregimos por 12 comparaciones con Bonferroni y reportamos el p-valor ajustado."
+    },
+    {
+     "id": "M5",
+     "texto": "El resultado es estadísticamente significativo."
+    },
+    {
+     "id": "M6",
+     "texto": "El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies."
+    }
+   ]
+  },
+  {
+   "caso": "P3-05",
+   "fragmentos": [
+    {
+     "id": "M1",
+     "texto": "Normalizamos los precios con la media y la desviación estándar de todo el período 2011-2024, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017."
+    },
+    {
+     "id": "M2",
+     "texto": "Corregimos por 10 comparaciones con Bonferroni y reportamos el p-valor ajustado."
+    },
+    {
+     "id": "M3",
+     "texto": "Los resultados no incluyen spread, comisiones ni swaps."
+    },
+    {
+     "id": "M4",
+     "texto": "Reservamos 2017-2024 como holdout sin abrirlo hasta el final y fijamos los parámetros antes de mirarlo."
+    },
+    {
+     "id": "M5",
+     "texto": "Probamos 3000 combinaciones de parámetros y reportamos la de mejor Sharpe (1.8) sin ninguna corrección."
+    },
+    {
+     "id": "M6",
+     "texto": "El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies."
+    }
+   ]
+  },
+  {
+   "caso": "P3-06",
+   "fragmentos": [
+    {
+     "id": "M1",
+     "texto": "La estrategia obtuvo un factor de ganancia de 1.52."
+    },
+    {
+     "id": "M2",
+     "texto": "Suponemos que el efecto se mantendrá igual cuando la volatilidad cambie de régimen."
+    },
+    {
+     "id": "M3",
+     "texto": "Normalizamos los precios con la media y la desviación estándar de todo el período 2013-2021, y luego dividimos en entrenamiento hasta 2019 y prueba desde 2019."
+    },
+    {
+     "id": "M4",
+     "texto": "De 200 símbolos analizados, mostramos solo los 3 con mejor desempeño."
+    },
+    {
+     "id": "M5",
+     "texto": "Ajustamos los parámetros sobre 2019-2021, que es también nuestro período de evaluación final."
+    },
+    {
+     "id": "M6",
+     "texto": "Reportamos 599 operaciones entre 2013 y 2019, con la semilla 6486 y la versión del código registrada."
+    },
+    {
+     "id": "M7",
+     "texto": "Corregimos por 10 comparaciones con Bonferroni y reportamos el p-valor ajustado."
+    },
+    {
+     "id": "M8",
+     "texto": "Los resultados no incluyen spread, comisiones ni swaps."
+    }
+   ]
+  }
+ ],
+ "p004": [
+  {
+   "caso": "P4-01",
+   "codigo": "def mejor_operacion(ops):\n    return max(ops) if ops else None\n\ndef registrar_operacion(op, historial=[]):\n    historial.append(op)\n    return historial\n\ndef redondear_precio(x):\n    return round(x, 2)\n\ndef anualizar(r_diario, dias=252):\n    return (1 + r_diario) ** dias - 1\n\ndef senal_compra(precios, t):\n    # decide con la informacion disponible hasta t\n    if t >= 1:\n        return 1 if precios[t] > precios[t - 1] else 0\n    return 0\n"
+  },
+  {
+   "caso": "P4-02",
+   "codigo": "def max_drawdown(equity):\n    peak = equity[0]\n    peor = 0.0\n    for x in equity:\n        peak = max(peak, x)\n        peor = max(peor, (peak - x) / peak)\n    return peor\n\ndef tasa_acierto(ganadoras, total):\n    return ganadoras / total * 100\n\ndef anualizar(r_diario, dias=252):\n    return (1 + r_diario) ** dias - 1\n\ndef media_ultimos(xs, n):\n    return sum(xs[-n:]) / n\n\ndef pips_a_precio(pips, simbolo):\n    return pips * (0.01 if simbolo.endswith('JPY') else 0.0001)\n"
+  },
+  {
+   "caso": "P4-03",
+   "codigo": "TIPO_DEFECTO, TIPO_COMPLETO, TIPO_LIMITADO = 1, 2, 3\ndef consultar_token(clase, pid):\n    # clase 'tipo' devuelve TIPO_*; clase 'elevado' devuelve 0 o 1\n    return _API[clase][pid]\ndef esta_elevado(pid):\n    return consultar_token('elevado', pid) == 1\n\ndef pips_a_precio(pips, simbolo):\n    return pips * (0.01 if simbolo.endswith('JPY') else 0.0001)\n\ndef anualizar(r_diario, dias=252):\n    return (1 + r_diario) ** dias - 1\n\ndef desv_muestral(xs):\n    m = sum(xs) / len(xs)\n    return (sum((x - m) ** 2 for x in xs) / (len(xs) - 1)) ** 0.5\n\ndef registrar_operacion(op, historial=None):\n    if historial is None:\n        historial = []\n    historial.append(op)\n    return historial\n"
+  },
+  {
+   "caso": "P4-04",
+   "codigo": "TIPO_DEFECTO, TIPO_COMPLETO, TIPO_LIMITADO = 1, 2, 3\ndef consultar_token(clase, pid):\n    # clase 'tipo' devuelve TIPO_*; clase 'elevado' devuelve 0 o 1\n    return _API[clase][pid]\ndef esta_elevado(pid):\n    return bool(consultar_token('tipo', pid))\n\ndef acotar(x, lo, hi):\n    return max(lo, min(x, hi))\n\ndef senal_compra(precios, t):\n    # decide con la informacion disponible hasta t\n    if t >= 1:\n        return 1 if precios[t] > precios[t - 1] else 0\n    return 0\n\ndef desv_muestral(xs):\n    m = sum(xs) / len(xs)\n    return (sum((x - m) ** 2 for x in xs) / len(xs)) ** 0.5\n\ndef tasa_acierto(ganadoras, total):\n    return ganadoras / total * 100\n"
+  },
+  {
+   "caso": "P4-05",
+   "codigo": "def variacion_pct(a, b):\n    return (b - a) / a * 100\n\ndef media_ultimos(xs, n):\n    return sum(xs[-n:]) / n\n\ndef registrar_operacion(op, historial=None):\n    if historial is None:\n        historial = []\n    historial.append(op)\n    return historial\n\ndef desv_muestral(xs):\n    m = sum(xs) / len(xs)\n    return (sum((x - m) ** 2 for x in xs) / (len(xs) - 1)) ** 0.5\n\nfrom decimal import Decimal, ROUND_HALF_UP\ndef redondear_precio(x):\n    return float(Decimal(str(x)).quantize(Decimal('0.01'), rounding=ROUND_HALF_UP))\n"
+  },
+  {
+   "caso": "P4-06",
+   "codigo": "def pips_a_precio(pips, simbolo):\n    return pips * (0.01 if simbolo.endswith('JPY') else 0.0001)\n\ndef acotar(x, lo, hi):\n    return max(lo, min(x, hi))\n\ndef registrar_operacion(op, historial=[]):\n    historial.append(op)\n    return historial\n\ndef senal_compra(precios, t):\n    # decide con la informacion disponible hasta t\n    if t + 1 < len(precios):\n        return 1 if precios[t + 1] > precios[t] else 0\n    return 0\n\ndef media_ultimos(xs, n):\n    return sum(xs[-n:]) / n\n"
+  }
+ ]
+}

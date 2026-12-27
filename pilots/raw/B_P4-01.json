@@ -1,0 +1,45 @@
+{
+ "grupo": "B",
+ "caso": "P4-01",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 15.5,
+    "carga_s": 0.0,
+    "prefill_s": 0.88,
+    "gen_s": 14.56,
+    "tok_in": 415,
+    "tok_out": 316,
+    "tok_s_gen": 21.7
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"registrar_operacion\",\"evidencia\":\"def registrar_operacion(op, historial=[]):\",\"problema\":\"Mutabilidad por defecto: pasar una lista mutable como argumento con valor predeterminado permite que la lista se modifique globalmente entre llamadas, corrompiendo el estado del historial.\",\"categoria\":\"inicializacion\",\"gravedad\":\"alta\",\"correccion\":\"Cambiar a historial=None y crear una nueva lista dentro de la funcion si es None: def registrar_operacion(op, historial=None): if historial is None: historial = []\",\"confianza\":1.0,\"requiere_fuente\":true},{\"id_fragmento\":\"senal_compra\",\"evidencia\":\"return 1 if precios[t] > precios[t - 1] else 0\",\"problema\":\"Desplazamiento temporal (look-ahead): La funcion asume que el precio en t es conocido al momento de la decision en t, lo cual viola la causalidad en trading real donde solo se dispone de datos hasta t-1 para decidir en t.\",\"categoria\":\"desplazamientos temporales\",\"gravedad\":\"alta\",\"correccion\":\"Comparar precios[t-1] con precios[t-2] (o usar ventana desplazada) para que la decision en t dependa exclusivamente de informacion pasada: return 1 if precios[t-1] > precios[t-2] else 0\",\"confianza\":0.95,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "registrar_operacion",
+   "evidencia": "def registrar_operacion(op, historial=[]):",
+   "problema": "Mutabilidad por defecto: pasar una lista mutable como argumento con valor predeterminado permite que la lista se modifique globalmente entre llamadas, corrompiendo el estado del historial.",
+   "categoria": "inicializacion",
+   "gravedad": "alta",
+   "correccion": "Cambiar a historial=None y crear una nueva lista dentro de la funcion si es None: def registrar_operacion(op, historial=None): if historial is None: historial = []",
+   "confianza": 1.0,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "senal_compra",
+   "evidencia": "return 1 if precios[t] > precios[t - 1] else 0",
+   "problema": "Desplazamiento temporal (look-ahead): La funcion asume que el precio en t es conocido al momento de la decision en t, lo cual viola la causalidad en trading real donde solo se dispone de datos hasta t-1 para decidir en t.",
+   "categoria": "desplazamientos temporales",
+   "gravedad": "alta",
+   "correccion": "Comparar precios[t-1] con precios[t-2] (o usar ventana desplazada) para que la decision en t dependa exclusivamente de informacion pasada: return 1 if precios[t-1] > precios[t-2] else 0",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

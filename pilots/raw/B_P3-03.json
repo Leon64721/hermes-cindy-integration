@@ -1,0 +1,24 @@
+{
+ "grupo": "B",
+ "caso": "P3-03",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 1.2,
+    "carga_s": 0.0,
+    "prefill_s": 0.79,
+    "gen_s": 0.33,
+    "tok_in": 385,
+    "tok_out": 8,
+    "tok_s_gen": 24.5
+   },
+   "crudo": "{\"hallazgos\":[]}"
+  }
+ ],
+ "hallazgos": [],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

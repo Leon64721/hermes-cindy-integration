@@ -1,0 +1,36 @@
+{
+ "cond": "D",
+ "tarea": 10,
+ "familia": "clasificacion_con_ausentes",
+ "esperado": {
+  "T73A": "MEDIO",
+  "T66B": "BAJO",
+  "T20C": "MEDIO",
+  "T17D": "MEDIO",
+  "T18E": "REVISAR"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 12.7,
+    "status": "OK",
+    "tok_in": 1257,
+    "tok_out": 184,
+    "herramientas_ejecutadas": []
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\": [{\"id\": \"T73A\", \"resultado\": \"MEDIO\", \"justificacion\": \"Importe 806 entre 100 y 999; país MX no requiere revisión.\"}, {\"id\": \"T66B\", \"resultado\": \"BAJO\", \"justificacion\": \"Importe 72 menor a 100; país CL no requiere revisión.\"}, {\"id\": \"T20C\", \"resultado\": \"MEDIO\", \"justificacion\": \"Importe 543 entre 100 y 999; país PE no requiere revisión.\"}, {\"id\": \"T17D\", \"resultado\": \"MEDIO\", \"justificacion\": \"Importe 606 entre 100 y 999; país MX no requiere revisión.\"}, {\"id\": \"T18E\", \"resultado\": \"REVISAR\", \"justificacion\": \"País XR está en la lista de revisión.\"}]}"
+  }
+ ]
+}

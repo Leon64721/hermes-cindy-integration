@@ -1,0 +1,36 @@
+{
+ "cond": "D",
+ "tarea": 1,
+ "familia": "extraccion_decimales",
+ "esperado": {
+  "T26A": "5.93",
+  "T83B": "NULL",
+  "T10C": "3.0",
+  "T75D": "7.78",
+  "T99E": "0.3"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 11.0,
+    "status": "OK",
+    "tok_in": 1274,
+    "tok_out": 142,
+    "herramientas_ejecutadas": []
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\": [{\"id\": \"T26A\", \"resultado\": \"5,93\", \"justificacion\": \"Expreso como '5,93 puntos'\"}, {\"id\": \"T83B\", \"resultado\": \"NULL\", \"justificacion\": \"Texto indica que no se informo comision\"}, {\"id\": \"T10C\", \"resultado\": \"3,0\", \"justificacion\": \"Expreso como '3,0 puntos'\"}, {\"id\": \"T75D\", \"resultado\": \"7,78\", \"justificacion\": \"Expreso como '7,78 puntos'\"}, {\"id\": \"T99E\", \"resultado\": \"0,3\", \"justificacion\": \"Expreso como '0,3 puntos'\"}]}"
+  }
+ ]
+}

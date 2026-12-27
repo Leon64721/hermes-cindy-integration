@@ -1,0 +1,35 @@
+{
+ "cond": "B",
+ "tarea": 1,
+ "familia": "extraccion_decimales",
+ "esperado": {
+  "T26A": "5.93",
+  "T83B": "NULL",
+  "T10C": "3.0",
+  "T75D": "7.78",
+  "T99E": "0.3"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 10.9,
+    "ttft_s": 0.72,
+    "tok_in": 270,
+    "tok_out": 197
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T26A\",\"resultado\":\"5,93\",\"justificacion\":\"Se extrae el valor numérico asociado explícitamente a la palabra 'comision' en el texto.\"},{\"id\":\"T83B\",\"resultado\":\"NULL\",\"justificacion\":\"El texto indica que no se informó la comision, por lo tanto no hay valor numérico para extraer.\"},{\"id\":\"T10C\",\"resultado\":\"3,0\",\"justificacion\":\"Se identifica el número inmediatamente después de la etiqueta 'Comision:'.\"},{\"id\":\"T75D\",\"resultado\":\"7,78\",\"justificacion\":\"A pesar de mencionar otros valores como el spread, solo se extrae el número vinculado a 'comision'.\"},{\"id\":\"T99E\",\"resultado\":\"0,3\",\"justificacion\":\"Se extrae el valor numérico que sigue a la mención de 'comision' en la frase.\"}]}"
+  }
+ ]
+}

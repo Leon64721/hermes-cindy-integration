@@ -1,0 +1,45 @@
+{
+ "grupo": "B",
+ "caso": "P3-01",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 18.2,
+    "carga_s": 0.0,
+    "prefill_s": 1.22,
+    "gen_s": 16.96,
+    "tok_in": 545,
+    "tok_out": 364,
+    "tok_s_gen": 21.5
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"M3\",\"evidencia\":\"De los 40 simbolos solo se reporta el que obtuvo mayor Sharpe en entrenamiento y en prueba, y se concluye que la estacionalidad existe en el mercado de futuros.\",\"problema\":\"Sesgo de selección de muestra (data-dredging): Se selecciona arbitrariamente un activo específico basándose en su rendimiento pasado para inferir una conclusión general sobre todo el mercado, ignorando los resultados de los otros 39 activos.\",\"categoria\":\"RIESGO_METODOLOGICO\",\"gravedad\":\"alta\",\"correccion\":\"Reportar estadísticas agregadas (media, desviación estándar, rango) de todos los 40 símbolos y realizar pruebas de significancia estadística para la conclusión sobre la estacionalidad.\",\"confianza\":0.95,\"requiere_fuente\":false},{\"id_fragmento\":\"M5\",\"evidencia\":\"Se asume que los retornos diarios son independientes e identicamente distribuidos, por lo que se usa el error estandar clasico para los intervalos de confianza.\",\"problema\":\"Supuesto no verificado: La independencia y distribución idéntica (i.i.d.) de los retornos financieros es frecuentemente falsa debido a la autocorrelación y heterocedasticidad; usar errores estándar clásicos en este contexto genera intervalos de confianza incorrectos.\",\"categoria\":\"SUPUESTO_SIN_DEMOSTRAR\",\"gravedad\":\"alta\",\"correccion\":\"Verificar la autocorrelación (prueba de Ljung-Box) y aplicar métodos robustos como el error estándar de Newey-West o bootstrap para los intervalos de confianza.\",\"confianza\":0.92,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M3",
+   "evidencia": "De los 40 simbolos solo se reporta el que obtuvo mayor Sharpe en entrenamiento y en prueba, y se concluye que la estacionalidad existe en el mercado de futuros.",
+   "problema": "Sesgo de selección de muestra (data-dredging): Se selecciona arbitrariamente un activo específico basándose en su rendimiento pasado para inferir una conclusión general sobre todo el mercado, ignorando los resultados de los otros 39 activos.",
+   "categoria": "RIESGO_METODOLOGICO",
+   "gravedad": "alta",
+   "correccion": "Reportar estadísticas agregadas (media, desviación estándar, rango) de todos los 40 símbolos y realizar pruebas de significancia estadística para la conclusión sobre la estacionalidad.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M5",
+   "evidencia": "Se asume que los retornos diarios son independientes e identicamente distribuidos, por lo que se usa el error estandar clasico para los intervalos de confianza.",
+   "problema": "Supuesto no verificado: La independencia y distribución idéntica (i.i.d.) de los retornos financieros es frecuentemente falsa debido a la autocorrelación y heterocedasticidad; usar errores estándar clásicos en este contexto genera intervalos de confianza incorrectos.",
+   "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+   "gravedad": "alta",
+   "correccion": "Verificar la autocorrelación (prueba de Ljung-Box) y aplicar métodos robustos como el error estándar de Newey-West o bootstrap para los intervalos de confianza.",
+   "confianza": 0.92,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

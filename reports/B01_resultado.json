@@ -1,0 +1,30 @@
+﻿{
+    "id":  "B01",
+    "model":  "qwen3.5:9b",
+    "start":  "2026-12-26T21:36:32",
+    "status":  "PASS",
+    "reason":  "Descarga y metadatos verificados.",
+    "checks":  {
+                   "admin":  false,
+                   "ollama_version":  "ollama version is 0.40.25",
+                   "disk_free_GiB":  284.3,
+                   "ram_free_GiB":  17.7,
+                   "pull_exit":  0,
+                   "name":  "qwen3.5:9b",
+                   "digest":  "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+                   "size_bytes":  6550825550,
+                   "size_GiB":  6.1,
+                   "quantization":  "Q4_K_M",
+                   "architecture":  "qwen35",
+                   "parameters":  "9.0B",
+                   "context_declared":  262144,
+                   "capabilities":  [
+                                        "completion",
+                                        "vision",
+                                        "tools",
+                                        "thinking"
+                                    ],
+                   "template_has_tools":  false
+               },
+    "end":  "2026-12-26T21:36:33"
+}

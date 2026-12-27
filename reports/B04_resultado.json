@@ -1,0 +1,218 @@
+{
+ "id": "B04",
+ "fecha": "2026-12-26T21:42:56",
+ "nota": "Proveedor MOCK: respuestas simuladas, NO inferencia real",
+ "status": "PASS",
+ "escenarios": {
+  "01_ok": {
+   "status": "OK",
+   "duration_s": 1.914,
+   "errors": [],
+   "findings": {
+    "summary": "respuesta simulada del MOCK",
+    "ok": true
+   },
+   "tools_executed": [],
+   "provider_used": "custom@http://127.0.0.1:11555/v1",
+   "model_reported": "mock-model",
+   "events": 3,
+   "malformed_lines": 0,
+   "rc": 0,
+   "tokens": {
+    "input": 1099,
+    "output": 20,
+    "total": 1119,
+    "cache_read": 0,
+    "cache_write": 0
+   }
+  },
+  "02_json_malo": {
+   "status": "BAD_JSON",
+   "duration_s": 1.913,
+   "errors": [
+    "la respuesta no contiene JSON valido"
+   ],
+   "findings": null,
+   "tools_executed": [],
+   "provider_used": "custom@http://127.0.0.1:11555/v1",
+   "model_reported": "mock-model",
+   "events": 3,
+   "malformed_lines": 0,
+   "rc": 0,
+   "tokens": {
+    "input": 1089,
+    "output": 20,
+    "total": 1109,
+    "cache_read": 0,
+    "cache_write": 0
+   }
+  },
+  "03_error_proveedor": {
+   "status": "TIMEOUT",
+   "duration_s": 45.144,
+   "errors": [
+    "tiempo maximo excedido"
+   ],
+   "findings": null,
+   "tools_executed": [],
+   "provider_used": "custom@http://127.0.0.1:11555/v1",
+   "model_reported": "mock-model",
+   "events": 1,
+   "malformed_lines": 0,
+   "rc": 1,
+   "tokens": null
+  },
+  "04_timeout": {
+   "status": "TIMEOUT",
+   "duration_s": 20.18,
+   "errors": [
+    "tiempo maximo excedido"
+   ],
+   "findings": null,
+   "tools_executed": [],
+   "provider_used": "custom@http://127.0.0.1:11555/v1",
+   "model_reported": "mock-model",
+   "events": 1,
+   "malformed_lines": 0,
+   "rc": 1,
+   "tokens": null
+  },
+  "05_cancelacion": {
+   "status": "CANCELLED",
+   "duration_s": 8.151,
+   "errors": [
+    "cancelada"
+   ],
+   "findings": null,
+   "tools_executed": [],
+   "provider_used": "custom@http://127.0.0.1:11555/v1",
+   "model_reported": "mock-model",
+   "events": 1,
+   "malformed_lines": 0,
+   "rc": 1,
+   "tokens": null
+  },
+  "06_duplicado": {
+   "status": "DUPLICATE",
+   "duration_s": 0.001,
+   "errors": [
+    "task_id ya ejecutado o en curso"
+   ],
+   "findings": null,
+   "tools_executed": [],
+   "provider_used": null,
+   "model_reported": null,
+   "events": null,
+   "malformed_lines": null,
+   "rc": null,
+   "tokens": null
+  }
+ },
+ "procesos_hermes_nuevos_restantes": [],
+ "max_procesos_descendientes": 5,
+ "procesos_vistos": [
+  "git.exe",
+  "hermes.exe",
+  "python.exe",
+  "taskkill.exe"
+ ],
+ "mock": {
+  "peticiones_total": 31,
+  "posts": 16,
+  "clientes": [
+   "127.0.0.1"
+  ],
+  "modelos": [
+   "None",
+   "mock-model"
+  ],
+  "n_tools_por_peticion": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "bytes_sistema": [
+   0,
+   4033,
+   0,
+   4033,
+   0,
+   4033,
+   4033,
+   4033,
+   4033,
+   4033,
+   4033,
+   4033,
+   0,
+   4033,
+   0,
+   4033
+  ],
+  "bytes_cuerpo": [
+   21,
+   4396,
+   21,
+   4359,
+   21,
+   4357,
+   4303,
+   4357,
+   4357,
+   4357,
+   4357,
+   4357,
+   21,
+   4356,
+   21,
+   4356
+  ],
+  "tool_names_primera": [],
+  "con_cabecera_auth": [
+   true
+  ]
+ },
+ "red": {
+  "conexiones_no_loopback": [],
+  "destinos_loopback": [
+   "0.0.0.0:0",
+   "127.0.0.1:49221",
+   "127.0.0.1:49222",
+   "127.0.0.1:49226",
+   "127.0.0.1:50385",
+   "127.0.0.1:50386",
+   "127.0.0.1:54526",
+   "127.0.0.1:54527",
+   "127.0.0.1:60436",
+   "127.0.0.1:60437",
+   "127.0.0.1:60442",
+   "127.0.0.1:60738",
+   "127.0.0.1:60739",
+   "127.0.0.1:62139"
+  ]
+ },
+ "comprobaciones": {
+  "ok_funciona": true,
+  "json_malo_detectado": true,
+  "error_proveedor_reconocido": true,
+  "timeout": true,
+  "cancelacion": true,
+  "duplicado_rechazado": true,
+  "sin_procesos_restantes": true,
+  "sin_red_externa": true,
+  "sin_herramientas_ejecutadas": true
+ }
+}

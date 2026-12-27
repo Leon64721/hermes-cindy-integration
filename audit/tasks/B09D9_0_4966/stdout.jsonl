@@ -1,0 +1,167 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:9b", "session_id": "", "timestamp": 1798384425931}
+{"type": "text", "text": "{\"", "timestamp": 1798384427560}
+{"type": "text", "text": "regist", "timestamp": 1798384427617}
+{"type": "text", "text": "ros", "timestamp": 1798384427665}
+{"type": "text", "text": "\":[{\"", "timestamp": 1798384427715}
+{"type": "text", "text": "id", "timestamp": 1798384427820}
+{"type": "text", "text": "\":\"", "timestamp": 1798384427820}
+{"type": "text", "text": "T", "timestamp": 1798384427871}
+{"type": "text", "text": "3", "timestamp": 1798384427919}
+{"type": "text", "text": "6", "timestamp": 1798384427968}
+{"type": "text", "text": "A", "timestamp": 1798384428018}
+{"type": "text", "text": "\",\"", "timestamp": 1798384428070}
+{"type": "text", "text": "resultado", "timestamp": 1798384428118}
+{"type": "text", "text": "\":\"", "timestamp": 1798384428168}
+{"type": "text", "text": "INS", "timestamp": 1798384428218}
+{"type": "text", "text": "UF", "timestamp": 1798384428269}
+{"type": "text", "text": "ICIENT", "timestamp": 1798384428320}
+{"type": "text", "text": "E", "timestamp": 1798384428418}
+{"type": "text", "text": "\",\"", "timestamp": 1798384428418}
+{"type": "text", "text": "just", "timestamp": 1798384428468}
+{"type": "text", "text": "ificacion", "timestamp": 1798384428519}
+{"type": "text", "text": "\":\"", "timestamp": 1798384428569}
+{"type": "text", "text": "n", "timestamp": 1798384428619}
+{"type": "text", "text": "_oper", "timestamp": 1798384428672}
+{"type": "text", "text": "aciones", "timestamp": 1798384428719}
+{"type": "text", "text": " (", "timestamp": 1798384428770}
+{"type": "text", "text": "2", "timestamp": 1798384428820}
+{"type": "text", "text": "9", "timestamp": 1798384428873}
+{"type": "text", "text": ")", "timestamp": 1798384428923}
+{"type": "text", "text": " ", "timestamp": 1798384429023}
+{"type": "text", "text": "< 3", "timestamp": 1798384429074}
+{"type": "text", "text": "0", "timestamp": 1798384429125}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798384429174}
+{"type": "text", "text": "id", "timestamp": 1798384429274}
+{"type": "text", "text": "\":\"", "timestamp": 1798384429274}
+{"type": "text", "text": "T", "timestamp": 1798384429324}
+{"type": "text", "text": "3", "timestamp": 1798384429377}
+{"type": "text", "text": "9", "timestamp": 1798384429425}
+{"type": "text", "text": "B", "timestamp": 1798384429474}
+{"type": "text", "text": "\",\"", "timestamp": 1798384429525}
+{"type": "text", "text": "resultado", "timestamp": 1798384429574}
+{"type": "text", "text": "\":\"", "timestamp": 1798384429624}
+{"type": "text", "text": "INS", "timestamp": 1798384429675}
+{"type": "text", "text": "UF", "timestamp": 1798384429724}
+{"type": "text", "text": "ICIENT", "timestamp": 1798384429773}
+{"type": "text", "text": "E", "timestamp": 1798384429873}
+{"type": "text", "text": "\",\"", "timestamp": 1798384429873}
+{"type": "text", "text": "just", "timestamp": 1798384429924}
+{"type": "text", "text": "ificacion", "timestamp": 1798384429973}
+{"type": "text", "text": "\":\"", "timestamp": 1798384430022}
+{"type": "text", "text": "n", "timestamp": 1798384430077}
+{"type": "text", "text": "_oper", "timestamp": 1798384430126}
+{"type": "text", "text": "aciones", "timestamp": 1798384430176}
+{"type": "text", "text": " (", "timestamp": 1798384430227}
+{"type": "text", "text": "2", "timestamp": 1798384430277}
+{"type": "text", "text": "5", "timestamp": 1798384430326}
+{"type": "text", "text": ")", "timestamp": 1798384430375}
+{"type": "text", "text": " ", "timestamp": 1798384430475}
+{"type": "text", "text": "< 3", "timestamp": 1798384430527}
+{"type": "text", "text": "0", "timestamp": 1798384430574}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798384430626}
+{"type": "text", "text": "id", "timestamp": 1798384430727}
+{"type": "text", "text": "\":\"", "timestamp": 1798384430728}
+{"type": "text", "text": "T", "timestamp": 1798384430774}
+{"type": "text", "text": "9", "timestamp": 1798384430824}
+{"type": "text", "text": "9", "timestamp": 1798384430874}
+{"type": "text", "text": "C", "timestamp": 1798384430923}
+{"type": "text", "text": "\",\"", "timestamp": 1798384430972}
+{"type": "text", "text": "resultado", "timestamp": 1798384431021}
+{"type": "text", "text": "\":\"", "timestamp": 1798384431073}
+{"type": "text", "text": "NO", "timestamp": 1798384431122}
+{"type": "text", "text": "_SIGN", "timestamp": 1798384431173}
+{"type": "text", "text": "IFIC", "timestamp": 1798384431223}
+{"type": "text", "text": "ATIVO", "timestamp": 1798384431272}
+{"type": "text", "text": "\",\"", "timestamp": 1798384431322}
+{"type": "text", "text": "just", "timestamp": 1798384431371}
+{"type": "text", "text": "ificacion", "timestamp": 1798384431424}
+{"type": "text", "text": "\":\"", "timestamp": 1798384431473}
+{"type": "text", "text": "p", "timestamp": 1798384431524}
+{"type": "text", "text": "_valor", "timestamp": 1798384431574}
+{"type": "text", "text": " (", "timestamp": 1798384431622}
+{"type": "text", "text": "0", "timestamp": 1798384431674}
+{"type": "text", "text": ".", "timestamp": 1798384431721}
+{"type": "text", "text": "7", "timestamp": 1798384431773}
+{"type": "text", "text": ")", "timestamp": 1798384431823}
+{"type": "text", "text": " >=", "timestamp": 1798384431874}
+{"type": "text", "text": " 0", "timestamp": 1798384431974}
+{"type": "text", "text": ".", "timestamp": 1798384432024}
+{"type": "text", "text": "0", "timestamp": 1798384432074}
+{"type": "text", "text": "5", "timestamp": 1798384432122}
+{"type": "text", "text": " y", "timestamp": 1798384432173}
+{"type": "text", "text": " n", "timestamp": 1798384432223}
+{"type": "text", "text": "_oper", "timestamp": 1798384432274}
+{"type": "text", "text": "aciones", "timestamp": 1798384432325}
+{"type": "text", "text": " >=", "timestamp": 1798384432374}
+{"type": "text", "text": " 3", "timestamp": 1798384432473}
+{"type": "text", "text": "0", "timestamp": 1798384432523}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798384432574}
+{"type": "text", "text": "id", "timestamp": 1798384432674}
+{"type": "text", "text": "\":\"", "timestamp": 1798384432674}
+{"type": "text", "text": "T", "timestamp": 1798384432722}
+{"type": "text", "text": "5", "timestamp": 1798384432772}
+{"type": "text", "text": "1", "timestamp": 1798384432824}
+{"type": "text", "text": "D", "timestamp": 1798384432926}
+{"type": "text", "text": "\",\"", "timestamp": 1798384432926}
+{"type": "text", "text": "resultado", "timestamp": 1798384432972}
+{"type": "text", "text": "\":\"", "timestamp": 1798384433023}
+{"type": "text", "text": "NO", "timestamp": 1798384433071}
+{"type": "text", "text": "_SIGN", "timestamp": 1798384433123}
+{"type": "text", "text": "IFIC", "timestamp": 1798384433172}
+{"type": "text", "text": "ATIVO", "timestamp": 1798384433224}
+{"type": "text", "text": "\",\"", "timestamp": 1798384433274}
+{"type": "text", "text": "just", "timestamp": 1798384433325}
+{"type": "text", "text": "ificacion", "timestamp": 1798384433374}
+{"type": "text", "text": "\":\"", "timestamp": 1798384433424}
+{"type": "text", "text": "p", "timestamp": 1798384433473}
+{"type": "text", "text": "_valor", "timestamp": 1798384433522}
+{"type": "text", "text": " (", "timestamp": 1798384433571}
+{"type": "text", "text": "0", "timestamp": 1798384433622}
+{"type": "text", "text": ".", "timestamp": 1798384433672}
+{"type": "text", "text": "2", "timestamp": 1798384433723}
+{"type": "text", "text": ")", "timestamp": 1798384433772}
+{"type": "text", "text": " >=", "timestamp": 1798384433824}
+{"type": "text", "text": " 0", "timestamp": 1798384433921}
+{"type": "text", "text": ".", "timestamp": 1798384433971}
+{"type": "text", "text": "0", "timestamp": 1798384434021}
+{"type": "text", "text": "5", "timestamp": 1798384434072}
+{"type": "text", "text": " y", "timestamp": 1798384434121}
+{"type": "text", "text": " n", "timestamp": 1798384434173}
+{"type": "text", "text": "_oper", "timestamp": 1798384434221}
+{"type": "text", "text": "aciones", "timestamp": 1798384434274}
+{"type": "text", "text": " >=", "timestamp": 1798384434320}
+{"type": "text", "text": " 3", "timestamp": 1798384434421}
+{"type": "text", "text": "0", "timestamp": 1798384434469}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798384434518}
+{"type": "text", "text": "id", "timestamp": 1798384434617}
+{"type": "text", "text": "\":\"", "timestamp": 1798384434618}
+{"type": "text", "text": "T", "timestamp": 1798384434667}
+{"type": "text", "text": "1", "timestamp": 1798384434722}
+{"type": "text", "text": "6", "timestamp": 1798384434787}
+{"type": "text", "text": "E", "timestamp": 1798384434896}
+{"type": "text", "text": "\",\"", "timestamp": 1798384434896}
+{"type": "text", "text": "resultado", "timestamp": 1798384434953}
+{"type": "text", "text": "\":\"", "timestamp": 1798384435007}
+{"type": "text", "text": "SIGN", "timestamp": 1798384435058}
+{"type": "text", "text": "IFIC", "timestamp": 1798384435109}
+{"type": "text", "text": "ATIVO", "timestamp": 1798384435163}
+{"type": "text", "text": "\",\"", "timestamp": 1798384435213}
+{"type": "text", "text": "just", "timestamp": 1798384435264}
+{"type": "text", "text": "ificacion", "timestamp": 1798384435315}
+{"type": "text", "text": "\":\"", "timestamp": 1798384435370}
+{"type": "text", "text": "p", "timestamp": 1798384435421}
+{"type": "text", "text": "_valor", "timestamp": 1798384435472}
+{"type": "text", "text": " (", "timestamp": 1798384435524}
+{"type": "text", "text": "0", "timestamp": 1798384435576}
+{"type": "text", "text": ".", "timestamp": 1798384435632}
+{"type": "text", "text": "0", "timestamp": 1798384435687}
+{"type": "text", "text": "2", "timestamp": 1798384435743}
+{"type": "text", "text": ")", "timestamp": 1798384435801}
+{"type": "text", "text": " ", "timestamp": 1798384435910}
+{"type": "text", "text": "< 0", "timestamp": 1798384435963}
+{"type": "text", "text": ".", "timestamp": 1798384436018}
+{"type": "text", "text": "0", "timestamp": 1798384436069}
+{"type": "text", "text": "5", "timestamp": 1798384436125}
+{"type": "text", "text": "\"}", "timestamp": 1798384436178}
+{"type": "text", "text": "]}", "timestamp": 1798384436231}
+{"type": "result", "session_id": "local-bb5611e614013dec409f53e52934e0b6406314c0da604b5e4186d9a879a740ff", "exit_code": 0, "text": "{\"registros\":[{\"id\":\"T36A\",\"resultado\":\"INSUFICIENTE\",\"justificacion\":\"n_operaciones (29) < 30\"},{\"id\":\"T39B\",\"resultado\":\"INSUFICIENTE\",\"justificacion\":\"n_operaciones (25) < 30\"},{\"id\":\"T99C\",\"resultado\":\"NO_SIGNIFICATIVO\",\"justificacion\":\"p_valor (0.7) >= 0.05 y n_operaciones >= 30\"},{\"id\":\"T51D\",\"resultado\":\"NO_SIGNIFICATIVO\",\"justificacion\":\"p_valor (0.2) >= 0.05 y n_operaciones >= 30\"},{\"id\":\"T16E\",\"resultado\":\"SIGNIFICATIVO\",\"justificacion\":\"p_valor (0.02) < 0.05\"}]}", "tokens": {"input": 1276, "output": 173, "total": 1449, "cache_read": 764, "cache_write": 0}, "duration_ms": 10443, "timestamp": 1798384436374}

@@ -1,0 +1,31 @@
+{"t": 1798339379.2923355, "m": "GET", "path": "/api/v1/models", "client": "127.0.0.1"}
+{"t": 1798339379.2933679, "m": "GET", "path": "/v1/models/mock-model", "client": "127.0.0.1"}
+{"t": 1798339379.2941244, "m": "GET", "path": "/v1/models", "client": "127.0.0.1"}
+{"t": 1798339379.3055027, "m": "POST", "path": "/api/show", "client": "127.0.0.1", "model": null, "stream": false, "n_messages": 0, "n_tools": 0, "tool_names": [], "body_bytes": 21, "system_bytes": 0, "has_auth_header": true, "user_sha256_12": "e3b0c44298fc", "user_len": 0, "note": "ruta no soportada"}
+{"t": 1798339379.3374856, "m": "POST", "path": "/v1/chat/completions", "client": "127.0.0.1", "model": "mock-model", "stream": true, "n_messages": 2, "n_tools": 0, "tool_names": [], "body_bytes": 4396, "system_bytes": 4033, "has_auth_header": true, "user_sha256_12": "54a3c131a0c8", "user_len": 130, "mode": "ok"}
+{"t": 1798339381.214449, "m": "GET", "path": "/api/v1/models", "client": "127.0.0.1"}
+{"t": 1798339381.2152941, "m": "GET", "path": "/v1/models/mock-model", "client": "127.0.0.1"}
+{"t": 1798339381.2159183, "m": "GET", "path": "/v1/models", "client": "127.0.0.1"}
+{"t": 1798339381.2272546, "m": "POST", "path": "/api/show", "client": "127.0.0.1", "model": null, "stream": false, "n_messages": 0, "n_tools": 0, "tool_names": [], "body_bytes": 21, "system_bytes": 0, "has_auth_header": true, "user_sha256_12": "e3b0c44298fc", "user_len": 0, "note": "ruta no soportada"}
+{"t": 1798339381.262319, "m": "POST", "path": "/v1/chat/completions", "client": "127.0.0.1", "model": "mock-model", "stream": true, "n_messages": 2, "n_tools": 0, "tool_names": [], "body_bytes": 4359, "system_bytes": 4033, "has_auth_header": true, "user_sha256_12": "1bfabc1c1da7", "user_len": 93, "mode": "badjson"}
+{"t": 1798339383.1385224, "m": "GET", "path": "/api/v1/models", "client": "127.0.0.1"}
+{"t": 1798339383.1394322, "m": "GET", "path": "/v1/models/mock-model", "client": "127.0.0.1"}
+{"t": 1798339383.140121, "m": "GET", "path": "/v1/models", "client": "127.0.0.1"}
+{"t": 1798339383.1508164, "m": "POST", "path": "/api/show", "client": "127.0.0.1", "model": null, "stream": false, "n_messages": 0, "n_tools": 0, "tool_names": [], "body_bytes": 21, "system_bytes": 0, "has_auth_header": true, "user_sha256_12": "e3b0c44298fc", "user_len": 0, "note": "ruta no soportada"}
+{"t": 1798339383.182454, "m": "POST", "path": "/v1/chat/completions", "client": "127.0.0.1", "model": "mock-model", "stream": true, "n_messages": 2, "n_tools": 0, "tool_names": [], "body_bytes": 4357, "system_bytes": 4033, "has_auth_header": true, "user_sha256_12": "991c0755bd27", "user_len": 91, "mode": "error"}
+{"t": 1798339383.1981268, "m": "POST", "path": "/v1/chat/completions", "client": "127.0.0.1", "model": "mock-model", "stream": false, "n_messages": 2, "n_tools": 0, "tool_names": [], "body_bytes": 4303, "system_bytes": 4033, "has_auth_header": true, "user_sha256_12": "991c0755bd27", "user_len": 91, "mode": "error"}
+{"t": 1798339385.615127, "m": "POST", "path": "/v1/chat/completions", "client": "127.0.0.1", "model": "mock-model", "stream": true, "n_messages": 2, "n_tools": 0, "tool_names": [], "body_bytes": 4357, "system_bytes": 4033, "has_auth_header": true, "user_sha256_12": "991c0755bd27", "user_len": 91, "mode": "error"}
+{"t": 1798339391.4465258, "m": "POST", "path": "/v1/chat/completions", "client": "127.0.0.1", "model": "mock-model", "stream": true, "n_messages": 2, "n_tools": 0, "tool_names": [], "body_bytes": 4357, "system_bytes": 4033, "has_auth_header": true, "user_sha256_12": "991c0755bd27", "user_len": 91, "mode": "error"}
+{"t": 1798339407.7141066, "m": "POST", "path": "/v1/chat/completions", "client": "127.0.0.1", "model": "mock-model", "stream": true, "n_messages": 2, "n_tools": 0, "tool_names": [], "body_bytes": 4357, "system_bytes": 4033, "has_auth_header": true, "user_sha256_12": "991c0755bd27", "user_len": 91, "mode": "error"}
+{"t": 1798339410.7426326, "m": "POST", "path": "/v1/chat/completions", "client": "127.0.0.1", "model": "mock-model", "stream": true, "n_messages": 2, "n_tools": 0, "tool_names": [], "body_bytes": 4357, "system_bytes": 4033, "has_auth_header": true, "user_sha256_12": "991c0755bd27", "user_len": 91, "mode": "error"}
+{"t": 1798339415.1680973, "m": "POST", "path": "/v1/chat/completions", "client": "127.0.0.1", "model": "mock-model", "stream": true, "n_messages": 2, "n_tools": 0, "tool_names": [], "body_bytes": 4357, "system_bytes": 4033, "has_auth_header": true, "user_sha256_12": "991c0755bd27", "user_len": 91, "mode": "error"}
+{"t": 1798339428.356214, "m": "GET", "path": "/api/v1/models", "client": "127.0.0.1"}
+{"t": 1798339428.3572874, "m": "GET", "path": "/v1/models/mock-model", "client": "127.0.0.1"}
+{"t": 1798339428.3580127, "m": "GET", "path": "/v1/models", "client": "127.0.0.1"}
+{"t": 1798339428.3693306, "m": "POST", "path": "/api/show", "client": "127.0.0.1", "model": null, "stream": false, "n_messages": 0, "n_tools": 0, "tool_names": [], "body_bytes": 21, "system_bytes": 0, "has_auth_header": true, "user_sha256_12": "e3b0c44298fc", "user_len": 0, "note": "ruta no soportada"}
+{"t": 1798339428.403251, "m": "POST", "path": "/v1/chat/completions", "client": "127.0.0.1", "model": "mock-model", "stream": true, "n_messages": 2, "n_tools": 0, "tool_names": [], "body_bytes": 4356, "system_bytes": 4033, "has_auth_header": true, "user_sha256_12": "97929ef80334", "user_len": 90, "mode": "slow"}
+{"t": 1798339448.540572, "m": "GET", "path": "/api/v1/models", "client": "127.0.0.1"}
+{"t": 1798339448.5413904, "m": "GET", "path": "/v1/models/mock-model", "client": "127.0.0.1"}
+{"t": 1798339448.5419998, "m": "GET", "path": "/v1/models", "client": "127.0.0.1"}
+{"t": 1798339448.552432, "m": "POST", "path": "/api/show", "client": "127.0.0.1", "model": null, "stream": false, "n_messages": 0, "n_tools": 0, "tool_names": [], "body_bytes": 21, "system_bytes": 0, "has_auth_header": true, "user_sha256_12": "e3b0c44298fc", "user_len": 0, "note": "ruta no soportada"}
+{"t": 1798339448.5838168, "m": "POST", "path": "/v1/chat/completions", "client": "127.0.0.1", "model": "mock-model", "stream": true, "n_messages": 2, "n_tools": 0, "tool_names": [], "body_bytes": 4356, "system_bytes": 4033, "has_auth_header": true, "user_sha256_12": "97929ef80334", "user_len": 90, "mode": "slow"}

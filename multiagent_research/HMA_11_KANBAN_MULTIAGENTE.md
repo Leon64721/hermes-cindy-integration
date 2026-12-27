@@ -1,0 +1,10 @@
+# HMA-11 — Kanban multiagente (análisis documental + código local; estado: PASS documental, SIN EJECUCIÓN)
+- **Qué es:** sistema **persistente** de coordinación (SQLite por tablero), ciclo `ready → running → review/blocked → done/archived`, tarjetas con asignado, dependencias, comentarios, adjuntos y revisión. Un **dispatcher** lanza `hermes -p <asignado> chat -q <prompt>` por tarjeta en su propio espacio de trabajo, con variables `HERMES_KANBAN_*`. El toolset `kanban` es opt-in y solo se activa en procesos lanzados por el dispatcher.
+- **delegate_task vs Kanban:** `delegate_task` = hijos temporales **en el mismo proceso**, vida de la sesión, sin persistencia (`/stop` o cierre los detiene); Kanban = tareas **durables**, procesos separados por tarjeta (el aislamiento de SO es mayor), trazabilidad y reanudación; coste de mantenimiento y de riesgo mayor (dispatcher residente).
+- **Riesgos para nosotros:** `kanban.dispatch_in_gateway=True` por defecto: el dispatcher vive en el gateway; nuestro gateway del adaptador es `--sessions-only` (no dispara cron; no se verificó que tampoco despache Kanban) → **no se activa**. Asignados que no resuelven quedan en `ready` (no se ejecutan por fallback). Los workers lanzan `hermes` completo con su propio HERMES_HOME/perfil: cada perfil nuevo dispara la preparación de entorno vista en HMA-07.
+- **Preguntas de Cindy:** crear tarea, consultar, recibir entregables, pedir correcciones, aprobar/rechazar, cancelar y reanudar tras reinicio son operaciones soportadas por el modelo de datos (SQLite persistente + lease/claim); **no probadas**.
+- **Decisión:** no se creó ni siquiera un tablero sintético (el uso de Kanban necesita un perfil/home preparado; ver incidente HMA-07). Estado: **NOT_TESTED**; prioridad baja frente a `delegate_task` temporal.
+
+
+## Corrección 2026-12-27
+`gateway.log` de la sesión (--sessions-only) muestra *"holding singleton dispatcher lock"*: el gateway que usa nuestra CLI **ya mantiene el despachador de Kanban** (tablero vacío, no despacha nada). Kanban sigue NOT_TESTED y no se habilita.

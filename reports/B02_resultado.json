@@ -1,0 +1,31 @@
+﻿{
+    "id":  "B02",
+    "fecha":  "2026-12-26T21:16:44",
+    "usuario_es_admin_grupo":  false,
+    "nivel_integridad_sid":  "S-1-16-8192",
+    "procesos":  [
+                     {
+                         "proceso":  "explorer",
+                         "pid":  18572,
+                         "tipo_token":  "DEFAULT"
+                     },
+                     {
+                         "proceso":  "Cindy",
+                         "pid":  3812,
+                         "tipo_token":  "sin_token"
+                     },
+                     {
+                         "proceso":  "ollama",
+                         "pid":  3856,
+                         "tipo_token":  "DEFAULT"
+                     },
+                     {
+                         "proceso":  "powershell",
+                         "pid":  9464,
+                         "tipo_token":  "DEFAULT"
+                     }
+                 ],
+    "uac_EnableLUA":  1,
+    "status":  "PASS",
+    "nota":  "Sesion estandar: se puede continuar con B01 y siguientes."
+}

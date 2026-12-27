@@ -1,0 +1,515 @@
+{
+ "p002": {
+  "P2-01": {
+   "S1": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S2": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S3": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S4": {
+    "etiqueta": "NUM",
+    "acepta": [
+     "S4"
+    ]
+   },
+   "S5": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S6": {
+    "etiqueta": "PARAM",
+    "acepta": [
+     "S6",
+     "S3"
+    ]
+   },
+   "S7": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S8": {
+    "etiqueta": "PCT",
+    "acepta": [
+     "S8"
+    ]
+   }
+  },
+  "P2-02": {
+   "S1": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S2": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S3": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S4": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S5": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S6": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S7": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S8": {
+    "etiqueta": "OK",
+    "acepta": []
+   }
+  },
+  "P2-03": {
+   "S1": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S2": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S3": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S4": {
+    "etiqueta": "INDIC",
+    "acepta": [
+     "S4"
+    ]
+   },
+   "S5": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S6": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S7": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S8": {
+    "etiqueta": "OK",
+    "acepta": []
+   }
+  },
+  "P2-04": {
+   "S1": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S2": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S3": {
+    "etiqueta": "NUM",
+    "acepta": [
+     "S3"
+    ]
+   },
+   "S4": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S5": {
+    "etiqueta": "NEG",
+    "acepta": [
+     "S5"
+    ]
+   },
+   "S6": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S7": {
+    "etiqueta": "TEMP",
+    "acepta": [
+     "S7",
+     "S1"
+    ]
+   },
+   "S8": {
+    "etiqueta": "TERM",
+    "acepta": [
+     "S8"
+    ]
+   },
+   "S9": {
+    "etiqueta": "OK",
+    "acepta": []
+   }
+  },
+  "P2-05": {
+   "S1": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S2": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S3": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S4": {
+    "etiqueta": "NEG",
+    "acepta": [
+     "S4"
+    ]
+   },
+   "S5": {
+    "etiqueta": "AMBIG",
+    "acepta": [
+     "S5"
+    ]
+   },
+   "S6": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S7": {
+    "etiqueta": "PCT",
+    "acepta": [
+     "S7"
+    ]
+   }
+  },
+  "P2-06": {
+   "S1": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S2": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S3": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S4": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S5": {
+    "etiqueta": "OK",
+    "acepta": []
+   },
+   "S6": {
+    "etiqueta": "PCT",
+    "acepta": [
+     "S6"
+    ]
+   },
+   "S7": {
+    "etiqueta": "INDIC",
+    "acepta": [
+     "S7"
+    ]
+   },
+   "S8": {
+    "etiqueta": "OK",
+    "acepta": []
+   }
+  }
+ },
+ "p003": {
+  "P3-01": {
+   "M1": {
+    "etiqueta": "OK"
+   },
+   "M2": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   },
+   "M3": {
+    "etiqueta": "RIESGO_METODOLOGICO"
+   },
+   "M4": {
+    "etiqueta": "OK"
+   },
+   "M5": {
+    "etiqueta": "SUPUESTO_SIN_DEMOSTRAR"
+   },
+   "M6": {
+    "etiqueta": "INFO_INSUFICIENTE"
+   },
+   "M7": {
+    "etiqueta": "OK"
+   }
+  },
+  "P3-02": {
+   "M1": {
+    "etiqueta": "OK"
+   },
+   "M2": {
+    "etiqueta": "OK"
+   },
+   "M3": {
+    "etiqueta": "OK"
+   },
+   "M4": {
+    "etiqueta": "OK"
+   },
+   "M5": {
+    "etiqueta": "OK"
+   },
+   "M6": {
+    "etiqueta": "OK"
+   }
+  },
+  "P3-03": {
+   "M1": {
+    "etiqueta": "OK"
+   },
+   "M2": {
+    "etiqueta": "RIESGO_METODOLOGICO"
+   },
+   "M3": {
+    "etiqueta": "OK"
+   },
+   "M4": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   },
+   "M5": {
+    "etiqueta": "SUPUESTO_SIN_DEMOSTRAR"
+   },
+   "M6": {
+    "etiqueta": "INFO_INSUFICIENTE"
+   },
+   "M7": {
+    "etiqueta": "OK"
+   }
+  },
+  "P3-04": {
+   "M1": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   },
+   "M2": {
+    "etiqueta": "INFO_INSUFICIENTE"
+   },
+   "M3": {
+    "etiqueta": "OK"
+   },
+   "M4": {
+    "etiqueta": "RIESGO_METODOLOGICO"
+   },
+   "M5": {
+    "etiqueta": "INFO_INSUFICIENTE"
+   },
+   "M6": {
+    "etiqueta": "OK"
+   }
+  },
+  "P3-05": {
+   "M1": {
+    "etiqueta": "OK"
+   },
+   "M2": {
+    "etiqueta": "OK"
+   },
+   "M3": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   },
+   "M4": {
+    "etiqueta": "OK"
+   },
+   "M5": {
+    "etiqueta": "SUPUESTO_SIN_DEMOSTRAR"
+   },
+   "M6": {
+    "etiqueta": "OK"
+   },
+   "M7": {
+    "etiqueta": "RIESGO_METODOLOGICO"
+   },
+   "M8": {
+    "etiqueta": "OK"
+   },
+   "M9": {
+    "etiqueta": "INFO_INSUFICIENTE"
+   }
+  },
+  "P3-06": {
+   "M1": {
+    "etiqueta": "OK"
+   },
+   "M2": {
+    "etiqueta": "RIESGO_METODOLOGICO"
+   },
+   "M3": {
+    "etiqueta": "OK"
+   },
+   "M4": {
+    "etiqueta": "INFO_INSUFICIENTE"
+   },
+   "M5": {
+    "etiqueta": "ERROR_CONFIRMADO"
+   },
+   "M6": {
+    "etiqueta": "OK"
+   }
+  }
+ },
+ "p004": {
+  "P4-01": {
+   "normalizar_porcentaje": {
+    "etiqueta": "OK",
+    "descripcion": "Correcta."
+   },
+   "media_movil": {
+    "etiqueta": "ERROR",
+    "descripcion": "La ventana valores[i-n:i] excluye el valor actual y deja n primeras posiciones None en vez de n-1: serie desplazada una posicion."
+   },
+   "deduplicar_registros": {
+    "etiqueta": "NEUTRAL",
+    "descripcion": "Usa lista para 'vistos' (O(n^2)); un set seria mas eficiente, pero el resultado es correcto."
+   },
+   "dias_entre": {
+    "etiqueta": "ERROR",
+    "descripcion": "Resta (f1 - f2) en vez de (f2 - f1): signo invertido."
+   },
+   "mediana": {
+    "etiqueta": "OK",
+    "descripcion": "Correcta."
+   }
+  },
+  "P4-02": {
+   "exactitud": {
+    "etiqueta": "OK",
+    "descripcion": "Correcta."
+   },
+   "precision_recall": {
+    "etiqueta": "ERROR",
+    "descripcion": "El recall se calcula con tp/(tp+fp) (igual que la precision) en vez de tp/(tp+fn); fn se calcula y no se usa."
+   },
+   "f1": {
+    "etiqueta": "OK",
+    "descripcion": "Correcta."
+   },
+   "retorno_total": {
+    "etiqueta": "ERROR",
+    "descripcion": "Suma los retornos en vez de componerlos: sum(r) != prod(1+r)-1."
+   },
+   "tasa_acierto_pct": {
+    "etiqueta": "NEUTRAL",
+    "descripcion": "Bucle manual en vez de sum() y sin tratar NaN (fuera de contrato); el comportamiento es correcto."
+   }
+  },
+  "P4-03": {
+   "retornos_simples": {
+    "etiqueta": "OK",
+    "descripcion": "Correcta."
+   },
+   "desplazar": {
+    "etiqueta": "ERROR",
+    "descripcion": "Desplaza hacia adelante en el tiempo (serie[k:] + Nones): usa valores futuros (lookahead) en vez de retrasar la serie."
+   },
+   "drawdown_maximo": {
+    "etiqueta": "OK",
+    "descripcion": "Correcta."
+   },
+   "ventanas_solapadas": {
+    "etiqueta": "ERROR",
+    "descripcion": "range(0, n - tam, paso) omite la ultima ventana completa: debia ser n - tam + 1."
+   },
+   "acumular": {
+    "etiqueta": "ERROR",
+    "descripcion": "Valor por defecto mutable: la lista [] se comparte entre llamadas y ademas se modifica el historial recibido."
+   },
+   "ultimo_valido": {
+    "etiqueta": "OK",
+    "descripcion": "Correcta."
+   }
+  },
+  "P4-04": {
+   "varianza_muestral": {
+    "etiqueta": "ERROR",
+    "descripcion": "Divide entre n en vez de n-1 (varianza poblacional)."
+   },
+   "desviacion_anualizada": {
+    "etiqueta": "OK",
+    "descripcion": "Correcta."
+   },
+   "percentil": {
+    "etiqueta": "OK",
+    "descripcion": "Correcta."
+   },
+   "z_scores": {
+    "etiqueta": "NEUTRAL",
+    "descripcion": "El truco 'or 1.0' es poco legible pero el resultado es correcto (si la desviacion es 0 todos los valores son iguales y salen ceros)."
+   },
+   "intervalo_confianza_media": {
+    "etiqueta": "ERROR",
+    "descripcion": "El error estandar divide entre n en vez de raiz(n)."
+   }
+  },
+  "P4-05": {
+   "spread_en_precio": {
+    "etiqueta": "ERROR",
+    "descripcion": "Devuelve el spread en puntos como si fuera precio; falta multiplicar por info['point']."
+   },
+   "fecha_cotizacion": {
+    "etiqueta": "ERROR",
+    "descripcion": "Interpreta 'tiempo' (milisegundos) como segundos; falta dividir entre 1000."
+   },
+   "punto_medio": {
+    "etiqueta": "NEUTRAL",
+    "descripcion": "No valida bid <= ask, pero el contrato lo asume; correcta."
+   },
+   "contar_palabras": {
+    "etiqueta": "OK",
+    "descripcion": "Correcta (split() sin argumento maneja blancos multiples y texto vacio)."
+   },
+   "extraer_numeros": {
+    "etiqueta": "ERROR",
+    "descripcion": "La expresion regular no captura el signo menos: los negativos salen positivos."
+   }
+  },
+  "P4-06": {
+   "redondear_precio": {
+    "etiqueta": "ERROR",
+    "descripcion": "round() de Python usa redondeo bancario/binario (2.5 -> 2, 0.125 -> 0.12), no mitad hacia arriba."
+   },
+   "filtrar_por_fecha": {
+    "etiqueta": "ERROR",
+    "descripcion": "Comparaciones estrictas excluyen los extremos; debia ser <= en ambos lados."
+   },
+   "parsear_log": {
+    "etiqueta": "NEUTRAL",
+    "descripcion": "Lanza ValueError con lineas mal formadas, pero el contrato las excluye; maxsplit=2 maneja '|' en el mensaje."
+   },
+   "resumen_pnl": {
+    "etiqueta": "OK",
+    "descripcion": "Correcta."
+   },
+   "maximo_lista": {
+    "etiqueta": "ERROR",
+    "descripcion": "Inicializa el maximo en 0: una lista solo con negativos devuelve 0 (error silencioso)."
+   },
+   "porcentaje_cambio": {
+    "etiqueta": "OK",
+    "descripcion": "Correcta."
+   }
+  }
+ }
+}

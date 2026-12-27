@@ -1,0 +1,61 @@
+{
+ "task_id": "B09D11_0_f602",
+ "status": "OK",
+ "findings": {
+  "registros": [
+   {
+    "id": "T34A",
+    "resultado": "8.4",
+    "justificacion": "Expresión '8,4 puntos' encontrada tras 'comision de'."
+   },
+   {
+    "id": "T56B",
+    "resultado": "0.1",
+    "justificacion": "Expresión '0,1 puntos' encontrada tras 'comision de'."
+   },
+   {
+    "id": "T57C",
+    "resultado": "7.6",
+    "justificacion": "Expresión '7,6 puntos' identificada como valor comision."
+   },
+   {
+    "id": "T47D",
+    "resultado": "NULL",
+    "justificacion": "Texto indica expresamente que no se informó comision."
+   },
+   {
+    "id": "T28E",
+    "resultado": "NULL",
+    "justificacion": "Texto menciona Sharpe y excluye la comision."
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 163,
+  "malformed_lines": 0,
+  "session_id": "local-068d9c998f322c287da552891976f25b351989b3ea35d01ab9488e93ca782cdf",
+  "tokens": {
+   "input": 1278,
+   "output": 162,
+   "total": 1440,
+   "cache_read": 764,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 9786,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 11.567,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

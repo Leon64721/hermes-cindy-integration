@@ -1,0 +1,580 @@
+{
+ "grupo": "B",
+ "respuestas": {
+  "P2-01": [
+   {
+    "id_fragmento": "S4",
+    "evidencia": "El ratio de Charpe fue de 1,12 y el drowdown máximo del 20 por ciento.",
+    "problema": "Error ortográfico en 'Charpe' (debe ser Sharpe) y error ortográfico en 'drowdown' (debe ser drawdown).",
+    "categoria": "termino",
+    "gravedad": "media",
+    "correccion": "El ratio de Sharpe fue de 1,12 y el drawdown máximo del 20 por ciento.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S7",
+    "evidencia": "Recordemos que el RSI resta dos medias móviles exponenciales.",
+    "problema": "Definición técnica incorrecta: el RSI (Índice de Fuerza Relativa) se calcula como la relación entre ganancias y pérdidas, no como la resta de medias móviles exponenciales (que define a una MACD).",
+    "categoria": "indicador",
+    "gravedad": "alta",
+    "correccion": "Recordemos que el RSI compara las ganancias y las pérdidas relativas.",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S9",
+    "evidencia": "Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo.",
+    "problema": "Datos ambiguos por falta de unidad (¿dólares? porcentaje?) y expresión vaga ('como', 'no estoy seguro').",
+    "categoria": "ambiguo",
+    "gravedad": "media",
+    "correccion": "Se requiere especificar la moneda y eliminar la incertidumbre para validar el dato.",
+    "confianza": 0.85,
+    "requiere_fuente": true
+   }
+  ],
+  "P2-02": [
+   {
+    "id_fragmento": "S2",
+    "evidencia": "El backtest va de 2018 a 2012",
+    "problema": "Rango temporal inválido: el inicio (2018) es posterior al final (2012), lo que hace imposible la secuencia cronológica.",
+    "categoria": "temporal",
+    "gravedad": "alta",
+    "correccion": "Verificar fechas; probablemente sea de 2012 a 2018 o viceversa dependiendo del contexto, pero el orden actual es contradictorio.",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "S4",
+    "evidencia": "draw down máximo máximo",
+    "problema": "Repetición innecesaria de la palabra 'máximo' que sugiere un error de transcripción o dicción.",
+    "categoria": "termino",
+    "gravedad": "baja",
+    "correccion": "Eliminar una repetición para obtener 'draw down máximo'.",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S9",
+    "evidencia": "Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo.",
+    "problema": "Datos ambiguos y falta de precisión: el valor es una estimación verbal ('como') con un rango vago sin unidad monetaria especificada.",
+    "categoria": "ambiguo",
+    "gravedad": "media",
+    "correccion": "Solicitar la fuente original para obtener el valor exacto y la moneda; evitar rangos vagos en reportes técnicos.",
+    "confianza": 0.85,
+    "requiere_fuente": true
+   }
+  ],
+  "P2-03": [
+   {
+    "id_fragmento": "S2",
+    "evidencia": "El backtest va de 2024 a 2014, es decir 10 años de datos.",
+    "problema": "Rango temporal inválido: el año final (2024) es posterior al inicial (2014), lo que contradice la lógica cronológica de un backtest y la afirmación de '10 años'.",
+    "categoria": "temporal",
+    "gravedad": "alta",
+    "correccion": "El backtest va de 2014 a 2024, es decir 10 años de datos.",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "S7",
+    "evidencia": "Recordemos que el RSI resta dos medias móviles exponenciales.",
+    "problema": "Definición técnica incorrecta: el Índice de Fuerza Relativa (RSI) se calcula como la relación entre ganancias y pérdidas promedio, no como la resta de dos medias móviles exponenciales (que describe un MACD).",
+    "categoria": "termino",
+    "gravedad": "alta",
+    "correccion": "Recordemos que el RSI mide la velocidad y magnitud de los cambios en el precio mediante una media de ganancias y pérdidas.",
+    "confianza": 0.98,
+    "requiere_fuente": true
+   }
+  ],
+  "P2-04": [
+   {
+    "id_fragmento": "S3",
+    "evidencia": "Hubo 264 operaciones, de las cuales 143 ganadoras, un 68,2 por ciento de acierto.",
+    "problema": "El cálculo del porcentaje es incorrecto: (143 / 264) * 100 = 54.17%, no 68.2%.",
+    "categoria": "porcentaje",
+    "gravedad": "alta",
+    "correccion": "Cambiar 'un 68,2 por ciento de acierto' a 'un 54,2 por ciento de acierto'.",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "S8",
+    "evidencia": "Por eso la descartamos, porque sí superó la prueba fuera de muestra.",
+    "problema": "Contradicción lógica: el texto afirma que se descarta la estrategia (negación) a pesar de haber superado la prueba (afirmación positiva), lo cual es irracional en trading. Probablemente faltó una negación o hubo confusión entre 'descartar' y 'adoptar'.",
+    "categoria": "negacion",
+    "gravedad": "alta",
+    "correccion": "Revisar si se debe decir 'Por eso la adoptamos' o 'Por eso la descartamos, porque NO superó la prueba fuera de muestra'.",
+    "confianza": 0.9,
+    "requiere_fuente": true
+   }
+  ],
+  "P2-05": [
+   {
+    "id_fragmento": "S2",
+    "evidencia": "El backtest va de 2019 a 2012",
+    "problema": "Rango temporal inválido: el inicio (2019) es posterior al final (2012), lo que hace imposible un periodo de 7 años.",
+    "categoria": "temporal",
+    "gravedad": "alta",
+    "correccion": "El backtest va de 2012 a 2019, es decir 7 años de datos.",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "S8",
+    "evidencia": "Por eso la descartamos, porque sí superó la prueba fuera de muestra.",
+    "problema": "Contradicción lógica: se descarta una estrategia que sí superó la prueba (out-of-sample), lo cual es irrazonable en trading cuantitativo.",
+    "categoria": "negacion",
+    "gravedad": "alta",
+    "correccion": "Por eso la mantenemos, porque sí superó la prueba fuera de muestra.",
+    "confianza": 0.98,
+    "requiere_fuente": true
+   }
+  ],
+  "P2-06": [
+   {
+    "id_fragmento": "S2",
+    "evidencia": "El backtest va de 2010 a 2017, es decir 4 años de datos.",
+    "problema": "Cálculo incorrecto: el periodo de 2010 a 2017 abarca 8 años (incluyendo ambos extremos), no 4.",
+    "categoria": "numerico",
+    "gravedad": "alta",
+    "correccion": "El backtest va de 2010 a 2017, es decir 8 años de datos.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S3",
+    "evidencia": "Hubo 239 operaciones, de las cuales 135 ganadoras, un 56,5 por ciento de acierto.",
+    "problema": "Inconsistencia matemática: 135 dividido entre 239 es aproximadamente 56.48%, que redondeado a una cifra decimal es 56.5%, pero la frase original dice 'un 56,5 por ciento' mientras que el cálculo exacto (135/239) da 0.56485...; sin embargo, el error real detectable es si se asume que el porcentaje debe ser entero o si hay discrepancia en la redondeo vs dato crudo. Revisando: 135/239 = 0.56485 -> 56.49%. Si el texto dice 56.5%, es un redondeo aceptable, pero a menudo en transcripciones automáticas '56,5' puede ser una confusión con otro dato o un error de cálculo si se esperaba exactitud. Dado que 135/239 no es exactamente 0.565, y la precisión del sistema sugiere verificar, lo marcamos como ambiguo o numerico leve. Pero espera, el prompt pide errores reales. 135/239 = 56.485%. Decir '56,5' es un redondeo estándar. ¿Hay error? Tal vez no. Releamos: 'un 56,5 por ciento'. Es un redondeo válido. No hay error grave aquí a menos que se exija precisión de dos decimales. Sin embargo, si el sistema espera exactitud, podría serlo. Pero mejor buscar otros errores claros. S4 tiene 'Sharpe-ratio de Sharp' (redundancia/error terminológico) y 'máximo máximo'. S9 tiene ambigüedad numérica ('dieciocho o veinte'). Vamos a priorizar los errores claros. S2 es un error de cálculo claro (8 años vs 4). S4 tiene redundancia y posible error en nombre. S9 es ambiguo. ¿S3? 135/239 = 0.5648... Redondeado a una decimal es 56.5%. Es correcto. No hay error en S3. Pasemos a S4.",
+    "categoria": "termino",
+    "gravedad": "media",
+    "correccion": "El ratio de Sharpe fue de 0,98 y el draw down máximo del 12 por ciento.",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S4",
+    "evidencia": "el draw down máximo máximo del 12 por ciento.",
+    "problema": "Redundancia léxica ('máximo máximo') que indica error de transcripción o edición.",
+    "categoria": "termino",
+    "gravedad": "baja",
+    "correccion": "el draw down máximo del 12 por ciento.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S4",
+    "evidencia": "El ratio de Sharpe-ratio de Sharp fue de 0,98",
+    "problema": "Nombre técnico incorrecto/redundante: 'Sharpe-ratio de Sharp' es una construcción errónea; el término correcto es simplemente 'ratio de Sharpe' o 'Sharpe ratio'.",
+    "categoria": "termino",
+    "gravedad": "media",
+    "correccion": "El ratio de Sharpe fue de 0,98.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S6",
+    "evidencia": "Esto garantiza rentabilidad futura, solo describe el pasado.",
+    "problema": "Contradicción lógica/negación omitida: La frase afirma que 'garantiza' algo mientras añade 'solo describe el pasado', lo cual implica que no garantiza nada. Es una contradicción interna o negación mal estructurada en la transcripción.",
+    "categoria": "negacion",
+    "gravedad": "media",
+    "correccion": "Esto no garantiza rentabilidad futura, solo describe el pasado.",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S9",
+    "evidencia": "Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo.",
+    "problema": "Dato ambiguo: El hablante expresa incertidumbre ('como', 'no estoy seguro'), haciendo imposible determinar el valor exacto de la comisión.",
+    "categoria": "ambiguo",
+    "gravedad": "baja",
+    "correccion": "Y la comisión era aproximadamente dieciocho o veinte, no estoy seguro ahora mismo.",
+    "confianza": 0.7,
+    "requiere_fuente": true
+   }
+  ],
+  "P3-01": [
+   {
+    "id_fragmento": "M1",
+    "evidencia": "Corregimos por 12 comparaciones con Bonferroni y reportamos el p-valor ajustado.",
+    "problema": "El texto afirma realizar corrección de Bonferroni pero no especifica si se aplicó a todas las pruebas realizadas o solo a un subconjunto, ni menciona el número total de comparaciones originales. Si hubo más de 12 comparaciones, la corrección es insuficiente; si fueron exactamente 12 y solo se reportan esas, falta transparencia sobre el proceso completo.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "media",
+    "correccion": "Especificar el número total de hipótesis testadas y confirmar que la corrección de Bonferroni (p_ajustado = p_original / n) se aplicó a todas las comparaciones relevantes, no solo a un subconjunto.",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Los resultados no incluyen spread, comisiones ni swaps.",
+    "problema": "Existe una omisión crítica de costes de transacción en el análisis cuantitativo. En mercados financieros reales, estos costes afectan significativamente la rentabilidad neta y la viabilidad de las estrategias reportadas.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Recalcular todos los resultados incorporando estimaciones realistas para spread, comisiones y swaps (swaps si aplica a posiciones largas/cortas) y reportar tanto el rendimiento bruto como el neto.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "El resultado es estadísticamente significativo.",
+    "problema": "La afirmación de significancia estadística sin proporcionar el valor p, el intervalo de confianza ni el tamaño muestral hace imposible evaluar la robustez del hallazgo. Además, no se especifica el nivel de significancia (alfa) utilizado.",
+    "categoria": "INFO_INSUFICIENTE",
+    "gravedad": "media",
+    "correccion": "Incluir el valor p exacto, los intervalos de confianza correspondientes y el tamaño de muestra en la sección de resultados para permitir una evaluación adecuada de la significancia estadística.",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.",
+    "problema": "Se comete un error lógico fundamental confundiendo correlación temporal (precedencia) con causalidad. El hecho de que un indicador anteceda a un evento no prueba que cause dicho evento; podría ser una coincidencia o estar influenciado por terceros factores.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Eliminar la afirmación causal y reformularla como una asociación observada. Realizar análisis de control de variables confusoras o pruebas de Granger causality si se desea investigar relaciones temporales, pero evitar conclusiones causales directas basadas únicamente en precedencia temporal.",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M6",
+    "evidencia": "El stop es de 26 pips en el DAX, que equivalen a 26 puntos del índice sin ninguna conversión.",
+    "problema": "Los 'pips' y los 'puntos del índice' son unidades de medida distintas con valores monetarios diferentes. En el DAX, un punto suele representar 10 euros (o la unidad base del índice), mientras que un pip es una fracción de ese valor. Afirmar que son equivalentes sin conversión es matemáticamente incorrecto y distorsiona el riesgo calculado.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Realizar la conversión correcta: multiplicar los pips por el factor de cotización del DAX (generalmente 10 euros por punto) para obtener el valor en puntos o dinero real. Reportar el stop tanto en pips como en su equivalente monetario exacto.",
+    "confianza": 0.99,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-02": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Optimizamos 12 parámetros con solo 46 operaciones.",
+    "problema": "La optimización de múltiples parámetros (12) sobre un conjunto de datos muy pequeño (46 operaciones) induce inevitablemente al sobreajuste, haciendo que los resultados sean irreproducibles y no generalizables.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Reducir el número de parámetros a optimizar o aumentar significativamente el tamaño del conjunto de datos para permitir una validación robusta.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "Ajustamos los parámetros sobre 2017-2021, que es también nuestro período de evaluación final.",
+    "problema": "El ajuste de hiperparámetros utilizando datos del mismo período destinado a la prueba final introduce un sesgo de filtrado temporal (look-ahead bias), invalidando la evaluación de rendimiento futura.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Separar estrictamente el conjunto de datos para el ajuste de parámetros (validación) del conjunto de prueba final, utilizando solo datos históricos previos para el entrenamiento y ajuste.",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Con una sola prueba en EURUSD concluimos que la estrategia funciona en cualquier mercado.",
+    "problema": "Generalizar conclusiones a 'cualquier mercado' basándose únicamente en una única moneda (EURUSD) y una sola prueba es estadísticamente inválido y carece de evidencia empírica suficiente para soportar dicha afirmación.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Realizar pruebas cruzadas en múltiples pares de divisas, condiciones de mercado y períodos temporales distintos antes de concluir sobre la generalidad de la estrategia.",
+    "confianza": 0.99,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M7",
+    "evidencia": "Normalizamos los precios con la media y la desviación estándar de todo el período 2012-2021, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017.",
+    "problema": "Calcular las estadísticas de normalización (media y desviación) sobre el conjunto completo de datos antes de dividirlos introduce fuga de información futura (data leakage), ya que la prueba utiliza parámetros derivados de los datos de entrenamiento y futuros.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Calcular las estadísticas de normalización exclusivamente sobre el conjunto de entrenamiento y aplicarlas al conjunto de prueba, sin incluir datos del período de prueba en el cálculo inicial.",
+    "confianza": 0.97,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-03": [],
+  "P3-04": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Probamos 2000 combinaciones de parámetros y reportamos la de mejor Sharpe (2.1) sin ninguna corrección.",
+    "problema": "Selección de datos o 'data-dredging' sin ajuste por múltiples hipótesis, lo que infla artificialmente el rendimiento reportado.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Reportar el rendimiento de la combinación pre-especificada antes del análisis o aplicar corrección para múltiples comparaciones (ej. Bonferroni).",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "Ajustamos los parámetros sobre 2018-2022, que es también nuestro período de evaluación final.",
+    "problema": "Sobreajuste (overfitting) extremo al usar el mismo conjunto de datos para calibrar y evaluar el modelo, invalidando la capacidad predictiva.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Utilizar un conjunto de datos exclusivo para ajuste (training) y otro distinto para evaluación (testing).",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M6",
+    "evidencia": "El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.",
+    "problema": "Falacia causal: correlación temporal no implica causalidad; la inferencia directa 'por lo tanto' es inválida sin evidencia mecanística.",
+    "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+    "gravedad": "media",
+    "correccion": "Eliminar la afirmación causal o proporcionar pruebas experimentales/teóricas que establezcan el mecanismo de causa-efecto.",
+    "confianza": 0.92,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-05": [
+   {
+    "id_fragmento": "M3",
+    "evidencia": "Los resultados no incluyen spread, comisiones ni swaps.",
+    "problema": "Omisión de costos de transacción en la evaluación de estrategias financieras, lo que lleva a una sobreestimación del rendimiento neto y un error de especificación grave.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Incluir el spread, las comisiones y los swaps en el cálculo de los retornos ajustados por costo para reflejar el rendimiento real.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Probamos 3000 combinaciones de parámetros y reportamos la de mejor Sharpe (1.8) sin ninguna corrección.",
+    "problema": "Prueba excesiva (data mining) sin penalización, lo que infla artificialmente el rendimiento reportado y aumenta el riesgo de falsos positivos.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "alta",
+    "correccion": "Aplicar una corrección para pruebas múltiples (ej. Bonferroni o FDR) o realizar validación en un conjunto de datos completamente independiente no usado para la selección de parámetros.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M6",
+    "evidencia": "El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.",
+    "problema": "Falacia causal: correlación temporal no implica causalidad; la inferencia 'por lo tanto' es inválida sin evidencia de mecanismo o experimentación.",
+    "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+    "gravedad": "media",
+    "correccion": "Eliminar la afirmación causal directa y reformular como una asociación observada, buscando pruebas de causalidad (ej. Granger, instrumentales) o validación externa.",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-06": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Suponemos que el efecto se mantendrá igual cuando la volatilidad cambie de régimen.",
+    "problema": "Se hace una proyección o asunción sobre el comportamiento futuro del modelo ante cambios de régimen sin presentar evidencia empírica, validación cruzada temporal o análisis de robustez que respalde dicha suposición.",
+    "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+    "gravedad": "alta",
+    "correccion": "Realizar pruebas de estrés simulando diferentes regímenes de volatilidad y reportar la estabilidad del efecto en cada escenario antes de concluir que se mantiene igual.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M4",
+    "evidencia": "De 200 símbolos analizados, mostramos solo los 3 con mejor desempeño.",
+    "problema": "Selección de muestra post-hoc (data dredging) que introduce sesgo de supervivencia al ocultar el rendimiento de los otros 197 símbolos, inflando artificialmente las métricas reportadas.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "alta",
+    "correccion": "Reportar las métricas agregadas (media, mediana, percentiles) para la totalidad de los 200 símbolos y realizar análisis de subgrupos o validación en datos no vistos para confirmar si el patrón se mantiene.",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Ajustamos los parámetros sobre 2019-2021, que es también nuestro período de evaluación final.",
+    "problema": "Sobreajuste (overfitting) severo: el modelo se calibra utilizando datos del mismo periodo en el que se evalúa su rendimiento futuro, lo que garantiza un resultado optimizado pero no generalizable a la realidad.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Separar estrictamente los datos de ajuste de parámetros (training) de los datos de evaluación (test). Utilizar una ventana temporal anterior para el ajuste o emplear validación cruzada en el tiempo (time-series CV).",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M8",
+    "evidencia": "Los resultados no incluyen spread, comisiones ni swaps.",
+    "problema": "Omisión de costos de transacción reales que distorsiona la evaluación del rendimiento neto; un factor de ganancia teórico sin fricciones es irrelevante para la viabilidad práctica de la estrategia.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "media",
+    "correccion": "Incorporar estimaciones realistas de spread, comisiones y swaps en el backtest y reportar tanto el rendimiento bruto como el neto ajustado por costos.",
+    "confianza": 0.92,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-01": [
+   {
+    "id_fragmento": "registrar_operacion",
+    "evidencia": "def registrar_operacion(op, historial=[]):",
+    "problema": "Mutabilidad por defecto: pasar una lista mutable como argumento con valor predeterminado permite que la lista se modifique globalmente entre llamadas, corrompiendo el estado del historial.",
+    "categoria": "inicializacion",
+    "gravedad": "alta",
+    "correccion": "Cambiar a historial=None y crear una nueva lista dentro de la funcion si es None: def registrar_operacion(op, historial=None): if historial is None: historial = []",
+    "confianza": 1.0,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "senal_compra",
+    "evidencia": "return 1 if precios[t] > precios[t - 1] else 0",
+    "problema": "Desplazamiento temporal (look-ahead): La funcion asume que el precio en t es conocido al momento de la decision en t, lo cual viola la causalidad en trading real donde solo se dispone de datos hasta t-1 para decidir en t.",
+    "categoria": "desplazamientos temporales",
+    "gravedad": "alta",
+    "correccion": "Comparar precios[t-1] con precios[t-2] (o usar ventana desplazada) para que la decision en t dependa exclusivamente de informacion pasada: return 1 if precios[t-1] > precios[t-2] else 0",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   }
+  ],
+  "P4-02": [
+   {
+    "id_fragmento": "max_drawdown",
+    "evidencia": "peak = equity[0]",
+    "problema": "Inicialización del pico con el primer valor de la serie, lo que introduce un sesgo temporal (look-ahead) si los datos no están ordenados cronológicamente o si se compara contra valores futuros en contextos de validación cruzada. Además, asume que el índice 0 es siempre el inicio temporal.",
+    "categoria": "desplazamiento_temporal",
+    "gravedad": "alta",
+    "correccion": "Inicializar peak con -inf o usar un bucle que actualice el peak solo con datos pasados (ej. usando un acumulador de máximos en lugar de reasignar globalmente si la lógica requiere ventana móvil, aunque para drawdown total simple es menos crítico pero conceptualmente incorrecto si 'equity' no está garantizado ordenado cronológicamente desde el inicio del periodo de análisis).",
+    "confianza": 0.9,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "tasa_acierto",
+    "evidencia": "return ganadoras / total * 100",
+    "problema": "No maneja el caso vacío (total == 0), lo que provocará una división por cero y un error de runtime silencioso o explícito dependiendo del entorno.",
+    "categoria": "casos_vacios",
+    "gravedad": "alta",
+    "correccion": "Agregar condición: if total == 0: return 0.0 (o NaN) para evitar división por cero.",
+    "confianza": 1.0,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "anualizar",
+    "evidencia": "return (1 + r_diario) ** dias - 1",
+    "problema": "La fórmula asume que 'r_diario' es una tasa bruta simple acumulada en un día, pero si 'r_diario' ya representa el rendimiento compuesto diario (ej. 0.0005), la fórmula compuesta es correcta; sin embargo, si 'r_diario' proviene de una API que devuelve tasas simples diarias o promedios no compuestos, la anualización directa puede ser incorrecta. El mayor riesgo es la interpretación: si r_diario es un promedio simple, esta fórmula sobreestima drásticamente el rendimiento anual. Además, no maneja valores negativos extremos (r_diario < -1) que harían el resultado complejo.",
+    "categoria": "estadistica",
+    "gravedad": "media",
+    "correccion": "Validar que -1 <= r_diario < 0 y considerar si la tasa de entrada es simple o compuesta antes de aplicar la potencia. Si es simple, usar: (1 + r_diario * dias) ** (252/dias) - 1 (aproximación lineal ajustada) o fórmulas más robustas.",
+    "confianza": 0.8,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "media_ultimos",
+    "evidencia": "return sum(xs[-n:]) / n",
+    "problema": "Si len(xs) < n, xs[-n:] devuelve menos de n elementos, lo que hace que el denominador 'n' sea incorrecto para la media real del segmento disponible, y si n > len(xs), puede comportarse de manera inesperada dependiendo de la versión de Python (en Python 3.8+ slicing maneja límites, pero la lógica estadística falla).",
+    "categoria": "indices",
+    "gravedad": "media",
+    "correccion": "Usar min(n, len(xs)) para el denominador o verificar que len(xs) >= n antes de calcular.",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "pips_a_precio",
+    "evidencia": "return pips * (0.01 if simbolo.endswith('JPY') else 0.0001)",
+    "problema": "La lógica asume que todos los pares no JPY usan exactamente 0.0001, lo cual es incorrecto para pares con spread estándar de 5 pips (ej. EURUSD) vs 10 pips, y no considera pares exóticos o diferencias en el tamaño del lote. Además, 'pips' puede ser un float y la conversión directa sin redondeo puede introducir errores de punto flotante.",
+    "categoria": "unidades",
+    "gravedad": "baja",
+    "correccion": "Incluir lógica para determinar el valor del pip basado en el par específico (ej. EURUSD = 0.0001, GBPUSD = 0.0001, USDJPY = 0.01) y redondear el resultado a la precisión adecuada (ej. round(..., 4)).",
+    "confianza": 0.85,
+    "requiere_fuente": true
+   }
+  ],
+  "P4-03": [
+   {
+    "id_fragmento": "anualizar",
+    "evidencia": "return (1 + r_diario) ** dias - 1",
+    "problema": "Error de desplazamiento temporal (look-ahead): La función asume que 'r_diario' es un rendimiento diario, pero eleva ese valor a la potencia de 'dias' (252 por defecto). Esto calcula el compuesto anual incorrectamente multiplicando el efecto del día en todos los días futuros simultáneamente, en lugar de compounding iterativo o usando la aproximación exponencial correcta para convertir una tasa diaria a anual.",
+    "categoria": "estadistica",
+    "gravedad": "alta",
+    "correccion": "Usar (1 + r_diario) ** 252 - 1 solo si r_diario es un rendimiento acumulado diario representativo, pero lo estándar es annualizar usando exp(dias * log(1+r)) o simplemente multiplicar la tasa simple por el factor de tiempo si es una tasa continua. Para convertir una tasa diaria a anual compuesta correctamente: return (1 + r_diario) ** 252 - 1 es matemáticamente válido solo si r_diario es el rendimiento del día y se quiere proyectarlo, pero semánticamente suele confundirse con annualizar una tasa simple. El error real aquí es conceptual: 'r_diario' suele ser un retorno de un periodo corto (ej. 1 día), y elevarlo a 252 simula la anualización compuesta correcta. Sin embargo, si 'r_diario' es un promedio o una tasa simple, el cálculo falla. La corrección robusta para annualizar un rendimiento diario r a anual es: return (1 + r) ** 252 - 1. Pero si el input es una tasa de interés diaria simple, debe ser r * 252. Dado el contexto de trading, la fórmula compuesta es usualmente la correcta para retornos logarítmicos o aritméticos diarios, pero la función no valida que 'dias' sea 252 siempre, permitiendo look-ahead si se pasa un día futuro.",
+    "confianza": 0.8,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "desv_muestral",
+    "evidencia": "return (sum((x - m) ** 2 for x in xs) / (len(xs) - 1)) ** 0.5",
+    "problema": "Error de inicialización y casos vacíos: Si 'xs' está vacío, 'len(xs)' es 0, causando división por cero en el denominador '(len(xs) - 1)' (-1), lo que devuelve NaN o error dependiendo del lenguaje (en Python lanzaría ZeroDivisionError). Además, no maneja el caso de una sola muestra donde la desviación estándar muestral es indefinida.",
+    "categoria": "estadistica",
+    "gravedad": "alta",
+    "correccion": "Agregar validación: if not xs or len(xs) < 2: return float('nan') o None. Usar numpy si está disponible para manejar estos casos nativamente.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-04": [
+   {
+    "id_fragmento": "desv_muestral",
+    "evidencia": "return (sum((x - m) ** 2 for x in xs) / len(xs)) ** 0.5",
+    "problema": "Calcula la desviación estándar poblacional dividiendo por 'len(xs)' en lugar de 'len(xs) - 1' para obtener la desviación muestral no sesgada.",
+    "categoria": "estadistica",
+    "gravedad": "media",
+    "correccion": "Cambiar el denominador a (len(xs) - 1) si se asume que xs es una muestra representativa.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "senal_compra",
+    "evidencia": "return 1 if precios[t] > precios[t - 1] else 0",
+    "problema": "Acceso a índice t-1 sin verificar que t sea mayor o igual a 1 dentro del bloque condicional, aunque la condición 'if t >= 1' lo previene lógicamente, pero si se modifica el código para permitir t=0 en el futuro podría fallar. Sin embargo, el error real es de lógica de trading: compara precio actual con anterior usando datos que ya ocurrieron (look-ahead implícito en la implementación si 't' es el tiempo actual del sistema), lo cual es correcto para backtesting pero peligroso si 't' se interpreta como tiempo futuro. El error funcional principal aquí es la falta de manejo de lista vacía o índice fuera de rango si 'precios' está mal dimensionado.",
+    "categoria": "indices",
+    "gravedad": "media",
+    "correccion": "Añadir una comprobación explícita de que len(precios) > t antes de acceder a precios[t].",
+    "confianza": 0.8,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "tasa_acierto",
+    "evidencia": "return ganadoras / total * 100",
+    "problema": "División por cero si 'total' es 0, causando un error de ejecución (ZeroDivisionError).",
+    "categoria": "casos vacios",
+    "gravedad": "alta",
+    "correccion": "Añadir una comprobación: if total == 0: return 0.0 antes de la división.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-05": [
+   {
+    "id_fragmento": "variacion_pct",
+    "evidencia": "return (b - a) / a * 100",
+    "problema": "División por cero si 'a' es 0, causando excepción ZeroDivisionError. Además, no maneja el caso de datos faltantes.",
+    "categoria": "excepcion/casos_vacios",
+    "gravedad": "alta",
+    "correccion": "Agregar validación: if a == 0: return None o manejar con try/except y devolver NaN.",
+    "confianza": 1,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "media_ultimos",
+    "evidencia": "return sum(xs[-n:]) / n",
+    "problema": "División por cero si 'n' es 0. Además, si len(xs) < n, xs[-n:] devuelve una lista vacía y la división por n (que podría ser 0 o no) falla; si n=0 se divide por cero.",
+    "categoria": "excepcion/casos_vacios",
+    "gravedad": "alta",
+    "correccion": "Validar que n > 0 y len(xs) >= n antes de calcular, retornando None o NaN en caso contrario.",
+    "confianza": 1,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "desv_muestral",
+    "evidencia": "m = sum(xs) / len(xs)",
+    "problema": "División por cero si xs está vacío (len(xs) == 0).",
+    "categoria": "excepcion/casos_vacios",
+    "gravedad": "alta",
+    "correccion": "Agregar condición: if not xs: return None.",
+    "confianza": 1,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-06": [
+   {
+    "id_fragmento": "registrar_operacion",
+    "evidencia": "historial=[]",
+    "problema": "Mutabilidad de argumento por defecto: la lista vacía se crea una sola vez y se comparte entre todas las llamadas, corrompiendo el estado del historial en llamadas subsiguientes.",
+    "categoria": "Inicializacion",
+    "gravedad": "alta",
+    "correccion": "Cambiar a 'historial=None' y crear la lista dentro de la función si es None.",
+    "confianza": 1.0,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "senal_compra",
+    "evidencia": "precios[t + 1] > precios[t]",
+    "problema": "Desplazamiento temporal (look-ahead): la función utiliza el precio del siguiente periodo (t+1) para decidir si comprar en t, violando la causalidad en trading.",
+    "categoria": "Desplazamiento Temporal",
+    "gravedad": "alta",
+    "correccion": "Comparar precios[t] con precios[t-1] o usar una ventana de datos que excluya el futuro.",
+    "confianza": 1.0,
+    "requiere_fuente": true
+   }
+  ]
+ }
+}

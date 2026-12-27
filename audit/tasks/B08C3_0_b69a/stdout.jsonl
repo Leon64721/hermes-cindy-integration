@@ -1,0 +1,422 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:9b", "session_id": "", "timestamp": 1798383922321}
+{"type": "text", "text": "{\"", "timestamp": 1798383923928}
+{"type": "text", "text": "result", "timestamp": 1798383923983}
+{"type": "text", "text": "ados", "timestamp": 1798383924035}
+{"type": "text", "text": "\":[{\"", "timestamp": 1798383924085}
+{"type": "text", "text": "id", "timestamp": 1798383924185}
+{"type": "text", "text": "\":\"", "timestamp": 1798383924185}
+{"type": "text", "text": "R", "timestamp": 1798383924283}
+{"type": "text", "text": "2", "timestamp": 1798383924283}
+{"type": "text", "text": "1", "timestamp": 1798383924334}
+{"type": "text", "text": "6", "timestamp": 1798383924384}
+{"type": "text", "text": "\",\"", "timestamp": 1798383924433}
+{"type": "text", "text": "clas", "timestamp": 1798383924482}
+{"type": "text", "text": "ificacion", "timestamp": 1798383924531}
+{"type": "text", "text": "\":\"", "timestamp": 1798383924580}
+{"type": "text", "text": "AL", "timestamp": 1798383924638}
+{"type": "text", "text": "TO", "timestamp": 1798383924680}
+{"type": "text", "text": "\",\"", "timestamp": 1798383924732}
+{"type": "text", "text": "just", "timestamp": 1798383924782}
+{"type": "text", "text": "ificacion", "timestamp": 1798383924834}
+{"type": "text", "text": "\":\"", "timestamp": 1798383924885}
+{"type": "text", "text": "P", "timestamp": 1798383924934}
+{"type": "text", "text": "ais", "timestamp": 1798383924985}
+{"type": "text", "text": " MX", "timestamp": 1798383925033}
+{"type": "text", "text": ",", "timestamp": 1798383925081}
+{"type": "text", "text": " importe", "timestamp": 1798383925131}
+{"type": "text", "text": " 3", "timestamp": 1798383925230}
+{"type": "text", "text": "1", "timestamp": 1798383925278}
+{"type": "text", "text": "3", "timestamp": 1798383925325}
+{"type": "text", "text": " >=", "timestamp": 1798383925374}
+{"type": "text", "text": " 1", "timestamp": 1798383925474}
+{"type": "text", "text": "0", "timestamp": 1798383925525}
+{"type": "text", "text": "0", "timestamp": 1798383925572}
+{"type": "text", "text": "0", "timestamp": 1798383925623}
+{"type": "text", "text": " (", "timestamp": 1798383925669}
+{"type": "text", "text": "reg", "timestamp": 1798383925728}
+{"type": "text", "text": "la", "timestamp": 1798383925777}
+{"type": "text", "text": " 3", "timestamp": 1798383925873}
+{"type": "text", "text": " aplica", "timestamp": 1798383925922}
+{"type": "text", "text": " a", "timestamp": 1798383925972}
+{"type": "text", "text": " rango", "timestamp": 1798383926026}
+{"type": "text", "text": " MED", "timestamp": 1798383926074}
+{"type": "text", "text": "IO", "timestamp": 1798383926123}
+{"type": "text", "text": " pero", "timestamp": 1798383926174}
+{"type": "text", "text": " la", "timestamp": 1798383926222}
+{"type": "text", "text": " regla", "timestamp": 1798383926273}
+{"type": "text", "text": " 2", "timestamp": 1798383926374}
+{"type": "text", "text": " es", "timestamp": 1798383926424}
+{"type": "text", "text": " >=", "timestamp": 1798383926474}
+{"type": "text", "text": "1", "timestamp": 1798383926522}
+{"type": "text", "text": "0", "timestamp": 1798383926574}
+{"type": "text", "text": "0", "timestamp": 1798383926621}
+{"type": "text", "text": "0", "timestamp": 1798383926673}
+{"type": "text", "text": ",", "timestamp": 1798383926723}
+{"type": "text", "text": " revis", "timestamp": 1798383926773}
+{"type": "text", "text": "ando", "timestamp": 1798383926823}
+{"type": "text", "text": ":", "timestamp": 1798383946000}
+{"type": "text", "text": " R", "timestamp": 1798383946002}
+{"type": "text", "text": "2", "timestamp": 1798383946002}
+{"type": "text", "text": "1", "timestamp": 1798383946002}
+{"type": "text", "text": "6", "timestamp": 1798383946002}
+{"type": "text", "text": " import", "timestamp": 1798383946002}
+{"type": "text", "text": "=", "timestamp": 1798383946002}
+{"type": "text", "text": "3", "timestamp": 1798383946002}
+{"type": "text", "text": "1", "timestamp": 1798383946002}
+{"type": "text", "text": "3", "timestamp": 1798383946002}
+{"type": "text", "text": " ", "timestamp": 1798383946002}
+{"type": "text", "text": "< 1", "timestamp": 1798383946002}
+{"type": "text", "text": "0", "timestamp": 1798383946002}
+{"type": "text", "text": "0", "timestamp": 1798383946002}
+{"type": "text", "text": "0", "timestamp": 1798383946002}
+{"type": "text", "text": " y", "timestamp": 1798383946002}
+{"type": "text", "text": " >=", "timestamp": 1798383946002}
+{"type": "text", "text": " 1", "timestamp": 1798383946002}
+{"type": "text", "text": "0", "timestamp": 1798383946002}
+{"type": "text", "text": "0", "timestamp": 1798383946002}
+{"type": "text", "text": " ->", "timestamp": 1798383946002}
+{"type": "text", "text": " MED", "timestamp": 1798383946002}
+{"type": "text", "text": "IO", "timestamp": 1798383946002}
+{"type": "text", "text": ")\",\"", "timestamp": 1798383946002}
+{"type": "text", "text": "id", "timestamp": 1798383946002}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946002}
+{"type": "text", "text": "R", "timestamp": 1798383946002}
+{"type": "text", "text": "3", "timestamp": 1798383946002}
+{"type": "text", "text": "8", "timestamp": 1798383946002}
+{"type": "text", "text": "6", "timestamp": 1798383946002}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946002}
+{"type": "text", "text": "clas", "timestamp": 1798383946002}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946002}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946002}
+{"type": "text", "text": "AL", "timestamp": 1798383946002}
+{"type": "text", "text": "TO", "timestamp": 1798383946002}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946002}
+{"type": "text", "text": "just", "timestamp": 1798383946002}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946002}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946002}
+{"type": "text", "text": "P", "timestamp": 1798383946002}
+{"type": "text", "text": "ais", "timestamp": 1798383946002}
+{"type": "text", "text": " ES", "timestamp": 1798383946002}
+{"type": "text", "text": " (", "timestamp": 1798383946002}
+{"type": "text", "text": "no", "timestamp": 1798383946002}
+{"type": "text", "text": " XR", "timestamp": 1798383946002}
+{"type": "text", "text": "/Q", "timestamp": 1798383946002}
+{"type": "text", "text": "Z", "timestamp": 1798383946002}
+{"type": "text", "text": "),", "timestamp": 1798383946002}
+{"type": "text", "text": " importe", "timestamp": 1798383946002}
+{"type": "text", "text": " 1", "timestamp": 1798383946002}
+{"type": "text", "text": "0", "timestamp": 1798383946002}
+{"type": "text", "text": "2", "timestamp": 1798383946002}
+{"type": "text", "text": "5", "timestamp": 1798383946002}
+{"type": "text", "text": " >=", "timestamp": 1798383946002}
+{"type": "text", "text": " 1", "timestamp": 1798383946002}
+{"type": "text", "text": "0", "timestamp": 1798383946002}
+{"type": "text", "text": "0", "timestamp": 1798383946002}
+{"type": "text", "text": "0", "timestamp": 1798383946002}
+{"type": "text", "text": " ->", "timestamp": 1798383946002}
+{"type": "text", "text": " AL", "timestamp": 1798383946002}
+{"type": "text", "text": "TO", "timestamp": 1798383946002}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798383946003}
+{"type": "text", "text": "id", "timestamp": 1798383946003}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946003}
+{"type": "text", "text": "R", "timestamp": 1798383946003}
+{"type": "text", "text": "7", "timestamp": 1798383946003}
+{"type": "text", "text": "7", "timestamp": 1798383946003}
+{"type": "text", "text": "4", "timestamp": 1798383946003}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946003}
+{"type": "text", "text": "clas", "timestamp": 1798383946003}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946003}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946003}
+{"type": "text", "text": "RE", "timestamp": 1798383946003}
+{"type": "text", "text": "VIS", "timestamp": 1798383946003}
+{"type": "text", "text": "AR", "timestamp": 1798383946003}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946003}
+{"type": "text", "text": "just", "timestamp": 1798383946003}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946003}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946003}
+{"type": "text", "text": "P", "timestamp": 1798383946003}
+{"type": "text", "text": "ais", "timestamp": 1798383946003}
+{"type": "text", "text": " XR", "timestamp": 1798383946003}
+{"type": "text", "text": " ->", "timestamp": 1798383946003}
+{"type": "text", "text": " RE", "timestamp": 1798383946003}
+{"type": "text", "text": "VIS", "timestamp": 1798383946003}
+{"type": "text", "text": "AR", "timestamp": 1798383946003}
+{"type": "text", "text": " (", "timestamp": 1798383946003}
+{"type": "text", "text": "reg", "timestamp": 1798383946003}
+{"type": "text", "text": "la", "timestamp": 1798383946003}
+{"type": "text", "text": " 1", "timestamp": 1798383946003}
+{"type": "text", "text": " tiene", "timestamp": 1798383946003}
+{"type": "text", "text": " prioridad", "timestamp": 1798383946003}
+{"type": "text", "text": ")\"", "timestamp": 1798383946003}
+{"type": "text", "text": "},{\"", "timestamp": 1798383946003}
+{"type": "text", "text": "id", "timestamp": 1798383946003}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946003}
+{"type": "text", "text": "R", "timestamp": 1798383946003}
+{"type": "text", "text": "7", "timestamp": 1798383946003}
+{"type": "text", "text": "0", "timestamp": 1798383946003}
+{"type": "text", "text": "7", "timestamp": 1798383946003}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946003}
+{"type": "text", "text": "clas", "timestamp": 1798383946003}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946003}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946003}
+{"type": "text", "text": "RE", "timestamp": 1798383946003}
+{"type": "text", "text": "VIS", "timestamp": 1798383946003}
+{"type": "text", "text": "AR", "timestamp": 1798383946005}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946005}
+{"type": "text", "text": "just", "timestamp": 1798383946005}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946005}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946005}
+{"type": "text", "text": "P", "timestamp": 1798383946005}
+{"type": "text", "text": "ais", "timestamp": 1798383946005}
+{"type": "text", "text": " XR", "timestamp": 1798383946005}
+{"type": "text", "text": " ->", "timestamp": 1798383946005}
+{"type": "text", "text": " RE", "timestamp": 1798383946005}
+{"type": "text", "text": "VIS", "timestamp": 1798383946005}
+{"type": "text", "text": "AR", "timestamp": 1798383946005}
+{"type": "text", "text": " (", "timestamp": 1798383946005}
+{"type": "text", "text": "reg", "timestamp": 1798383946005}
+{"type": "text", "text": "la", "timestamp": 1798383946005}
+{"type": "text", "text": " 1", "timestamp": 1798383946005}
+{"type": "text", "text": " tiene", "timestamp": 1798383946005}
+{"type": "text", "text": " prioridad", "timestamp": 1798383946005}
+{"type": "text", "text": ")\"", "timestamp": 1798383946005}
+{"type": "text", "text": "},{\"", "timestamp": 1798383946005}
+{"type": "text", "text": "id", "timestamp": 1798383946005}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946005}
+{"type": "text", "text": "R", "timestamp": 1798383946005}
+{"type": "text", "text": "8", "timestamp": 1798383946005}
+{"type": "text", "text": "8", "timestamp": 1798383946005}
+{"type": "text", "text": "8", "timestamp": 1798383946005}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946005}
+{"type": "text", "text": "clas", "timestamp": 1798383946005}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946005}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946005}
+{"type": "text", "text": "AL", "timestamp": 1798383946005}
+{"type": "text", "text": "TO", "timestamp": 1798383946005}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946005}
+{"type": "text", "text": "just", "timestamp": 1798383946005}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946005}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946005}
+{"type": "text", "text": "P", "timestamp": 1798383946005}
+{"type": "text", "text": "ais", "timestamp": 1798383946005}
+{"type": "text", "text": " ES", "timestamp": 1798383946005}
+{"type": "text", "text": " (", "timestamp": 1798383946005}
+{"type": "text", "text": "no", "timestamp": 1798383946005}
+{"type": "text", "text": " XR", "timestamp": 1798383946005}
+{"type": "text", "text": "/Q", "timestamp": 1798383946005}
+{"type": "text", "text": "Z", "timestamp": 1798383946005}
+{"type": "text", "text": "),", "timestamp": 1798383946005}
+{"type": "text", "text": " importe", "timestamp": 1798383946005}
+{"type": "text", "text": " 7", "timestamp": 1798383946005}
+{"type": "text", "text": "3", "timestamp": 1798383946005}
+{"type": "text", "text": "0", "timestamp": 1798383946005}
+{"type": "text", "text": " >=", "timestamp": 1798383946005}
+{"type": "text", "text": " 1", "timestamp": 1798383946005}
+{"type": "text", "text": "0", "timestamp": 1798383946005}
+{"type": "text", "text": "0", "timestamp": 1798383946005}
+{"type": "text", "text": "0", "timestamp": 1798383946005}
+{"type": "text", "text": "?", "timestamp": 1798383946005}
+{"type": "text", "text": " No", "timestamp": 1798383946005}
+{"type": "text", "text": ",", "timestamp": 1798383946005}
+{"type": "text", "text": " pero", "timestamp": 1798383946005}
+{"type": "text", "text": " >=", "timestamp": 1798383946005}
+{"type": "text", "text": " 1", "timestamp": 1798383946005}
+{"type": "text", "text": "0", "timestamp": 1798383946005}
+{"type": "text", "text": "0", "timestamp": 1798383946005}
+{"type": "text", "text": "?", "timestamp": 1798383946005}
+{"type": "text", "text": " Si", "timestamp": 1798383946005}
+{"type": "text", "text": " ->", "timestamp": 1798383946005}
+{"type": "text", "text": " MED", "timestamp": 1798383946005}
+{"type": "text", "text": "IO", "timestamp": 1798383946005}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798383946005}
+{"type": "text", "text": "result", "timestamp": 1798383946005}
+{"type": "text", "text": "ados", "timestamp": 1798383946005}
+{"type": "text", "text": "\":[{\"", "timestamp": 1798383946005}
+{"type": "text", "text": "id", "timestamp": 1798383946005}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946005}
+{"type": "text", "text": "R", "timestamp": 1798383946005}
+{"type": "text", "text": "2", "timestamp": 1798383946005}
+{"type": "text", "text": "1", "timestamp": 1798383946005}
+{"type": "text", "text": "6", "timestamp": 1798383946005}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946005}
+{"type": "text", "text": "clas", "timestamp": 1798383946005}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946005}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946005}
+{"type": "text", "text": "MED", "timestamp": 1798383946005}
+{"type": "text", "text": "IO", "timestamp": 1798383946005}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946005}
+{"type": "text", "text": "just", "timestamp": 1798383946005}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946005}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946005}
+{"type": "text", "text": "P", "timestamp": 1798383946005}
+{"type": "text", "text": "ais", "timestamp": 1798383946005}
+{"type": "text", "text": " MX", "timestamp": 1798383946005}
+{"type": "text", "text": " !=", "timestamp": 1798383946005}
+{"type": "text", "text": " XR", "timestamp": 1798383946005}
+{"type": "text", "text": "/Q", "timestamp": 1798383946006}
+{"type": "text", "text": "Z", "timestamp": 1798383946006}
+{"type": "text", "text": ";", "timestamp": 1798383946006}
+{"type": "text", "text": " importe", "timestamp": 1798383946006}
+{"type": "text", "text": " 3", "timestamp": 1798383946006}
+{"type": "text", "text": "1", "timestamp": 1798383946006}
+{"type": "text", "text": "3", "timestamp": 1798383946006}
+{"type": "text", "text": " ", "timestamp": 1798383946006}
+{"type": "text", "text": "< 1", "timestamp": 1798383946006}
+{"type": "text", "text": "0", "timestamp": 1798383946006}
+{"type": "text", "text": "0", "timestamp": 1798383946006}
+{"type": "text", "text": "0", "timestamp": 1798383946006}
+{"type": "text", "text": " y", "timestamp": 1798383946006}
+{"type": "text", "text": " >=", "timestamp": 1798383946006}
+{"type": "text", "text": " 1", "timestamp": 1798383946006}
+{"type": "text", "text": "0", "timestamp": 1798383946006}
+{"type": "text", "text": "0", "timestamp": 1798383946006}
+{"type": "text", "text": " ->", "timestamp": 1798383946006}
+{"type": "text", "text": " MED", "timestamp": 1798383946006}
+{"type": "text", "text": "IO", "timestamp": 1798383946006}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798383946006}
+{"type": "text", "text": "id", "timestamp": 1798383946006}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946006}
+{"type": "text", "text": "R", "timestamp": 1798383946006}
+{"type": "text", "text": "3", "timestamp": 1798383946006}
+{"type": "text", "text": "8", "timestamp": 1798383946006}
+{"type": "text", "text": "6", "timestamp": 1798383946006}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946006}
+{"type": "text", "text": "clas", "timestamp": 1798383946006}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946006}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946006}
+{"type": "text", "text": "AL", "timestamp": 1798383946006}
+{"type": "text", "text": "TO", "timestamp": 1798383946006}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946006}
+{"type": "text", "text": "just", "timestamp": 1798383946006}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946006}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946006}
+{"type": "text", "text": "P", "timestamp": 1798383946006}
+{"type": "text", "text": "ais", "timestamp": 1798383946006}
+{"type": "text", "text": " ES", "timestamp": 1798383946006}
+{"type": "text", "text": " !=", "timestamp": 1798383946006}
+{"type": "text", "text": " XR", "timestamp": 1798383946006}
+{"type": "text", "text": "/Q", "timestamp": 1798383946006}
+{"type": "text", "text": "Z", "timestamp": 1798383946006}
+{"type": "text", "text": ";", "timestamp": 1798383946006}
+{"type": "text", "text": " importe", "timestamp": 1798383946006}
+{"type": "text", "text": " 1", "timestamp": 1798383946006}
+{"type": "text", "text": "0", "timestamp": 1798383946006}
+{"type": "text", "text": "2", "timestamp": 1798383946006}
+{"type": "text", "text": "5", "timestamp": 1798383946006}
+{"type": "text", "text": " >=", "timestamp": 1798383946006}
+{"type": "text", "text": " 1", "timestamp": 1798383946006}
+{"type": "text", "text": "0", "timestamp": 1798383946006}
+{"type": "text", "text": "0", "timestamp": 1798383946006}
+{"type": "text", "text": "0", "timestamp": 1798383946006}
+{"type": "text", "text": " ->", "timestamp": 1798383946006}
+{"type": "text", "text": " AL", "timestamp": 1798383946006}
+{"type": "text", "text": "TO", "timestamp": 1798383946006}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798383946006}
+{"type": "text", "text": "id", "timestamp": 1798383946006}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946006}
+{"type": "text", "text": "R", "timestamp": 1798383946006}
+{"type": "text", "text": "7", "timestamp": 1798383946006}
+{"type": "text", "text": "7", "timestamp": 1798383946006}
+{"type": "text", "text": "4", "timestamp": 1798383946006}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946006}
+{"type": "text", "text": "clas", "timestamp": 1798383946006}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946006}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946007}
+{"type": "text", "text": "RE", "timestamp": 1798383946007}
+{"type": "text", "text": "VIS", "timestamp": 1798383946007}
+{"type": "text", "text": "AR", "timestamp": 1798383946007}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946007}
+{"type": "text", "text": "just", "timestamp": 1798383946007}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946007}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946007}
+{"type": "text", "text": "P", "timestamp": 1798383946007}
+{"type": "text", "text": "ais", "timestamp": 1798383946007}
+{"type": "text", "text": " ==", "timestamp": 1798383946007}
+{"type": "text", "text": " XR", "timestamp": 1798383946007}
+{"type": "text", "text": " ->", "timestamp": 1798383946007}
+{"type": "text", "text": " RE", "timestamp": 1798383946007}
+{"type": "text", "text": "VIS", "timestamp": 1798383946007}
+{"type": "text", "text": "AR", "timestamp": 1798383946007}
+{"type": "text", "text": " (", "timestamp": 1798383946007}
+{"type": "text", "text": "prior", "timestamp": 1798383946007}
+{"type": "text", "text": "idad", "timestamp": 1798383946007}
+{"type": "text", "text": " regla", "timestamp": 1798383946007}
+{"type": "text", "text": " 1", "timestamp": 1798383946007}
+{"type": "text", "text": ")\"", "timestamp": 1798383946007}
+{"type": "text", "text": "},{\"", "timestamp": 1798383946007}
+{"type": "text", "text": "id", "timestamp": 1798383946007}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946007}
+{"type": "text", "text": "R", "timestamp": 1798383946007}
+{"type": "text", "text": "7", "timestamp": 1798383946007}
+{"type": "text", "text": "0", "timestamp": 1798383946007}
+{"type": "text", "text": "7", "timestamp": 1798383946007}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946007}
+{"type": "text", "text": "clas", "timestamp": 1798383946007}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946007}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946007}
+{"type": "text", "text": "RE", "timestamp": 1798383946007}
+{"type": "text", "text": "VIS", "timestamp": 1798383946007}
+{"type": "text", "text": "AR", "timestamp": 1798383946007}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946007}
+{"type": "text", "text": "just", "timestamp": 1798383946007}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946007}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946007}
+{"type": "text", "text": "P", "timestamp": 1798383946007}
+{"type": "text", "text": "ais", "timestamp": 1798383946007}
+{"type": "text", "text": " ==", "timestamp": 1798383946007}
+{"type": "text", "text": " XR", "timestamp": 1798383946007}
+{"type": "text", "text": " ->", "timestamp": 1798383946007}
+{"type": "text", "text": " RE", "timestamp": 1798383946007}
+{"type": "text", "text": "VIS", "timestamp": 1798383946007}
+{"type": "text", "text": "AR", "timestamp": 1798383946007}
+{"type": "text", "text": " (", "timestamp": 1798383946007}
+{"type": "text", "text": "prior", "timestamp": 1798383946007}
+{"type": "text", "text": "idad", "timestamp": 1798383946007}
+{"type": "text", "text": " regla", "timestamp": 1798383946007}
+{"type": "text", "text": " 1", "timestamp": 1798383946008}
+{"type": "text", "text": ")\"", "timestamp": 1798383946008}
+{"type": "text", "text": "},{\"", "timestamp": 1798383946008}
+{"type": "text", "text": "id", "timestamp": 1798383946008}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946008}
+{"type": "text", "text": "R", "timestamp": 1798383946008}
+{"type": "text", "text": "8", "timestamp": 1798383946008}
+{"type": "text", "text": "8", "timestamp": 1798383946008}
+{"type": "text", "text": "8", "timestamp": 1798383946008}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946008}
+{"type": "text", "text": "clas", "timestamp": 1798383946008}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946008}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946008}
+{"type": "text", "text": "MED", "timestamp": 1798383946008}
+{"type": "text", "text": "IO", "timestamp": 1798383946008}
+{"type": "text", "text": "\",\"", "timestamp": 1798383946008}
+{"type": "text", "text": "just", "timestamp": 1798383946008}
+{"type": "text", "text": "ificacion", "timestamp": 1798383946008}
+{"type": "text", "text": "\":\"", "timestamp": 1798383946008}
+{"type": "text", "text": "P", "timestamp": 1798383946008}
+{"type": "text", "text": "ais", "timestamp": 1798383946008}
+{"type": "text", "text": " ES", "timestamp": 1798383946008}
+{"type": "text", "text": " !=", "timestamp": 1798383946008}
+{"type": "text", "text": " XR", "timestamp": 1798383946008}
+{"type": "text", "text": "/Q", "timestamp": 1798383946008}
+{"type": "text", "text": "Z", "timestamp": 1798383946008}
+{"type": "text", "text": ";", "timestamp": 1798383946008}
+{"type": "text", "text": " importe", "timestamp": 1798383946008}
+{"type": "text", "text": " 7", "timestamp": 1798383946008}
+{"type": "text", "text": "3", "timestamp": 1798383946008}
+{"type": "text", "text": "0", "timestamp": 1798383946008}
+{"type": "text", "text": " ", "timestamp": 1798383946008}
+{"type": "text", "text": "< 1", "timestamp": 1798383946008}
+{"type": "text", "text": "0", "timestamp": 1798383946008}
+{"type": "text", "text": "0", "timestamp": 1798383946008}
+{"type": "text", "text": "0", "timestamp": 1798383946008}
+{"type": "text", "text": " pero", "timestamp": 1798383946008}
+{"type": "text", "text": " >=", "timestamp": 1798383946008}
+{"type": "text", "text": " 1", "timestamp": 1798383946008}
+{"type": "text", "text": "0", "timestamp": 1798383946008}
+{"type": "text", "text": "0", "timestamp": 1798383946008}
+{"type": "text", "text": " ->", "timestamp": 1798383946008}
+{"type": "text", "text": " MED", "timestamp": 1798383946008}
+{"type": "text", "text": "IO", "timestamp": 1798383946008}
+{"type": "text", "text": "\"}", "timestamp": 1798383946008}
+{"type": "text", "text": "]}", "timestamp": 1798383946008}
+{"type": "result", "session_id": "local-6a3abdad5f46ec5984c949cf53ce562acbbddccc884ad48ab9cf3029bbc67656", "exit_code": 0, "text": "{\"resultados\":[{\"id\":\"R216\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais MX, importe 313 >= 1000 (regla 3 aplica a rango MEDIO pero la regla 2 es >=1000, revisando: R216 import=313 < 1000 y >= 100 -> MEDIO)\",\"id\":\"R386\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais ES (no XR/QZ), importe 1025 >= 1000 -> ALTO\"},{\"id\":\"R774\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais XR -> REVISAR (regla 1 tiene prioridad)\"},{\"id\":\"R707\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais XR -> REVISAR (regla 1 tiene prioridad)\"},{\"id\":\"R888\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais ES (no XR/QZ), importe 730 >= 1000? No, pero >= 100? Si -> MEDIO\"},{\"resultados\":[{\"id\":\"R216\",\"clasificacion\":\"MEDIO\",\"justificacion\":\"Pais MX != XR/QZ; importe 313 < 1000 y >= 100 -> MEDIO\"},{\"id\":\"R386\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais ES != XR/QZ; importe 1025 >= 1000 -> ALTO\"},{\"id\":\"R774\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais == XR -> REVISAR (prioridad regla 1)\"},{\"id\":\"R707\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais == XR -> REVISAR (prioridad regla 1)\"},{\"id\":\"R888\",\"clasificacion\":\"MEDIO\",\"justificacion\":\"Pais ES != XR/QZ; importe 730 < 1000 pero >= 100 -> MEDIO\"}]}", "tokens": {"input": 1245, "output": 444, "total": 1689, "cache_read": 736, "cache_write": 0}, "duration_ms": 23773, "timestamp": 1798383946095}

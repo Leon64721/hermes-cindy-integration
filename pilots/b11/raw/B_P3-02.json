@@ -1,0 +1,45 @@
+{
+ "grupo": "B",
+ "caso": "P3-02",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 17.0,
+    "carga_s": 0.0,
+    "prefill_s": 1.01,
+    "gen_s": 15.91,
+    "tok_in": 534,
+    "tok_out": 342,
+    "tok_s_gen": 21.5
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"M1\",\"evidencia\":\"sin barajar las observaciones\",\"problema\":\"La falta de aleatorización (barajado) al dividir los datos en bloques cronológicos introduce un riesgo de fuga de información temporal y sesgo por autocorrelación, invalidando la suposición de independencia entre muestras.\",\"categoria\":\"RIESGO_METODOLOGICO\",\"gravedad\":\"alta\",\"correccion\":\"Barajar aleatoriamente las observaciones antes de asignarlas a los conjuntos de entrenamiento, validación y prueba para romper cualquier estructura temporal o autocorrelación.\",\"confianza\":0.95,\"requiere_fuente\":false},{\"id_fragmento\":\"M3\",\"evidencia\":\"Se realizaron 12 comparaciones de hipotesis y se aplico la correccion de Bonferroni, de modo que el umbral individual fue 0,05/12, aproximadamente 0,0042.\",\"problema\":\"La aplicación de la corrección de Bonferroni es excesivamente conservadora para múltiples comparaciones, reduciendo drásticamente el poder estadístico (aumentando el error tipo II) y posiblemente ocultando efectos reales significativos.\",\"categoria\":\"RIESGO_METODOLOGICO\",\"gravedad\":\"media\",\"correccion\":\"Evaluar si la corrección de Bonferroni es necesaria o si métodos menos conservadores como FDR (Benjamini-Hochberg) o correcciones basadas en permutación son más apropiados para mantener el poder estadístico.\",\"confianza\":0.85,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M1",
+   "evidencia": "sin barajar las observaciones",
+   "problema": "La falta de aleatorización (barajado) al dividir los datos en bloques cronológicos introduce un riesgo de fuga de información temporal y sesgo por autocorrelación, invalidando la suposición de independencia entre muestras.",
+   "categoria": "RIESGO_METODOLOGICO",
+   "gravedad": "alta",
+   "correccion": "Barajar aleatoriamente las observaciones antes de asignarlas a los conjuntos de entrenamiento, validación y prueba para romper cualquier estructura temporal o autocorrelación.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M3",
+   "evidencia": "Se realizaron 12 comparaciones de hipotesis y se aplico la correccion de Bonferroni, de modo que el umbral individual fue 0,05/12, aproximadamente 0,0042.",
+   "problema": "La aplicación de la corrección de Bonferroni es excesivamente conservadora para múltiples comparaciones, reduciendo drásticamente el poder estadístico (aumentando el error tipo II) y posiblemente ocultando efectos reales significativos.",
+   "categoria": "RIESGO_METODOLOGICO",
+   "gravedad": "media",
+   "correccion": "Evaluar si la corrección de Bonferroni es necesaria o si métodos menos conservadores como FDR (Benjamini-Hochberg) o correcciones basadas en permutación son más apropiados para mantener el poder estadístico.",
+   "confianza": 0.85,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

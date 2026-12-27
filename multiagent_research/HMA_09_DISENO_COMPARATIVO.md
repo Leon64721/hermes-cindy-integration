@@ -1,0 +1,6 @@
+# HMA-09 — Diseño comparativo (sin ejecutar masivamente; estado: DISEÑO)
+Grupos: A Cindy habitual · B Ollama directo qwen3.5:9b **con razonamiento activado** (corrige la confusión de B11) · C Hermes-LITE · D Hermes coordinador + 2-3 roles · **E adaptador Python que ejecuta los MISMOS roles sin Hermes** · F Cindy + equipo D.
+**E es el control esencial:** si E ≈ D, el valor viene de usar varios roles/inferencias y no de Hermes.
+Modalidades: (1) **presupuesto equivalente**: mismo nº de llamadas y tokens totales (se mide D y se limita E/B al mismo gasto); (2) **mejor resultado dentro de un presupuesto fijado** (≤8 solicitudes, 20 min).
+Casos: nuevos, generados por proceso independiente (como G de B11), con **información distribuida** (cada hecho clave en un documento distinto), dependencias (la verificación requiere la extracción previa), contradicciones entre fuentes e insuficiencia de información. Dificultad calibrada para que A **no** toque el techo (prueba piloto con B para descartar casos triviales). Referencia oculta y hashes congelados antes de puntuar, como en B11.
+Control de factores: modelo, cuantización, contexto, esquema, evidencia requerida, razonamiento y dificultad constantes; registrar diferencias no igualables. Estado: **DISEÑADO; no ejecutado** (requiere piloto real previo y generador independiente = nuevo subagente, no autorizado todavía).

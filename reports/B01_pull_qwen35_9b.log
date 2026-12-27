@@ -1,0 +1,27 @@
+﻿2026-12-26T21:28:25 Administrador=False
+2026-12-26T21:28:25 ollama version is 0.40.25
+2026-12-26T21:28:25 Disco E libre GiB: 290.4
+2026-12-26T21:28:25 RAM libre GiB: 17.6
+2026-12-26T21:28:25 ollama pull qwen3.5:9b (limite 60 min)
+2026-12-26T21:36:18 RESULTADO B01: FAIL - ollama pull termino con codigo 
+2026-12-26T21:36:32 Administrador=False
+2026-12-26T21:36:32 ollama version is 0.40.25
+2026-12-26T21:36:32 Disco E libre GiB: 284.3
+2026-12-26T21:36:32 RAM libre GiB: 17.7
+2026-12-26T21:36:32 ollama pull qwen3.5:9b (limite 60 min)
+2026-12-26T21:36:33   admin = False
+2026-12-26T21:36:33   ollama_version = ollama version is 0.40.25
+2026-12-26T21:36:33   disk_free_GiB = 284.3
+2026-12-26T21:36:33   ram_free_GiB = 17.7
+2026-12-26T21:36:33   pull_exit = 0
+2026-12-26T21:36:33   name = qwen3.5:9b
+2026-12-26T21:36:33   digest = 56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90
+2026-12-26T21:36:33   size_bytes = 6550825550
+2026-12-26T21:36:33   size_GiB = 6.1
+2026-12-26T21:36:33   quantization = Q4_K_M
+2026-12-26T21:36:33   architecture = qwen35
+2026-12-26T21:36:33   parameters = 9.0B
+2026-12-26T21:36:33   context_declared = 262144
+2026-12-26T21:36:33   capabilities = completion,vision,tools,thinking
+2026-12-26T21:36:33   template_has_tools = False
+2026-12-26T21:36:33 RESULTADO B01: PASS - Descarga y metadatos verificados.

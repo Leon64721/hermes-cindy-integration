@@ -1,0 +1,45 @@
+{
+ "grupo": "B",
+ "caso": "P3-04",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 13.9,
+    "carga_s": 0.0,
+    "prefill_s": 0.92,
+    "gen_s": 12.89,
+    "tok_in": 484,
+    "tok_out": 278,
+    "tok_s_gen": 21.6
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"M1\",\"evidencia\":\"la volatilidad anual resulta 1,2% x 252 = 302%\",\"problema\":\"Cálculo matemático incorrecto de la anualización de volatilidad; se debe multiplicar por la raíz cuadrada de 252 (aprox. 15,9), no por 252 directamente.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Calcular correctamente: 1,2% x √252 ≈ 18,96%.\",\"confianza\":0.99,\"requiere_fuente\":false},{\"id_fragmento\":\"M4\",\"evidencia\":\"Los parametros optimos se ajustaron sobre toda la muestra disponible y despues se reporta el rendimiento en esa misma muestra.\",\"problema\":\"Sobreajuste (data mining) severo: los parámetros se seleccionan para maximizar el rendimiento histórico de la misma muestra, inflando artificialmente los resultados.\",\"categoria\":\"RIESGO_METODOLOGICO\",\"gravedad\":\"alta\",\"correccion\":\"Ajustar parámetros en una muestra de entrenamiento y evaluar el rendimiento en una muestra de prueba no utilizada en la optimización.\",\"confianza\":0.95,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M1",
+   "evidencia": "la volatilidad anual resulta 1,2% x 252 = 302%",
+   "problema": "Cálculo matemático incorrecto de la anualización de volatilidad; se debe multiplicar por la raíz cuadrada de 252 (aprox. 15,9), no por 252 directamente.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Calcular correctamente: 1,2% x √252 ≈ 18,96%.",
+   "confianza": 0.99,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "M4",
+   "evidencia": "Los parametros optimos se ajustaron sobre toda la muestra disponible y despues se reporta el rendimiento en esa misma muestra.",
+   "problema": "Sobreajuste (data mining) severo: los parámetros se seleccionan para maximizar el rendimiento histórico de la misma muestra, inflando artificialmente los resultados.",
+   "categoria": "RIESGO_METODOLOGICO",
+   "gravedad": "alta",
+   "correccion": "Ajustar parámetros en una muestra de entrenamiento y evaluar el rendimiento en una muestra de prueba no utilizada en la optimización.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

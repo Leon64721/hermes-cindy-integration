@@ -1,0 +1,45 @@
+{
+ "grupo": "B",
+ "caso": "P2-05",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 11.9,
+    "carga_s": 0.0,
+    "prefill_s": 0.98,
+    "gen_s": 10.88,
+    "tok_in": 479,
+    "tok_out": 239,
+    "tok_s_gen": 22.0
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"S2\",\"evidencia\":\"El backtest va de 2019 a 2012\",\"problema\":\"Rango temporal inválido: el inicio (2019) es posterior al final (2012), lo que hace imposible un periodo de 7 años.\",\"categoria\":\"temporal\",\"gravedad\":\"alta\",\"correccion\":\"El backtest va de 2012 a 2019, es decir 7 años de datos.\",\"confianza\":0.95,\"requiere_fuente\":true},{\"id_fragmento\":\"S8\",\"evidencia\":\"Por eso la descartamos, porque sí superó la prueba fuera de muestra.\",\"problema\":\"Contradicción lógica: se descarta una estrategia que sí superó la prueba (out-of-sample), lo cual es irrazonable en trading cuantitativo.\",\"categoria\":\"negacion\",\"gravedad\":\"alta\",\"correccion\":\"Por eso la mantenemos, porque sí superó la prueba fuera de muestra.\",\"confianza\":0.98,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S2",
+   "evidencia": "El backtest va de 2019 a 2012",
+   "problema": "Rango temporal inválido: el inicio (2019) es posterior al final (2012), lo que hace imposible un periodo de 7 años.",
+   "categoria": "temporal",
+   "gravedad": "alta",
+   "correccion": "El backtest va de 2012 a 2019, es decir 7 años de datos.",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "S8",
+   "evidencia": "Por eso la descartamos, porque sí superó la prueba fuera de muestra.",
+   "problema": "Contradicción lógica: se descarta una estrategia que sí superó la prueba (out-of-sample), lo cual es irrazonable en trading cuantitativo.",
+   "categoria": "negacion",
+   "gravedad": "alta",
+   "correccion": "Por eso la mantenemos, porque sí superó la prueba fuera de muestra.",
+   "confianza": 0.98,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

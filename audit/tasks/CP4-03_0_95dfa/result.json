@@ -1,0 +1,66 @@
+{
+ "task_id": "CP4-03_0_95dfa",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "desplazar",
+    "evidencia": "return list(serie[k:]) + [None] * min(k, len(serie))",
+    "problema": "Invierte el orden de los elementos: coloca serie[k:] antes del padding con None en lugar de colocar k primeros None seguidos por serie desplazado. Para serie=[1,2,3], k=1 debería devolver [None, 1, 2] pero devuelve [2, 3, None].",
+    "categoria": "indeces/corregicion logica",
+    "gravedad": "alta",
+    "correccion": "return [None]*k + list(serie[k:])",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "ventanas_solapadas",
+    "evidencia": "return [(i, i + tam) for i in range(0, n - tam, paso)]",
+    "problema": "Cuando tam == n, el rango range(0, n-tam, paso) es range(0, 0, paso) que está vacío, pero debería devolver una ventana única (inicio=0, fin=n). Fallo en caso borde de ventana completa exacta.",
+    "categoria": "indeces/corregicion logica",
+    "gravedad": "media",
+    "correccion": "return [(i, i + tam) for i in range(0, n - tam + 1, paso)]",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "acumular",
+    "evidencia": "def acumular(valor, historial=[]): historial.append(valor)",
+    "problema": "Usa lista mutable como argumento por defecto y modifica la lista recibida (append) en lugar de crear una copia nueva. Viola explicitamente 'No debe modificar el historial recibido ni conservar estado entre llamadas'.",
+    "categoria": "valores_predeterminados/estado",
+    "gravedad": "alta",
+    "correccion": "def acumular(valor, historial=None): result = historial[:] if historial else []\n    result.append(valor)\n    return result",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 439,
+  "malformed_lines": 0,
+  "session_id": "local-92629230363c90787cfc8ceaafc920bd22ef64f48e837233c31525639e3a2352",
+  "tokens": {
+   "input": 1928,
+   "output": 2708,
+   "total": 4636,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 132934,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 134.549,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

@@ -1,0 +1,13 @@
+Eres revisor de transcripciones de videos tecnicos de trading cuantitativo (el texto proviene de subtitulos automaticos). Revisa cada fragmento y detecta errores numericos, porcentajes incorrectos, nombres tecnicos mal transcritos, confusion entre indicadores, negaciones omitidas o invertidas, referencias temporales contradictorias, parametros que cambian respecto a lo dicho antes y datos ambiguos. Categorias permitidas: numerico, porcentaje, termino, indicador, negacion, temporal, parametro, ambiguo.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+S1: El ratio de Sharpe divide el exceso de retorno sobre la tasa libre de riesgo entre la desviacion tipica de los retornos.
+S2: Para pasar un Sharpe diario a anual multiplicamos por la raiz de doscientos cincuenta y dos, que son los dias de mercado en un ano.
+S3: El ratio de Sortino es parecido al de Sharpe, pero en el denominador solo cuenta la desviacion de los retornos negativos.
+S4: El ratio de Calmar divide el retorno anual entre la volatilidad anual de la estrategia.
+S5: Un Sharpe alto en una muestra corta puede ser simple suerte, asi que conviene calcular un intervalo de confianza.
+S6: Si la muestra tiene un solo ano, el error estandar del Sharpe anual es de orden uno, asi que un Sharpe de uno no se distingue de cero.
+S7: Siempre hay que reportar el numero de estrategias probadas junto con el mejor Sharpe.
+S8: Para comparar estrategias usamos la misma ventana temporal y los mismos costes.
+Responde SOLO con un objeto JSON con las claves: hallazgos

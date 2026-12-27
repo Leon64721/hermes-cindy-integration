@@ -1,0 +1,29 @@
+{
+ "cond": "A",
+ "tarea": 1,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 10.8,
+    "ttft_s": 0.65,
+    "carga_s": 0.0,
+    "prefill_s": 0.61,
+    "gen_s": 10.2,
+    "tok_in": 243,
+    "tok_out": 205
+   },
+   "validacion": {
+    "json_sintactico": true,
+    "esquema_ok": true,
+    "ids_exactos": true,
+    "aciertos": 5,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": false
+   },
+   "crudo": "{\"resultados\":[{\"id\":\"R908\",\"clasificacion\":\"MEDIO\",\"justificacion\":\"Pais ES (no XR/QZ) e importe 601 (>=100 y <1000)\"},{\"id\":\"R265\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais XR cumple regla de prioridad 1\"},{\"id\":\"R203\",\"clasificacion\":\"MEDIO\",\"justificacion\":\"Pais CL (no XR/QZ) e importe 563 (>=100 y <1000)\"},{\"id\":\"R467\",\"clasificacion\":\"MEDIO\",\"justificacion\":\"Pais PE (no XR/QZ) e importe 838 (>=100 y <1000)\"},{\"id\":\"R209\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais PE (no XR/QZ) e importe 4797 (>=1000)\"}]}"
+  }
+ ]
+}

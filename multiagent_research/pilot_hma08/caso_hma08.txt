@@ -1,0 +1,34 @@
+ESTUDIO SINTETICO IDX-S (documento ficticio para una prueba de revision)
+
+[A1] Objetivo. Se estudia si una regla de reversion a la media sobre un indice bursatil ficticio (IDX-S) genera una ventaja explotable tras costes. Todos los datos son sinteticos.
+[A2] Hipotesis. Tras una caida de tres dias consecutivos el indice tiende a recuperar parte del movimiento durante los dos dias siguientes.
+[A3] Alcance. El documento describe un ejercicio de investigacion cuantitativa sobre datos diarios de cierre; no incluye operativa en vivo ni datos de ninguna cuenta real, y se redacta con fines exclusivamente de evaluacion de revisores automaticos.
+[A4] Contexto. Las reglas de reversion a la media han sido descritas con frecuencia en la literatura de mercados, aunque su rentabilidad tras costes suele depender de la liquidez, del periodo estudiado y del procedimiento de validacion; este estudio no pretende resolver esa discusion, solo ilustrar un procedimiento de evaluacion completo.
+[D1] Datos. La serie diaria de IDX-S abarca desde enero de 2015 hasta diciembre de 2024 e incluye apertura, maximo, minimo, cierre y volumen sintetico. Se verifico que no existieran huecos de sesiones en el calendario ficticio de negociacion.
+[D2] Los precios se generaron con un proceso estocastico con volatilidad variable y se normalizaron para que el nivel inicial fuera 1.000 puntos. La serie no incorpora dividendos ni eventos corporativos.
+[D3] La muestra de entrenamiento contiene 2.016 sesiones y la de evaluacion 505 sesiones; ambas se separaron por fecha y no se barajaron observaciones entre ellas.
+[M1] Metodologia. Se usaron datos diarios entre 2015 y 2022 como muestra de entrenamiento y entre 2023 y 2024 como muestra de evaluacion, sin solape entre ambas.
+[M2] Los parametros de la regla (umbral de caida y numero de dias de salida) se fijaron con la muestra de entrenamiento. Segun el protocolo, la muestra de evaluacion se calculo una sola vez, tras congelar los parametros.
+[M3] El capital inicial fue de 50.000 USD y se opero una unidad por senal. Los costes se modelaron como 2 USD por lado. aplicados a todas las operaciones.
+[M4] Regla. Se abre una posicion larga al cierre del tercer dia consecutivo de caida si la perdida acumulada supera el umbral definido; la salida se produce al cierre del segundo dia siguiente o antes si el precio recupera el nivel de entrada.
+[M5] Las ordenes se simularon ejecutadas al precio de cierre de la barra de la senal, sin deslizamiento adicional, y no se permitio mas de una posicion abierta a la vez.
+[M6] El umbral de caida se eligio entre cinco valores candidatos (1%, 1,5%, 2%, 2,5% y 3%) usando solo la muestra de entrenamiento, y el valor seleccionado fue 2%.
+[M7] Procedimiento de validacion. Los resultados se calcularon con un script reproducible que lee la serie sintetica, aplica la regla y escribe un registro de operaciones; el registro se conservo junto con el codigo y la semilla del generador de datos.
+[R1] Resultados. En la muestra de evaluacion se ejecutaron 412 operaciones, de las cuales 227 fueron ganadoras, lo que equivale a un 55.1% de acierto.
+[R6] Por periodos. En 2023 se ejecutaron 208 operaciones con 112 ganadoras, y en 2024 se ejecutaron 204 operaciones con 115 ganadoras.
+[R2] La ganancia media de las operaciones ganadoras fue de 160 USD y la perdida media de las perdedoras de 95 USD. con un factor de beneficio de 2.07. El resultado bruto total fue de 21.300 USD.
+[R3] Los costes totales ascendieron a 1.648 USD (412 operaciones por 2 USD por lado y dos lados). y el resultado neto fue de 19.652 USD.
+[R4] El drawdown maximo fue de 9.500 USD. equivalente a un 12% del capital inicial.
+[R5] El ratio de Sharpe de la estrategia fue de 1,8, segun el informe interno del equipo.
+[R7] La duracion media de las posiciones fue de 2,1 dias y la exposicion media al mercado fue del 34% de las sesiones de la muestra de evaluacion.
+[R8] Como referencia, una posicion comprada y mantenida en IDX-S durante 2023 y 2024 habria devuelto un 14,2% acumulado, segun el calculo del equipo.
+[R9] La distribucion mensual de resultados mostro 17 meses positivos y 7 negativos en la muestra de evaluacion, con el peor mes concentrado en marzo de 2024.
+[C1] Conclusiones. La estrategia alcanzo un 58% de acierto en la muestra de evaluacion y supera de forma consistente al mercado.
+[C2] La ventaja es robusta en cualquier regimen de volatilidad y se mantendra en el futuro.
+[C3] Por tanto se recomienda su despliegue inmediato con capital real.
+[L1] Limitaciones. Los datos son sinteticos y el indice es ficticio, por lo que los resultados no son extrapolables a mercados reales.
+[L2] Tras observar los resultados de 2024, el equipo reajusto el umbral de caida para comprobar la sensibilidad, y los resultados reportados corresponden a esa version final.
+[L3] No se dispone de la serie diaria de retornos ni del tipo libre de riesgo usado, y no se realizo analisis por regimenes de volatilidad.
+[L4] Los costes no incluyen comisiones de mercado variables ni el efecto de la liquidez en dias de volatilidad extrema.
+[L5] El numero de operaciones por periodo es moderado, por lo que los intervalos de confianza de las metricas son amplios y no se reportaron.
+[L6] Los resultados dependen de una unica serie sintetica; no se repitio el experimento con otras series ni semillas.

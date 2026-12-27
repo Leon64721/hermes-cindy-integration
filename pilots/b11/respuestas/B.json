@@ -1,0 +1,430 @@
+{
+ "grupo": "B",
+ "respuestas": {
+  "P2-01": [
+   {
+    "id_fragmento": "S6",
+    "evidencia": "Recordad que la media rapida era de veinticinco periodos, asi que el cruce ocurre antes que con la lenta.",
+    "problema": "Contradicción numérica: en S3 se estableció que la media rápida es de 20 periodos y la lenta de 50. En S6 se afirma erróneamente que la rápida era de 25, lo cual contradice el dato anterior y altera la lógica del cruce (un crossover con 25 vs 50 ocurre antes que con 20 vs 50).",
+    "categoria": "parametro",
+    "gravedad": "alta",
+    "correccion": "Debería decir: 'Recordad que la media rápida es de veinte periodos, así que el cruce ocurre antes que con la lenta (de cincuenta)'.",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   }
+  ],
+  "P2-02": [
+   {
+    "id_fragmento": "S4",
+    "evidencia": "suavizamos ambas series con una media exponencial de alfa uno entre catorce",
+    "problema": "El valor de alpha para la Media Exponencial Simple (EMA) estándar en el cálculo del RSI de Wilder es 2/(n+1), donde n=14, resultando en 0.0714. El texto menciona 'uno entre catorce' (aprox 0.0714) pero la redacción es ambigua o incorrecta si se refiere a usar directamente ese valor como alpha sin explicar la fórmula de Wilder, ya que el suavizado de Wilder original usa una SMA inicial y luego EMA con ese factor específico. Sin embargo, la descripción 'suavizado de Wilder' suele referirse al uso de la SMA para la ganancia/perdida inicial o a la EMA específica. El error potencial es la confusión entre usar una SMA (que no tiene alpha) y una EMA. Dado que dice 'media exponencial', el alpha debe ser 2/(14+1). La frase 'uno entre catorce' es numéricamente correcta para el factor de suavizado, pero la categoría 'parametro' o 'indicador' podría aplicarse si se considera un error conceptual al no especificar la fórmula completa. Revisando estrictamente: 'alpha uno entre catorce' = 1/14 ≈ 0.0714. La fórmula correcta es 2/(n+1) = 2/15 = 0.1333 para n=14 en algunas definiciones, pero Wilder usa 2/(n+1). Espera, el RSI estándar de Wilder usa una SMA inicial y luego EMA con alpha = 2/(n+1). Para n=14, alpha = 2/15 = 0.1333. El texto dice 'uno entre catorce' (1/14 ≈ 0.0714), lo cual es incorrecto para el RSI estándar de Wilder. Es un error numérico en el parámetro.",
+    "categoria": "parametro",
+    "gravedad": "alta",
+    "correccion": "Debería ser 'dos entre quince' (2/15) o aproximadamente 0.1333, ya que el factor de suavizado para una ventana de 14 periodos en la EMA estándar es 2/(n+1).",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   }
+  ],
+  "P2-03": [],
+  "P2-04": [
+   {
+    "id_fragmento": "S7",
+    "evidencia": "Como el backtest cubre solo dos anos, de dos mil veintidos a dos mil veinticinco...",
+    "problema": "Contradicción temporal: S1 indica que el backtest es de tres años (2022-2025), mientras que S7 afirma que cubre solo dos años.",
+    "categoria": "temporal",
+    "gravedad": "alta",
+    "corrección": "Cambiar 'solo dos anos' a 'tres anos' en S7 para coincidir con S1.",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "S8",
+    "evidencia": "Tambien miramos la curtosis de la distribucion de retornos, que mide su asimetria.",
+    "problema": "Error técnico: La curtosis mide el peso de las colas (kurtosis), no la asimetría. La asimetría se mide con la skewness.",
+    "categoria": "indicador",
+    "gravedad": "media",
+    "corrección": "Cambiar 'que mide su asimetria' a 'que mide el grosor de sus colas' o mencionar la skewness para la asimetría.",
+    "confianza": 0.98,
+    "requiere_fuente": true
+   }
+  ],
+  "P2-05": [
+   {
+    "id_fragmento": "S7",
+    "evidencia": "quitar el sesgo bajo el rendimiento anual de veinte por ciento a doce, una caida del sesenta por ciento.",
+    "problema": "Ambiguo: La frase 'una caida del sesenta por ciento' es gramaticalmente incompleta y carece de contexto claro sobre qué variable o porcentaje específico ha sufrido la caída (¿rendimiento? riesgo?).",
+    "categoria": "ambiguo",
+    "gravedad": "media",
+    "correccion": "Verificar si se refiere a una caída del rendimiento del 60% o si falta el objeto de la caída; sugerir reescribir como 'una caída del rendimiento al sesenta por ciento' o especificar el indicador afectado.",
+    "confianza": 0.9,
+    "requiere_fuente": true
+   }
+  ],
+  "P2-06": [
+   {
+    "id_fragmento": "S7",
+    "evidencia": "un valor cercano a dos indica fuerte autocorrelacion",
+    "problema": "Confusión conceptual grave: un valor de Durbin-Watson cercano a 2 indica ausencia de autocorrelación, no presencia. Valores cercanos a 0 indican autocorrelación positiva y cercanos a 4 negativa.",
+    "categoria": "indicador",
+    "gravedad": "alta",
+    "correccion": "un valor cercano a dos indica ausencia de autocorrelación (o un valor cercano a cero indica fuerte autocorrelación positiva)",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   }
+  ],
+  "P3-01": [
+   {
+    "id_fragmento": "M3",
+    "evidencia": "De los 40 simbolos solo se reporta el que obtuvo mayor Sharpe en entrenamiento y en prueba, y se concluye que la estacionalidad existe en el mercado de futuros.",
+    "problema": "Sesgo de selección de muestra (data-dredging): Se selecciona arbitrariamente un activo específico basándose en su rendimiento pasado para inferir una conclusión general sobre todo el mercado, ignorando los resultados de los otros 39 activos.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "alta",
+    "correccion": "Reportar estadísticas agregadas (media, desviación estándar, rango) de todos los 40 símbolos y realizar pruebas de significancia estadística para la conclusión sobre la estacionalidad.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Se asume que los retornos diarios son independientes e identicamente distribuidos, por lo que se usa el error estandar clasico para los intervalos de confianza.",
+    "problema": "Supuesto no verificado: La independencia y distribución idéntica (i.i.d.) de los retornos financieros es frecuentemente falsa debido a la autocorrelación y heterocedasticidad; usar errores estándar clásicos en este contexto genera intervalos de confianza incorrectos.",
+    "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+    "gravedad": "alta",
+    "correccion": "Verificar la autocorrelación (prueba de Ljung-Box) y aplicar métodos robustos como el error estándar de Newey-West o bootstrap para los intervalos de confianza.",
+    "confianza": 0.92,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-02": [
+   {
+    "id_fragmento": "M1",
+    "evidencia": "sin barajar las observaciones",
+    "problema": "La falta de aleatorización (barajado) al dividir los datos en bloques cronológicos introduce un riesgo de fuga de información temporal y sesgo por autocorrelación, invalidando la suposición de independencia entre muestras.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "alta",
+    "correccion": "Barajar aleatoriamente las observaciones antes de asignarlas a los conjuntos de entrenamiento, validación y prueba para romper cualquier estructura temporal o autocorrelación.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "Se realizaron 12 comparaciones de hipotesis y se aplico la correccion de Bonferroni, de modo que el umbral individual fue 0,05/12, aproximadamente 0,0042.",
+    "problema": "La aplicación de la corrección de Bonferroni es excesivamente conservadora para múltiples comparaciones, reduciendo drásticamente el poder estadístico (aumentando el error tipo II) y posiblemente ocultando efectos reales significativos.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "media",
+    "correccion": "Evaluar si la corrección de Bonferroni es necesaria o si métodos menos conservadores como FDR (Benjamini-Hochberg) o correcciones basadas en permutación son más apropiados para mantener el poder estadístico.",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-03": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Las variables se normalizaron usando la media y la desviacion tipica de toda la serie 2015-2024, antes de dividir en entrenamiento y prueba.",
+    "problema": "Fuga de informacion (data leakage): la normalizacion utiliza estadisticos calculados sobre los datos completos (train+test) en lugar de solo el conjunto de entrenamiento, contaminando las pruebas futuras.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Calcular media y desviacion tipica exclusivamente con los datos del conjunto de entrenamiento y aplicar esas mismas transformaciones al conjunto de prueba.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M4",
+    "evidencia": "La precision en prueba fue 54% sobre 1.000 muestras, lo que corresponde a 640 aciertos.",
+    "problema": "Cálculo matemático incorrecto: el 54% de 1000 es 540, no 640. Además, la precisión bruta sin costes no implica rentabilidad por sí sola.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "media",
+    "correccion": "Corregir el cálculo a 540 aciertos o ajustar el porcentaje si los aciertos son realmente 640 (lo que implicaría un 64% de precisión).",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Como la precision supera el 50%, el modelo capta una ventaja explotable tras costes.",
+    "problema": "Suposición no demostrada: asumir que superar el 50% de precisión implica rentabilidad es incorrecto sin conocer los costes de transacción, slippage o asimetría de las clases. Además, la conclusión se basa en un dato ya calculado erróneamente.",
+    "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+    "gravedad": "alta",
+    "correccion": "Reportar métricas de rentabilidad reales (Sharpe, CAGR) o costes netos antes de concluir que hay una ventaja explotable.",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-04": [
+   {
+    "id_fragmento": "M1",
+    "evidencia": "la volatilidad anual resulta 1,2% x 252 = 302%",
+    "problema": "Cálculo matemático incorrecto de la anualización de volatilidad; se debe multiplicar por la raíz cuadrada de 252 (aprox. 15,9), no por 252 directamente.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Calcular correctamente: 1,2% x √252 ≈ 18,96%.",
+    "confianza": 0.99,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M4",
+    "evidencia": "Los parametros optimos se ajustaron sobre toda la muestra disponible y despues se reporta el rendimiento en esa misma muestra.",
+    "problema": "Sobreajuste (data mining) severo: los parámetros se seleccionan para maximizar el rendimiento histórico de la misma muestra, inflando artificialmente los resultados.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "alta",
+    "correccion": "Ajustar parámetros en una muestra de entrenamiento y evaluar el rendimiento en una muestra de prueba no utilizada en la optimización.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-05": [
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Los costes de transaccion se consideran despreciables por la alta liquidez de los indices, por lo que no se descontaron.",
+    "problema": "Supuesto sin demostrar: Asumir que los costos son despreciables solo por 'alta liquidez' sin cuantificarlos o justificar el umbral es un sesgo de supervivencia (look-ahead bias en costos) y omite una variable clave del modelo.",
+    "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+    "gravedad": "media",
+    "correccion": "Calcular los costos estimados basándose en la liquidez real de cada índice o citar estudios que validen la despreciablez para ese mercado específico antes de excluirlos del cálculo.",
+    "confianza": 0.9,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "M6",
+    "evidencia": "Los indices que dejaron de cotizar durante el periodo se mantuvieron en la muestra hasta su fecha de exclusion.",
+    "problema": "Error metodológico: Mantener índices que dejaron de cotizar en la muestra implica usar datos futuros (look-ahead bias) para predecir retornos pasados, invalidando la prueba de momentum.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Excluir inmediatamente los índices desde el momento en que dejan de cotizar o se anotan como no disponibles, sin incluir sus retornos posteriores al cierre del mercado.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-06": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "por tanto, las busquedas causan las caidas.",
+    "problema": "Inferencia causal errónea basada únicamente en una correlación observacional sin evidencia de experimentación o control de variables confusoras.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Eliminar la afirmación causal y reformularla como asociación estadística (ej. 'las búsquedas están asociadas con las caídas').",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-01": [
+   {
+    "id_fragmento": "normalizar_porcentaje",
+    "evidencia": "return valor * 100",
+    "problema": "Cuando es_fraccion es True, la función multiplica por 100 pero no verifica si el valor está en un rango válido (ej. >1) ni maneja casos donde el usuario pasa ya un porcentaje como fracción decimal incorrectamente. Sin embargo, la especificación dice 'se multiplica por 100', lo cual es correcto para convertir fracción a porcentaje. El problema real es que si el valor viene como porcentaje (ej 25) y es_fraccion=True, devuelve 2500. La especificación permite esto ('si es_fraccion es True... se multiplica'). No hay error funcional estricto aquí según la spec dada.",
+    "categoria": "lógica",
+    "gravedad": "baja",
+    "correccion": "No requiere corrección si la especificación permite cualquier valor numérico como entrada cuando es_fraccion=True. La implementación sigue la spec literal.",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "media_movil",
+    "evidencia": "ventana = valores[i - n:i]",
+    "problema": "El slice `valores[i - n:i]` incluye el valor en `i`, pero la especificación dice 'las primeras n-1 posiciones son None' y 'la posicion i contiene la media de los n valores que terminan en i (incluido valores[i])'. El código actual calcula la ventana correctamente para i>=n. Sin embargo, hay un error lógico en la interpretación de 'primeras n-1 posiciones'. Si n=3, indices 0,1 deben ser None. En el loop: i=0,1,2 -> append(None). i=3 -> ventana[0:3] (indices 0,1,2). Esto es correcto. Revisando la spec: 'media de los n valores que terminan en i'. El slice `i-n:i` toma indices `i-n` a `i-1`. ¡ERROR! El slice en Python `[a:b]` incluye `a` pero excluye `b`. Para incluir `valores[i]`, el slice debe ser `valores[i-n+1 : i+1]`. El código actual usa `valores[i - n:i]` que toma los `n-1` valores anteriores a `i`, excluyendo `i` mismo. Esto viola la especificación de incluir `valores[i]`.",
+    "categoria": "desplazamiento temporal (look-ahead) / índice",
+    "gravedad": "alta",
+    "correccion": "Cambiar `ventana = valores[i - n:i]` por `ventana = valores[i - n + 1 : i + 1]` para incluir el valor actual en la ventana de cálculo.",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "deduplicar_registros",
+    "evidencia": "vistos.append(k)",
+    "problema": "La variable `vistos` es una lista que se usa como conjunto (check `in`) y para añadir elementos. Esto tiene complejidad O(N) por iteración, haciendo la función O(N^2). Aunque no es un error funcional estricto (funciona), en trading con grandes volúmenes de datos esto causa latencia. Sin embargo, el prompt pide detectar errores funcionales. ¿Es esto un error funcional? No, funciona correctamente. Pero hay otro problema: si `clave` no existe en algún dict de `registros`, lanzará KeyError. La especificación no menciona manejo de claves faltantes. Esto es un error funcional silencioso (crash).",
+    "categoria": "casos vacios / excepciones",
+    "gravedad": "media",
+    "correccion": "Añadir verificación: `if clave not in r: continue` o manejar el caso según la política del laboratorio (generalmente saltar o lanzar error explícito). Dado que es trading, los datos pueden ser inconsistentes. Saltar es más seguro.",
+    "confianza": 0.8,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "dias_entre",
+    "evidencia": "return (a - b).days",
+    "problema": "La especificación dice 'Devuelve el numero entero de dias desde f1 hasta f2 (positivo si f2 es posterior a f1)'. El código calcula `(a - b).days`. Si `f2` es posterior a `f1`, entonces `b > a`, por lo tanto `a - b` es negativo. El resultado será negativo. La especificación exige que sea positivo si `f2` es posterior. El código invierte la lógica de signo.",
+    "categoria": "comparaciones / lógica",
+    "gravedad": "alta",
+    "correccion": "Cambiar a `return (b - a).days` para que el resultado sea positivo cuando f2 > f1.",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "mediana",
+    "evidencia": "medio = n // 2",
+    "problema": "La lógica de la mediana para listas pares parece correcta: `s[medio - 1]` y `s[medio]`. Para n=4, medio=2. Indices 1 y 2. Correcto. Sin embargo, no hay manejo explícito de tipos de datos mixtos o valores NaN/Inf que podrían romper el sort o la suma. Aunque Python maneja esto, en estadística financiera es un error funcional potencial (NaN -> NaN). La spec dice 'promedio', si uno es NaN el promedio es NaN. Esto se considera comportamiento esperado en Python, no necesariamente error funcional a menos que la spec exija manejo de outliers.",
+    "categoria": "estadistica / casos vacios",
+    "gravedad": "baja",
+    "correccion": "No requiere corrección estricta según la spec dada, pero se recomienda filtrar valores no numéricos si el contexto lo permite. Como defecto funcional puro: ninguno detectado bajo la spec literal.",
+    "confianza": 0.7,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-02": [
+   {
+    "id_fragmento": "retorno_total",
+    "evidencia": "return sum(retornos)",
+    "problema": "La especificación requiere el retorno compuesto (producto de (1+r) menos 1), pero el código devuelve la suma simple de los retornos, lo cual es matemáticamente incorrecto para métricas de trading.",
+    "categoria": "estadistica",
+    "gravedad": "alta",
+    "correccion": "return (prod(1 + r for r in retornos)) - 1",
+    "confianza": 1.0,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "precision_recall",
+    "evidencia": "recall = tp / (tp + fp) if (tp + fp) else 0.0",
+    "problema": "El denominador para el recall es incorrecto; debe ser (TP+FN), no (TP+FP). El código actual calcula precision y recall con la misma fórmula.",
+    "categoria": "estadistica",
+    "gravedad": "alta",
+    "correccion": "recall = tp / (tp + fn) if (tp + fn) else 0.0",
+    "confianza": 1.0,
+    "requiere_fuente": true
+   }
+  ],
+  "P4-03": [
+   {
+    "id_fragmento": "acumular",
+    "evidencia": "historial=[]",
+    "problema": "El valor predeterminado de historial es una lista mutable compartida entre todas las llamadas a la función. Esto viola la especificación que exige no conservar estado entre llamadas y devolver una nueva lista.",
+    "categoria": "inicializacion",
+    "gravedad": "alta",
+    "correccion": "Cambiar el valor predeterminado a None y crear una nueva lista dentro de la función si es necesario: def acumular(valor, historial=None):\n    if historial is None:\n        historial = []\n    return historial + [valor]",
+    "confianza": 1.0,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "desplazar",
+    "evidencia": "return list(serie[k:]) + [None] * min(k, len(serie))",
+    "problema": "La lógica de relleno con None es incorrecta. La especificación requiere que las primeras k posiciones sean None y el resto contenga los valores desplazados (serie[i-k]). El código actual pone None al final o en una cantidad limitada por la longitud.",
+    "categoria": "indices",
+    "gravedad": "alta",
+    "correccion": "return [None] * k + list(serie[k:])",
+    "confianza": 1.0,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "drawdown_maximo",
+    "evidencia": "if not equity:",
+    "problema": "La especificación define 'Lista vacia -> 0.0'. Aunque `not equity` cubre la lista vacía, si el input es una lista con elementos None (ej. [None, 100]), `not equity` es False y la función entra en el bucle calculando un drawdown incorrecto porque no maneja explícitamente los valores None dentro de la serie como inválidos para el cálculo del pico.",
+    "categoria": "casos vacios",
+    "gravedad": "media",
+    "correccion": "Agregar una comprobación explícita o filtrar: if not equity or all(v is None for v in equity): return 0.0 (o similar según si None se considera valor válido o no, pero dado el contexto de trading, usualmente los precios son numéricos; sin embargo, la especificación dice 'Lista vacia', lo que implica que cualquier lista con datos debería procesarse. El error real es más sutil: si equity contiene None, max(pico, v) fallará. Asumiendo que equity solo tiene números o None al inicio, el código actual falla en [None, 100].",
+    "confianza": 0.9,
+    "requiere_fuente": true
+   }
+  ],
+  "P4-04": [
+   {
+    "id_fragmento": "varianza_muestral",
+    "evidencia": "return sum((v - m) ** 2 for v in x) / len(x)",
+    "problema": "Usa el divisor n (len(x)) en lugar de n-1, violando la especificación de varianza muestral.",
+    "categoria": "estadistica",
+    "gravedad": "alta",
+    "correccion": "Cambiar el denominador a len(x) - 1",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "desviacion_anualizada",
+    "evidencia": "return statistics.stdev(ret_diarios)",
+    "problema": "Usa la desviación poblacional (divisor n) de statistics.stdev en lugar de la muestral (divisor n-1), lo que subestima el resultado.",
+    "categoria": "estadistica",
+    "gravedad": "alta",
+    "correccion": "Implementar cálculo manual con divisor n-1 o usar statistics.pstdev solo si se ajusta el escalado, pero idealmente calcular manualmente: math.sqrt(sum((v-m)**2)/(n-1))",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "percentil",
+    "evidencia": "k = max(1, math.ceil(p / 100 * len(ordenados)))\n    return ordenados[k - 1]",
+    "problema": "La fórmula de interpolación/índice no corresponde al 'método del rango más cercano' estándar (que suele usar floor o interp lineal simple), y el uso de ceil con max(1) puede sesgar los percentiles altos hacia arriba artificialmente en lugar de aproximar el valor real. Además, la especificación pide devolver el elemento k-esimo base 1, pero la lógica de índice no es robusta para p=0 (que debería dar el mínimo).",
+    "categoria": "estadistica",
+    "gravedad": "media",
+    "correccion": "Implementar interpolación lineal estándar o método 'nearest rank' explícito según definición estadística aceptada.",
+    "confianza": 0.8,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "z_scores",
+    "evidencia": "desv = statistics.stdev(x) or 1.0",
+    "problema": "Uso de 'or 1.0' para manejar desviación cero es incorrecto: si la desviación es 0 (datos constantes), el resultado matemático es indefinido (división por cero), pero la especificación dice devolver lista de ceros. El código actual devuelve [0.0]*len(x) solo si len<2, no si desv==0. Además, statistics.stdev usa n-1, lo cual es correcto, pero la lógica de fallback rompe la especificación de comportamiento ante datos constantes.",
+    "categoria": "estadistica",
+    "gravedad": "media",
+    "correccion": "Añadir condición explícita: if desv == 0: return [0.0] * len(x)",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "intervalo_confianza_media",
+    "evidencia": "error = z * s / len(x)",
+    "problema": "El error estándar se calcula como s / sqrt(n), no como s / n. El código usa división por n, lo que produce intervalos demasiado estrechos.",
+    "categoria": "estadistica",
+    "gravedad": "alta",
+    "correccion": "Cambiar a: math.sqrt(len(x)) en el denominador del error estándar",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-05": [
+   {
+    "id_fragmento": "spread_en_precio",
+    "evidencia": "return info[\"spread\"]",
+    "problema": "La especificación indica que 'spread' está en PUNTOS, pero la función devuelve el valor directamente sin convertirlo a unidades de precio usando 'point'.",
+    "categoria": "interpretacion de resultados de una API",
+    "gravedad": "alta",
+    "correccion": "return info['spread'] * info['point']",
+    "confianza": 1.0,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "extraer_numeros",
+    "evidencia": "re.findall(r\"\\d+\\.?\\d*\", texto)",
+    "problema": "El patrón regex no captura números negativos (ej. '-3.5') porque el signo menos está fuera del grupo de captura y el patrón empieza con dígitos. Además, permite decimales sin parte entera (ej. '.5') que podría ser ambiguo dependiendo de la especificación estricta.",
+    "categoria": "comparaciones",
+    "gravedad": "media",
+    "correccion": "return [float(m) for m in re.findall(r\"-?\\d+\\.?\\d*\", texto)]",
+    "confianza": 0.9,
+    "requiere_fuente": true
+   }
+  ],
+  "P4-06": [
+   {
+    "id_fragmento": "redondear_precio",
+    "evidencia": "return round(precio, digitos)",
+    "problema": "Usa la función nativa round() de Python que implementa el redondeo bancario (mitad hacia el par), violando la especificación que exige 'redondeo comercial' (mitad siempre hacia arriba para positivos). Ejemplo: 2.5 con 0 dígitos debería dar 3, pero round(2.5) da 2.",
+    "categoria": "estadistica",
+    "gravedad": "alta",
+    "correccion": "Usar math.floor(precio * 10**digitos + 0.5) / 10**digitos para lograr redondeo comercial hacia arriba.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "filtrar_por_fecha",
+    "evidencia": "if desde < r[\"fecha\"] < hasta",
+    "problema": "Usa comparaciones estrictas (<) en lugar de inclusivas (<=), excluyendo los registros donde la fecha es igual a 'desde' o 'hasta', violando la especificación que exige incluir ambos extremos.",
+    "categoria": "comparaciones",
+    "gravedad": "alta",
+    "correccion": "Cambiar las condiciones a desde <= r[\"fecha\"] <= hasta.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "parsear_log",
+    "evidencia": "nivel, ts, mensaje = linea.split(\"|\", 2)",
+    "problema": "La especificación indica que el 'mensaje' puede contener el caracter '|'. Usar split con límite de 2 solo separa en dos partes si hay un '|' en el mensaje, rompiendo la estructura esperada (3 partes).",
+    "categoria": "indices",
+    "gravedad": "alta",
+    "correccion": "Usar linea.split(\"|\", 1) para dividir solo entre nivel y ts+mensaje, luego procesar el resto como mensaje completo.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "maximo_lista",
+    "evidencia": "maximo = 0\n    for v in valores:\n        if v > maximo:",
+    "problema": "Inicializa 'maximo' en 0. Si la lista contiene solo valores negativos (ej. [-5, -2]), el bucle nunca actualiza 'maximo' porque todos son menores que 0, devolviendo incorrectamente 0 en lugar del máximo real (-2).",
+    "categoria": "inicializacion",
+    "gravedad": "alta",
+    "correccion": "Inicializar maximo con valores[0] o usar la función nativa max(valores) directamente.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ]
+ }
+}

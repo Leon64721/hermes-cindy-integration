@@ -1,0 +1,86 @@
+{
+ "task_id": "C0P3-01_fb280",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "M1",
+    "evidencia": "Corregimos por 12 comparaciones con Bonferroni y reportamos el p-valor ajustado.",
+    "problema": "Se asume implícitamente que las 12 comparaciones provienen de un solo ANOVA o modelo lineal; si las comparaciones son post-hoc en modelos mixtos, de series temporales o independientes, la justificación es insuficiente. Además, el Bonferroni es conservador y puede tener bajo poder; sin especificar el número de pruebas totales realizadas, no se sabe si el ajuste fue correcto.",
+    "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+    "gravedad": "media",
+    "correccion": "Especificar el modelo estadístico base, el número total de hipótesis simultáneas (k) consideradas y confirmar que k=12 abarca todas las pruebas realizadas, no solo un subconjunto.",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Los resultados no incluyen spread, comisiones ni swaps.",
+    "problema": "Exclusión de costes de transacción en estrategias financieras sin indicar si el objetivo es académico puro o aplicado. Esto introduce un sesgo de supervivencia/optimismo (overfitting) porque los retornos reportados son netos de fricción cero; no es un error de cálculo, pero altera la validez externa y la interpretabilidad de la rentabilidad.",
+    "categoria": "RIEGO_METODOLOGICO",
+    "gravedad": "media",
+    "correccion": "Reportar al menos una simulación con costes realistas (spread promedio y comisiones por lote) o justificar explícitamente que los resultados son teóricos y no aplicables a ejecución real.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "El resultado es estadísticamente significativo.",
+    "problema": "La significancia estadística se interpreta como relevancia práctica o causalidad sin contexto (tamaño del efecto, intervalo de confianza, potencia, número de observaciones). El término 'estadísticamente significativo' sin valores numéricos (p-valor, d) no permite evaluar la magnitud ni la robustez.",
+    "categoria": "INFO_INSUFICIENTE",
+    "gravedad": "media",
+    "correccion": "Incluir el valor del estadístico de prueba (por ejemplo, t o z), el p-valor ajustado correspondiente y, preferentemente, un tamaño del efecto con su intervalo de confianza.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "El indicador sube siempre antes de cada rally, por lo tanto el indicador causa los rallies.",
+    "problema": "Falacia post hoc ergo propter hoc: la precedencia temporal no implica causalidad; hay una correlación observada pero sin prueba de causalidad (experimentos, instrumental variables, modelos de vectores autorregresivos con dirección causal). Además, puede ser un sesgo de confirmación o sobreajuste a patrones específicos.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Establecer una relación causal mediante pruebas adecuadas (causal discovery, Granger causality) y controlar variables de confusión; evitar inferir causalidad solo por correlación temporal.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M6",
+    "evidencia": "El stop es de 26 pips en el DAX, que equivalen a 26 puntos del índice sin ninguna conversión.",
+    "problema": "Pip y punto no son lo mismo para todos los índices; para el DAX (contratos CFD), generalmente un pip se traduce aproximadamente a 10-50 puntos del índice dependiendo del proveedor. Afirmar que son equivalentes sin especificar el contrato es incorrecto y puede derivar en una mala gestión de riesgo.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Especificar la conversión exacta: cuántos pips equivalen a X puntos del DAX según el contrato estándar del proveedor (por ejemplo, 1 pip = 2.5 puntos del índice para contratos CFD tipo standard) y recalcular la posición en base a esa conversión.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 910,
+  "malformed_lines": 0,
+  "session_id": "local-b1f676b91f14a4869299e7067ecbc69ae3b8bb02dd46e0cb3a092c84d72f7384",
+  "tokens": {
+   "input": 1425,
+   "output": 916,
+   "total": 2341,
+   "cache_read": 996,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 115569,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 117.132,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

@@ -1,0 +1,56 @@
+{
+ "task_id": "CP2-05_0_0b4ab",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "S4",
+    "evidencia": "con shift de menos uno la serie se mueve hacia atras y entonces no se filtra informacion futura",
+    "problema": "Terminología incorrecta: en pandas shift(-1) avanza el valor (lead) introduciendo anticipación, mientras que shift(1) retrasa. Describirlo como 'hacia atras' genera confusión técnica respecto al filtrado de datos futuros.",
+    "categoria": "indicador",
+    "gravedad": "media",
+    "correccion": "con shift de menos uno la serie se mueve hacia adelante y utiliza información futura",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S7",
+    "evidencia": "quitar el sesgo bajo el rendimiento anual de veinte por ciento a doce, una caida del sesenta por ciento",
+    "problema": "Error numérico: la caída relativa de 20% a 12% es del 40%, no del 60%. La frase 'bajo el rendimiento' también sugiere una transcripción ambigua o error gramatical ('bajamos' vs 'debajo').",
+    "categoria": "porcentaje",
+    "gravedad": "alta",
+    "correccion": "una caída del cuarenta por ciento en términos relativos (o especificar puntos porcentuales)",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 286,
+  "malformed_lines": 0,
+  "session_id": "local-b4410a48bbc32ef6d7160ddaa747892f05684b0467ac272904a448407b6a9e87",
+  "tokens": {
+   "input": 1487,
+   "output": 5343,
+   "total": 6830,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 258750,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 260.38,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

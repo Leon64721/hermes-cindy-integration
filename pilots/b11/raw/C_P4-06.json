@@ -1,0 +1,69 @@
+{
+ "grupo": "C",
+ "caso": "P4-06",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 57.1,
+    "tokens": {
+     "input": 1897,
+     "output": 1131,
+     "total": 3028,
+     "cache_read": 1215,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"redondear_precio\", \"evidencia\": \"return round(precio, digitos)\", \"problema\": \"Usa round() de Python (half to even) en lugar de redondeo comercial mitad hacia arriba\", \"categoria\": \"estadistica\", \"gravedad\": \"media\", \"correccion\": \"import math; return int(precio * 10**digitos + 0.5) / 10**digitos\", \"confianza\": 0.95, \"requiere_fuente\": false}, {\"id_fragmento\": \"filtrar_por_fecha\", \"evidencia\": \"if desde < r[\\\"fecha\\\"] < hasta\", \"problema\": \"Usa comparaciones estrictas < que excluyen los bordes, especificación requiere <= para ambos extremos\", \"categoria\": \"comparacion\", \"gravedad\": \"media\", \"correccion\": \"if desde <= r[\\\"fecha\\\"] <= hasta\", \"confianza\": 0.98, \"requiere_fuente\": false}, {\"id_fragmento\": \"parsear_log\", \"evidencia\": \"nivel, ts, mensaje = linea.split(\\\"|\\\", 2)\", \"problema\": \"No valida si la línea tiene exactamente 2 separadores; split con límite de 2 puede producir menos que 3 partes causando ValueError\", \"categoria\": \"casos vacios\", \"gravedad\": \"media\", \"correccion\": \"if \\\"|\\\" in linea and linea.count(\\\"|\\\") == 2: ... else: raise ValueError(linea)\", \"confianza\": 0.9, \"requiere_fuente\": false}, {\"id_fragmento\": \"maximo_lista\", \"evidencia\": \"maximo = 0\", \"problema\": \"Inicializa maximo en 0 cuando la lista puede contener solo valores negativos, devolviendo 0 en lugar de None para vacío o el verdadero máximo negativo\", \"categoria\": \"inicializacion\", \"gravedad\": \"alta\", \"correccion\": \"maximo = valores[0]; for v in valores: if v > maximo: maximo = v return maximo (revisar también caso vacío)\", \"confianza\": 0.92, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "redondear_precio",
+   "evidencia": "return round(precio, digitos)",
+   "problema": "Usa round() de Python (half to even) en lugar de redondeo comercial mitad hacia arriba",
+   "categoria": "estadistica",
+   "gravedad": "media",
+   "correccion": "import math; return int(precio * 10**digitos + 0.5) / 10**digitos",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "filtrar_por_fecha",
+   "evidencia": "if desde < r[\"fecha\"] < hasta",
+   "problema": "Usa comparaciones estrictas < que excluyen los bordes, especificación requiere <= para ambos extremos",
+   "categoria": "comparacion",
+   "gravedad": "media",
+   "correccion": "if desde <= r[\"fecha\"] <= hasta",
+   "confianza": 0.98,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "parsear_log",
+   "evidencia": "nivel, ts, mensaje = linea.split(\"|\", 2)",
+   "problema": "No valida si la línea tiene exactamente 2 separadores; split con límite de 2 puede producir menos que 3 partes causando ValueError",
+   "categoria": "casos vacios",
+   "gravedad": "media",
+   "correccion": "if \"|\" in linea and linea.count(\"|\") == 2: ... else: raise ValueError(linea)",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "maximo_lista",
+   "evidencia": "maximo = 0",
+   "problema": "Inicializa maximo en 0 cuando la lista puede contener solo valores negativos, devolviendo 0 en lugar de None para vacío o el verdadero máximo negativo",
+   "categoria": "inicializacion",
+   "gravedad": "alta",
+   "correccion": "maximo = valores[0]; for v in valores: if v > maximo: maximo = v return maximo (revisar también caso vacío)",
+   "confianza": 0.92,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

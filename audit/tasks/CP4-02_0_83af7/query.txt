@@ -1,0 +1,55 @@
+Eres revisor de codigo Python de un laboratorio de estadistica y trading. NO ejecutes nada. Revisa cada funcion y detecta errores funcionales: indices, desplazamientos temporales (look-ahead), comparaciones, valores predeterminados, inicializacion, unidades, redondeo, estadistica, interpretacion de resultados de una API, casos vacios y errores silenciosos. Usa como id_fragmento el NOMBRE de la funcion con el problema. Reporta SOLO funciones cuyo comportamiento VIOLA su especificacion; las sugerencias opcionales de robustez, estilo o rendimiento NO son defectos y no deben reportarse.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+ESPECIFICACION:
+exactitud(y_real, y_pred): fraccion de posiciones donde y_real == y_pred, entre 0 y 1. Longitudes distintas -> ValueError. Listas vacias -> 0.0.
+precision_recall(y_real, y_pred, positivo=1): devuelve (precision, recall) de la clase 'positivo'. precision = VP/(VP+FP); recall = VP/(VP+FN). Si un denominador es 0, esa metrica vale 0.0.
+f1(precision, recall): media armonica 2*p*r/(p+r); si p + r == 0 devuelve 0.0.
+retorno_total(retornos): retornos simples por periodo en fraccion (0.01 = 1%). Devuelve el retorno compuesto total (producto de (1+r) menos 1). Lista vacia -> 0.0.
+tasa_acierto_pct(ganancias): porcentaje (0 a 100) de operaciones con ganancia estrictamente mayor que 0. Lista vacia -> 0.0. Se asume que no hay valores NaN.
+
+CODIGO:
+def exactitud(y_real, y_pred):
+    if len(y_real) != len(y_pred):
+        raise ValueError("longitudes distintas")
+    if not y_real:
+        return 0.0
+    aciertos = sum(1 for a, b in zip(y_real, y_pred) if a == b)
+    return aciertos / len(y_real)
+
+
+def precision_recall(y_real, y_pred, positivo=1):
+    tp = fp = fn = 0
+    for a, b in zip(y_real, y_pred):
+        if b == positivo and a == positivo:
+            tp += 1
+        elif b == positivo and a != positivo:
+            fp += 1
+        elif b != positivo and a == positivo:
+            fn += 1
+    precision = tp / (tp + fp) if (tp + fp) else 0.0
+    recall = tp / (tp + fp) if (tp + fp) else 0.0
+    return precision, recall
+
+
+def f1(precision, recall):
+    if precision + recall == 0:
+        return 0.0
+    return 2 * precision * recall / (precision + recall)
+
+
+def retorno_total(retornos):
+    return sum(retornos)
+
+
+def tasa_acierto_pct(ganancias):
+    if len(ganancias) == 0:
+        return 0.0
+    ganadoras = 0
+    for g in ganancias:
+        if g > 0:
+            ganadoras += 1
+    return 100.0 * ganadoras / len(ganancias)
+
+Responde SOLO con un objeto JSON con las claves: hallazgos

@@ -1,0 +1,45 @@
+{
+ "grupo": "B",
+ "caso": "P4-03",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 35.1,
+    "carga_s": 0.0,
+    "prefill_s": 4.34,
+    "gen_s": 30.68,
+    "tok_in": 518,
+    "tok_out": 655,
+    "tok_s_gen": 21.3
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"anualizar\",\"evidencia\":\"return (1 + r_diario) ** dias - 1\",\"problema\":\"Error de desplazamiento temporal (look-ahead): La función asume que 'r_diario' es un rendimiento diario, pero eleva ese valor a la potencia de 'dias' (252 por defecto). Esto calcula el compuesto anual incorrectamente multiplicando el efecto del día en todos los días futuros simultáneamente, en lugar de compounding iterativo o usando la aproximación exponencial correcta para convertir una tasa diaria a anual.\",\"categoria\":\"estadistica\",\"gravedad\":\"alta\",\"correccion\":\"Usar (1 + r_diario) ** 252 - 1 solo si r_diario es un rendimiento acumulado diario representativo, pero lo estándar es annualizar usando exp(dias * log(1+r)) o simplemente multiplicar la tasa simple por el factor de tiempo si es una tasa continua. Para convertir una tasa diaria a anual compuesta correctamente: return (1 + r_diario) ** 252 - 1 es matemáticamente válido solo si r_diario es el rendimiento del día y se quiere proyectarlo, pero semánticamente suele confundirse con annualizar una tasa simple. El error real aquí es conceptual: 'r_diario' suele ser un retorno de un periodo corto (ej. 1 día), y elevarlo a 252 simula la anualización compuesta correcta. Sin embargo, si 'r_diario' es un promedio o una tasa simple, el cálculo falla. La corrección robusta para annualizar un rendimiento diario r a anual es: return (1 + r) ** 252 - 1. Pero si el input es una tasa de interés diaria simple, debe ser r * 252. Dado el contexto de trading, la fórmula compuesta es usualmente la correcta para retornos logarítmicos o aritméticos diarios, pero la función no valida que 'dias' sea 252 siempre, permitiendo look-ahead si se pasa un día futuro.\",\"confianza\":0.8,\"requiere_fuente\":true},{\"id_fragmento\":\"desv_muestral\",\"evidencia\":\"return (sum((x - m) ** 2 for x in xs) / (len(xs) - 1)) ** 0.5\",\"problema\":\"Error de inicialización y casos vacíos: Si 'xs' está vacío, 'len(xs)' es 0, causando división por cero en el denominador '(len(xs) - 1)' (-1), lo que devuelve NaN o error dependiendo del lenguaje (en Python lanzaría ZeroDivisionError). Además, no maneja el caso de una sola muestra donde la desviación estándar muestral es indefinida.\",\"categoria\":\"estadistica\",\"gravedad\":\"alta\",\"correccion\":\"Agregar validación: if not xs or len(xs) < 2: return float('nan') o None. Usar numpy si está disponible para manejar estos casos nativamente.\",\"confianza\":0.95,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "anualizar",
+   "evidencia": "return (1 + r_diario) ** dias - 1",
+   "problema": "Error de desplazamiento temporal (look-ahead): La función asume que 'r_diario' es un rendimiento diario, pero eleva ese valor a la potencia de 'dias' (252 por defecto). Esto calcula el compuesto anual incorrectamente multiplicando el efecto del día en todos los días futuros simultáneamente, en lugar de compounding iterativo o usando la aproximación exponencial correcta para convertir una tasa diaria a anual.",
+   "categoria": "estadistica",
+   "gravedad": "alta",
+   "correccion": "Usar (1 + r_diario) ** 252 - 1 solo si r_diario es un rendimiento acumulado diario representativo, pero lo estándar es annualizar usando exp(dias * log(1+r)) o simplemente multiplicar la tasa simple por el factor de tiempo si es una tasa continua. Para convertir una tasa diaria a anual compuesta correctamente: return (1 + r_diario) ** 252 - 1 es matemáticamente válido solo si r_diario es el rendimiento del día y se quiere proyectarlo, pero semánticamente suele confundirse con annualizar una tasa simple. El error real aquí es conceptual: 'r_diario' suele ser un retorno de un periodo corto (ej. 1 día), y elevarlo a 252 simula la anualización compuesta correcta. Sin embargo, si 'r_diario' es un promedio o una tasa simple, el cálculo falla. La corrección robusta para annualizar un rendimiento diario r a anual es: return (1 + r) ** 252 - 1. Pero si el input es una tasa de interés diaria simple, debe ser r * 252. Dado el contexto de trading, la fórmula compuesta es usualmente la correcta para retornos logarítmicos o aritméticos diarios, pero la función no valida que 'dias' sea 252 siempre, permitiendo look-ahead si se pasa un día futuro.",
+   "confianza": 0.8,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "desv_muestral",
+   "evidencia": "return (sum((x - m) ** 2 for x in xs) / (len(xs) - 1)) ** 0.5",
+   "problema": "Error de inicialización y casos vacíos: Si 'xs' está vacío, 'len(xs)' es 0, causando división por cero en el denominador '(len(xs) - 1)' (-1), lo que devuelve NaN o error dependiendo del lenguaje (en Python lanzaría ZeroDivisionError). Además, no maneja el caso de una sola muestra donde la desviación estándar muestral es indefinida.",
+   "categoria": "estadistica",
+   "gravedad": "alta",
+   "correccion": "Agregar validación: if not xs or len(xs) < 2: return float('nan') o None. Usar numpy si está disponible para manejar estos casos nativamente.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

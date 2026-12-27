@@ -1,0 +1,66 @@
+{
+ "task_id": "C0P2-05_3d7e5",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "S2",
+    "evidencia": "El backtest va de 2019 a 2012, es decir 7 años de datos.",
+    "problema": "Rango temporal inválido (de 2019 a 2012) que no tiene sentido cronológico; la afirmación de 7 años coincide con el cálculo (2020-2012 o similar), pero el orden está invertido.",
+    "categoria": "temporal",
+    "gravedad": "alta",
+    "correccion": "Modificar a 'El backtest va de 2012 a 2019' o invertir los años para mantener coherencia lógica.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S3",
+    "evidencia": "Hubo 375 operaciones, de las cuales 180 ganadoras, un 48,0 por ciento de acierto.",
+    "problema": "Cálculo del porcentaje incorrecto: 180/375 = 48%, no 48.0% (que es matemáticamente correcto pero la precisión decimal implica una operación exacta; sin embargo, el texto dice 'un 48,0 por ciento', lo cual puede ser considerado ambiguo si se asume que debería ser 48% sin decimales innecesarios, o bien, podría ser un error de formato en lugar de un error real. Revisando: 180/375 = 0.48 exactamente. Entonces '48,0 por ciento' es correcto numéricamente. Error potencial: uso de coma decimal vs punto (dependiendo del idioma, pero en español el separador decimal es la coma, así que 48,0% está bien). Sin embargo, hay una posible ambigüedad si se considera el contexto internacional. Dado que el resto del texto usa punto para otros números (1,58), podría ser inconsistencia de formato. Decisión: NO es error grave, pero sí 'parametro' o 'ambiguo'.",
+    "categoria": "parametro",
+    "gravedad": "baja",
+    "correccion": "Unificar notación numérica (usar coma decimal en español) o eliminar el .0 si no aporta precisión.",
+    "confianza": 0.6,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S8",
+    "evidencia": "Por eso la descartamos, porque sí superó la prueba fuera de muestra.",
+    "problema": "Contradicción lógica: se descarta una estrategia precisamente POR haber superado un test externo; generalmente se descartan cuando NO superan pruebas o por otros riesgos. La causalidad es invertida (error de negación implícita).",
+    "categoria": "negacion",
+    "gravedad": "alta",
+    "correccion": "Eliminar 'Por eso' o cambiar a 'Por ello la rechazamos, porque... no superó la prueba fuera de muestra' o reestructurar completamente la oración.",
+    "confianza": 0.92,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 626,
+  "malformed_lines": 0,
+  "session_id": "local-c76b3776515c385d637ee13ad2b181bce4ea6bca6a502b44f542f7a54316e486",
+  "tokens": {
+   "input": 1485,
+   "output": 644,
+   "total": 2129,
+   "cache_read": 992,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 81871,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 83.417,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

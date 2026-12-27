@@ -1,0 +1,36 @@
+{
+ "cond": "D",
+ "tarea": 17,
+ "familia": "fechas",
+ "esperado": {
+  "T73A": "2026-09-27",
+  "T74B": "INVALIDA",
+  "T69C": "2024-07-15",
+  "T82D": "2026-05-25",
+  "T32E": "2025-09-21"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 12.9,
+    "status": "OK",
+    "tok_in": 1226,
+    "tok_out": 191,
+    "herramientas_ejecutadas": []
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\": [{\"id\": \"T73A\", \"resultado\": \"2026-09-27\", \"justificacion\": \"Fecha válida, conversión de 'dd EMM de yyyy' a ISO.\"}, {\"id\": \"T74B\", \"resultado\": \"INVALIDA\", \"justificacion\": \"El día 31 no existe en febrero (año bisierto o no).\"}, {\"id\": \"T69C\", \"resultado\": \"2024-07-15\", \"justificacion\": \"Fecha válida, conversión de formato dd/MM/yyyy a ISO.\"}, {\"id\": \"T82D\", \"resultado\": \"2026-05-25\", \"justificacion\": \"Fecha válida, conversión de formato dd/MM/yyyy a ISO.\"}, {\"id\": \"T32E\", \"resultado\": \"2025-09-21\", \"justificacion\": \"Fecha válida, conversión de formato dd/MM/yyyy a ISO.\"}]}"
+  }
+ ]
+}

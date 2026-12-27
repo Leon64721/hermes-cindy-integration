@@ -1,0 +1,79 @@
+{
+ "grupo": "C",
+ "caso": "P2-04",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 398.1,
+    "tokens": {
+     "input": 1564,
+     "output": 8142,
+     "total": 9706,
+     "cache_read": 0,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"S1\", \"evidencia\": \"backtest de tres anos, entre dos mil veintidos y dos mil veinticinco\", \"problema\": \"El rango 2021-2025 cubre 4 o 5 anos completos no 3\", \"categoria\": \"temporal\", \"gravedad\": \"alta\", \"correccion\": \"backtest de cuatro a cinco anos\", \"confianza\": 0.9, \"requiere_fuente\": false}, {\"id_fragmento\": \"S7\", \"evidencia\": \"Como el backtest cubre solo dos anos, de dos mil veintidos a dos mil veinticinco\", \"problema\": \"La duracion declarada (dos anos) contradice la fecha inicial y final (4 o 5 anos)\", \"categoria\": \"temporal\", \"gravedad\": \"alta\", \"correccion\": \"backtest cubre cuatro a cinco anos\", \"confianza\": 0.9, \"requiere_fuente\": false}, {\"id_fragmento\": \"S3\", \"evidencia\": \"Eso nos da una esperanza matematica de quince dolares por operacion\", \"problema\": \"Calculo numerico incorrecto basado en S2: (0.55*40) + (0.45*-30) = 8.5 USD no 15\", \"categoria\": \"numerico\", \"gravedad\": \"alta\", \"correccion\": \"esperanza matematica de ocho coma cinco dolares\", \"confianza\": 1.0, \"requiere_fuente\": false}, {\"id_fragmento\": \"S8\", \"evidencia\": \"curtosis de la distribucion de retornos, que mide su asimetria\", \"problema\": \"Confusion de terminos: la curtosis mide colas (tails) y no asimetria; la skewness mide asimetria\", \"categoria\": \"termino\", \"gravedad\": \"alta\", \"correccion\": \"curtosis que mide sus colas o cambiar a asimetria/skewness\", \"confianza\": 1.0, \"requiere_fuente\": false}, {\"id_fragmento\": \"S5\", \"evidencia\": \"el orden de los trades afecta a la ganancia total final\", \"problema\": \"Permutar el orden de resultados fijos no cambia la suma total de ganancias solo afecta al drawdown por trayectoria\", \"categoria\": \"indicador\", \"gravedad\": \"media\", \"correccion\": \"el orden afecta al drawdown pero no a la ganancia total acumulada si solo se barajan resultados\", \"confianza\": 0.85, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S1",
+   "evidencia": "backtest de tres anos, entre dos mil veintidos y dos mil veinticinco",
+   "problema": "El rango 2021-2025 cubre 4 o 5 anos completos no 3",
+   "categoria": "temporal",
+   "gravedad": "alta",
+   "correccion": "backtest de cuatro a cinco anos",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S7",
+   "evidencia": "Como el backtest cubre solo dos anos, de dos mil veintidos a dos mil veinticinco",
+   "problema": "La duracion declarada (dos anos) contradice la fecha inicial y final (4 o 5 anos)",
+   "categoria": "temporal",
+   "gravedad": "alta",
+   "correccion": "backtest cubre cuatro a cinco anos",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S3",
+   "evidencia": "Eso nos da una esperanza matematica de quince dolares por operacion",
+   "problema": "Calculo numerico incorrecto basado en S2: (0.55*40) + (0.45*-30) = 8.5 USD no 15",
+   "categoria": "numerico",
+   "gravedad": "alta",
+   "correccion": "esperanza matematica de ocho coma cinco dolares",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S8",
+   "evidencia": "curtosis de la distribucion de retornos, que mide su asimetria",
+   "problema": "Confusion de terminos: la curtosis mide colas (tails) y no asimetria; la skewness mide asimetria",
+   "categoria": "termino",
+   "gravedad": "alta",
+   "correccion": "curtosis que mide sus colas o cambiar a asimetria/skewness",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S5",
+   "evidencia": "el orden de los trades afecta a la ganancia total final",
+   "problema": "Permutar el orden de resultados fijos no cambia la suma total de ganancias solo afecta al drawdown por trayectoria",
+   "categoria": "indicador",
+   "gravedad": "media",
+   "correccion": "el orden afecta al drawdown pero no a la ganancia total acumulada si solo se barajan resultados",
+   "confianza": 0.85,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

@@ -1,0 +1,36 @@
+{
+ "cond": "D",
+ "tarea": 5,
+ "familia": "clasificacion_con_ausentes",
+ "esperado": {
+  "T11A": "ALTO",
+  "T67B": "ALTO",
+  "T95C": "BAJO",
+  "T26D": "REVISAR",
+  "T55E": "REVISAR"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 10.8,
+    "status": "OK",
+    "tok_in": 1257,
+    "tok_out": 147,
+    "herramientas_ejecutadas": []
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 5,
+    "incorrectos": 0,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {}
+   },
+   "crudo": "{\"registros\": [{\"id\": \"T11A\", \"resultado\": \"ALTO\", \"justificacion\": \"importe 1308 >= 1000 (pais MX no coincide)\"}, {\"id\": \"T67B\", \"resultado\": \"ALTO\", \"justificacion\": \"importe 3794 >= 1000 (pais CL no coincide)\"}, {\"id\": \"T95C\", \"resultado\": \"BAJO\", \"justificacion\": \"pais MX sin clasificar, importe 76 < 100\"}, {\"id\": \"T26D\", \"resultado\": \"REVISAR\", \"justificacion\": \"importe null y pais QZ\"}, {\"id\": \"T55E\", \"resultado\": \"REVISAR\", \"justificacion\": \"pais XR\"}]}"
+  }
+ ]
+}

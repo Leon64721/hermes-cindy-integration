@@ -1,0 +1,46 @@
+{
+ "task_id": "CP2-02_0_4c817",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "S4",
+    "evidencia": "Despues suavizamos ambas series con una media exponencial de alfa uno entre catorce, que es el suavizado de Wilder.",
+    "problema": "El factor de suavizado de Wilder estándar utiliza 2/(N+1) (para N=14 sería 2/15), no 1/N.",
+    "categoria": "parametro",
+    "gravedad": "alta",
+    "correccion": "usar alpha igual a dos entre quince (0.133)",
+    "confianza": 0.98,
+    "requiere_fuente": true
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 130,
+  "malformed_lines": 0,
+  "session_id": "local-3a0deb0ef6ee5c30ab1c85f24bac6894af6f785adebfc94f1d17a5b5f927e99f",
+  "tokens": {
+   "input": 1510,
+   "output": 4781,
+   "total": 6291,
+   "cache_read": 1023,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 230095,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 231.763,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

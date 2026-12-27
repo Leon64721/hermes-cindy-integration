@@ -1,0 +1,59 @@
+{
+ "grupo": "C",
+ "caso": "P4-01",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 161.0,
+    "tokens": {
+     "input": 1862,
+     "output": 3270,
+     "total": 5132,
+     "cache_read": 0,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"media_movil\", \"evidencia\": \"if i < n: resultado.append(None)\", \"problema\": \"La especificación indica que solo las primeras n-1 posiciones son None. El código pone None en n posiciones (i desde 0 hasta n-1). Debería ser de 0 a n-2.\", \"categoria\": \"desplazamiento temporal\", \"gravedad\": \"alta\", \"correccion\": \"Cambiar condición a 'if i < n - 1:'\", \"confianza\": 1.0, \"requiere_fuente\": false}, {\"id_fragmento\": \"media_movil\", \"evidencia\": \"ventana = valores[i - n:i]\", \"problema\": \"La ventana excluye el valor actual: va de i-n a i-1. La especificación dice 'incluido valores[i]', por lo que debe ser [i-n+1:i+1].\", \"categoria\": \"desplazamiento temporal\", \"gravedad\": \"alta\", \"correccion\": \"Cambiar a 'ventana = valores[max(0, i - n + 1):i + 1]'\", \"confianza\": 1.0, \"requiere_fuente\": false}, {\"id_fragmento\": \"dias_entre\", \"evidencia\": \"return (a - b).days\", \"problema\": \"Devuelve el opuesto de lo especificado: es positivo si f2 es posterior a f1, pero (a-b) será negativo en ese caso.\", \"categoria\": \"desplazamiento temporal\", \"gravedad\": \"alta\", \"correccion\": \"Cambiar a 'return (b - a).days'\", \"confianza\": 1.0, \"requiere_fuente\": false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "media_movil",
+   "evidencia": "if i < n: resultado.append(None)",
+   "problema": "La especificación indica que solo las primeras n-1 posiciones son None. El código pone None en n posiciones (i desde 0 hasta n-1). Debería ser de 0 a n-2.",
+   "categoria": "desplazamiento temporal",
+   "gravedad": "alta",
+   "correccion": "Cambiar condición a 'if i < n - 1:'",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "media_movil",
+   "evidencia": "ventana = valores[i - n:i]",
+   "problema": "La ventana excluye el valor actual: va de i-n a i-1. La especificación dice 'incluido valores[i]', por lo que debe ser [i-n+1:i+1].",
+   "categoria": "desplazamiento temporal",
+   "gravedad": "alta",
+   "correccion": "Cambiar a 'ventana = valores[max(0, i - n + 1):i + 1]'",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "dias_entre",
+   "evidencia": "return (a - b).days",
+   "problema": "Devuelve el opuesto de lo especificado: es positivo si f2 es posterior a f1, pero (a-b) será negativo en ese caso.",
+   "categoria": "desplazamiento temporal",
+   "gravedad": "alta",
+   "correccion": "Cambiar a 'return (b - a).days'",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

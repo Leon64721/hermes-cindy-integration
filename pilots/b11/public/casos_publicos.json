@@ -1,0 +1,454 @@
+{
+ "p002": [
+  {
+   "caso": "P2-01",
+   "fragmentos": [
+    {
+     "id": "S1",
+     "texto": "Hoy vamos a ver como se hace un analisis walk forward en una estrategia de cruce de medias moviles sobre el euro dolar en grafico de una hora."
+    },
+    {
+     "id": "S2",
+     "texto": "Usamos cinco anos de datos, es decir, unos sesenta meses, y dividimos en ventanas de optimizacion de doce meses."
+    },
+    {
+     "id": "S3",
+     "texto": "La media rapida es de veinte periodos y la lenta de cincuenta."
+    },
+    {
+     "id": "S4",
+     "texto": "Cada ventana de prueba fuera de muestra dura tres meses, asi que con doce de optimizacion y tres de prueba salen unas veinte ventanas en total."
+    },
+    {
+     "id": "S5",
+     "texto": "En cada ventana elegimos los parametros con mejor factor de beneficio dentro de la muestra y los aplicamos sin tocarlos a la ventana siguiente."
+    },
+    {
+     "id": "S6",
+     "texto": "Recordad que la media rapida era de veinticinco periodos, asi que el cruce ocurre antes que con la lenta."
+    },
+    {
+     "id": "S7",
+     "texto": "La eficiencia walk forward se calcula como el rendimiento fuera de muestra dividido entre el rendimiento dentro de muestra, ambos anualizados."
+    },
+    {
+     "id": "S8",
+     "texto": "Obtenemos un rendimiento de ocho por ciento fuera de muestra frente a diez dentro, o sea una eficiencia del ciento veinticinco por ciento, que es muy buena."
+    }
+   ]
+  },
+  {
+   "caso": "P2-02",
+   "fragmentos": [
+    {
+     "id": "S1",
+     "texto": "En este video vamos a calcular el RSI de catorce periodos con pandas sin usar ninguna libreria externa de indicadores."
+    },
+    {
+     "id": "S2",
+     "texto": "Primero calculamos la diferencia de precios de cierre consecutivos con el metodo diff."
+    },
+    {
+     "id": "S3",
+     "texto": "Separamos las ganancias, que son los valores positivos, de las perdidas, que tomamos en valor absoluto."
+    },
+    {
+     "id": "S4",
+     "texto": "Despues suavizamos ambas series con una media exponencial de alfa uno entre catorce, que es el suavizado de Wilder."
+    },
+    {
+     "id": "S5",
+     "texto": "El RSI es cien menos cien dividido entre uno mas la fuerza relativa, donde la fuerza relativa es la ganancia media entre la perdida media."
+    },
+    {
+     "id": "S6",
+     "texto": "Si la perdida media es cero el RSI vale cien, y hay que tratar ese caso aparte para evitar una division entre cero."
+    },
+    {
+     "id": "S7",
+     "texto": "Los primeros valores salen vacios porque no hay suficientes datos para llenar la ventana, y eso es normal."
+    },
+    {
+     "id": "S8",
+     "texto": "Recordad que el RSI es un oscilador acotado entre cero y cien."
+    }
+   ]
+  },
+  {
+   "caso": "P2-03",
+   "fragmentos": [
+    {
+     "id": "S1",
+     "texto": "El ratio de Sharpe divide el exceso de retorno sobre la tasa libre de riesgo entre la desviacion tipica de los retornos."
+    },
+    {
+     "id": "S2",
+     "texto": "Para pasar un Sharpe diario a anual multiplicamos por la raiz de doscientos cincuenta y dos, que son los dias de mercado en un ano."
+    },
+    {
+     "id": "S3",
+     "texto": "El ratio de Sortino es parecido al de Sharpe, pero en el denominador solo cuenta la desviacion de los retornos negativos."
+    },
+    {
+     "id": "S4",
+     "texto": "El ratio de Calmar divide el retorno anual entre la volatilidad anual de la estrategia."
+    },
+    {
+     "id": "S5",
+     "texto": "Un Sharpe alto en una muestra corta puede ser simple suerte, asi que conviene calcular un intervalo de confianza."
+    },
+    {
+     "id": "S6",
+     "texto": "Si la muestra tiene un solo ano, el error estandar del Sharpe anual es de orden uno, asi que un Sharpe de uno no se distingue de cero."
+    },
+    {
+     "id": "S7",
+     "texto": "Siempre hay que reportar el numero de estrategias probadas junto con el mejor Sharpe."
+    },
+    {
+     "id": "S8",
+     "texto": "Para comparar estrategias usamos la misma ventana temporal y los mismos costes."
+    }
+   ]
+  },
+  {
+   "caso": "P2-04",
+   "fragmentos": [
+    {
+     "id": "S1",
+     "texto": "Vamos a montar una simulacion de Monte Carlo remuestreando el orden de los trades de un backtest de tres anos, entre dos mil veintidos y dos mil veinticinco."
+    },
+    {
+     "id": "S2",
+     "texto": "Tenemos doscientos trades con una ganancia media de cuarenta dolares y una perdida media de treinta, con un acierto del cincuenta y cinco por ciento."
+    },
+    {
+     "id": "S3",
+     "texto": "Eso nos da una esperanza matematica de quince dolares por operacion."
+    },
+    {
+     "id": "S4",
+     "texto": "Barajamos el orden mil veces y calculamos el drawdown maximo en cada barajado."
+    },
+    {
+     "id": "S5",
+     "texto": "Importante: el orden de los trades afecta a la ganancia total final, y por eso el drawdown cambia entre barajados."
+    },
+    {
+     "id": "S6",
+     "texto": "Tomamos el percentil noventa y cinco de los drawdowns simulados como estimacion conservadora."
+    },
+    {
+     "id": "S7",
+     "texto": "Como el backtest cubre solo dos anos, de dos mil veintidos a dos mil veinticinco, doscientos trades es una muestra razonable."
+    },
+    {
+     "id": "S8",
+     "texto": "Tambien miramos la curtosis de la distribucion de retornos, que mide su asimetria."
+    },
+    {
+     "id": "S9",
+     "texto": "Si el percentil noventa y cinco del drawdown supera nuestro limite de riesgo, reducimos el tamano de posicion."
+    }
+   ]
+  },
+  {
+   "caso": "P2-05",
+   "fragmentos": [
+    {
+     "id": "S1",
+     "texto": "Hoy hablamos de sesgo de anticipacion al construir senales con pandas."
+    },
+    {
+     "id": "S2",
+     "texto": "Si calculas la media movil con el cierre de hoy y operas al cierre de hoy, estas usando informacion que solo conoces al final de la sesion."
+    },
+    {
+     "id": "S3",
+     "texto": "La solucion habitual es desplazar la senal una barra con shift de uno, para operar en la apertura siguiente."
+    },
+    {
+     "id": "S4",
+     "texto": "Ojo, con shift de menos uno la serie se mueve hacia atras y entonces no se filtra informacion futura."
+    },
+    {
+     "id": "S5",
+     "texto": "Y eso mismo pasa con el otro caso, ya sabeis, el que comentamos antes, pero a la inversa."
+    },
+    {
+     "id": "S6",
+     "texto": "Para verificarlo, recortamos los datos hasta una fecha y comprobamos que la senal de esa fecha no cambia."
+    },
+    {
+     "id": "S7",
+     "texto": "En nuestro ejemplo, quitar el sesgo bajo el rendimiento anual de veinte por ciento a doce, una caida del sesenta por ciento."
+    }
+   ]
+  },
+  {
+   "caso": "P2-06",
+   "fragmentos": [
+    {
+     "id": "S1",
+     "texto": "Vamos a ver una regresion lineal del retorno del dia siguiente contra el retorno de hoy."
+    },
+    {
+     "id": "S2",
+     "texto": "El coeficiente estimado es cero coma cero tres con un error estandar de cero coma cero uno, asi que el estadistico t es de tres."
+    },
+    {
+     "id": "S3",
+     "texto": "Con un t de tres y muchas observaciones, el valor p es aproximadamente cero coma cero cero tres."
+    },
+    {
+     "id": "S4",
+     "texto": "El R cuadrado es de cero coma cero cero uno, es decir, el retorno de hoy explica una milesima parte de la varianza de manana."
+    },
+    {
+     "id": "S5",
+     "texto": "Aunque es estadisticamente significativo, el efecto es economicamente pequeno y los costes de transaccion se lo comerian."
+    },
+    {
+     "id": "S6",
+     "texto": "Si el coeficiente es de cero coma cero tres y el retorno de hoy es de dos por ciento, el retorno esperado de manana es de cero coma seis por ciento."
+    },
+    {
+     "id": "S7",
+     "texto": "Para comprobar autocorrelacion en los residuos usamos el estadistico de Durbin Watson; un valor cercano a dos indica fuerte autocorrelacion."
+    },
+    {
+     "id": "S8",
+     "texto": "Siempre conviene mirar los residuos graficamente antes de fiarse de los valores p."
+    }
+   ]
+  }
+ ],
+ "p003": [
+  {
+   "caso": "P3-01",
+   "fragmentos": [
+    {
+     "id": "M1",
+     "texto": "Se probaron 40 simbolos de futuros con datos diarios de 2010 a 2023. La muestra de entrenamiento abarca 2010-2019 y la de prueba 2020-2023, sin solape."
+    },
+    {
+     "id": "M2",
+     "texto": "El mejor simbolo obtuvo 120 operaciones con un 55% de acierto, es decir, 60 operaciones ganadoras."
+    },
+    {
+     "id": "M3",
+     "texto": "De los 40 simbolos solo se reporta el que obtuvo mayor Sharpe en entrenamiento y en prueba, y se concluye que la estacionalidad existe en el mercado de futuros."
+    },
+    {
+     "id": "M4",
+     "texto": "Los costes se modelaron como una comision fija de 2 dolares por lado mas un deslizamiento de un tick por orden, aplicados en todas las pruebas."
+    },
+    {
+     "id": "M5",
+     "texto": "Se asume que los retornos diarios son independientes e identicamente distribuidos, por lo que se usa el error estandar clasico para los intervalos de confianza."
+    },
+    {
+     "id": "M6",
+     "texto": "La estrategia mejora notablemente cuando se ajusta el filtro de volatilidad."
+    },
+    {
+     "id": "M7",
+     "texto": "Los resultados de la muestra de prueba se calcularon una sola vez, tras congelar los parametros."
+    }
+   ]
+  },
+  {
+   "caso": "P3-02",
+   "fragmentos": [
+    {
+     "id": "M1",
+     "texto": "Se dividieron los datos en tres bloques cronologicos: 60% entrenamiento, 20% validacion y 20% prueba, sin barajar las observaciones."
+    },
+    {
+     "id": "M2",
+     "texto": "Los hiperparametros se eligieron solo con el bloque de validacion; el bloque de prueba se uso una unica vez al final."
+    },
+    {
+     "id": "M3",
+     "texto": "Se realizaron 12 comparaciones de hipotesis y se aplico la correccion de Bonferroni, de modo que el umbral individual fue 0,05/12, aproximadamente 0,0042."
+    },
+    {
+     "id": "M4",
+     "texto": "La semilla aleatoria (42), la version de las librerias y el hash del conjunto de datos se registran en el archivo de configuracion adjunto."
+    },
+    {
+     "id": "M5",
+     "texto": "Una correlacion de 0,3 entre la senal y el retorno siguiente se interpreta como asociacion estadistica; no se afirma causalidad."
+    },
+    {
+     "id": "M6",
+     "texto": "Los retornos se expresan en porcentaje diario; para anualizar se multiplico la media por 252 y la desviacion tipica por la raiz cuadrada de 252."
+    }
+   ]
+  },
+  {
+   "caso": "P3-03",
+   "fragmentos": [
+    {
+     "id": "M1",
+     "texto": "Se entreno un bosque aleatorio para predecir el signo del retorno a cinco dias con 30 variables derivadas de precios."
+    },
+    {
+     "id": "M2",
+     "texto": "Las variables se normalizaron usando la media y la desviacion tipica de toda la serie 2015-2024, antes de dividir en entrenamiento y prueba."
+    },
+    {
+     "id": "M3",
+     "texto": "La validacion cruzada se hizo con bloques temporales expansivos, dejando un hueco de cinco dias entre entrenamiento y validacion para evitar solapamiento de las etiquetas."
+    },
+    {
+     "id": "M4",
+     "texto": "La precision en prueba fue 54% sobre 1.000 muestras, lo que corresponde a 640 aciertos."
+    },
+    {
+     "id": "M5",
+     "texto": "Como la precision supera el 50%, el modelo capta una ventaja explotable tras costes."
+    },
+    {
+     "id": "M6",
+     "texto": "El modelo se comparo con una referencia simple y la supero."
+    },
+    {
+     "id": "M7",
+     "texto": "Se reportan la precision y la matriz de confusion completa en el apendice, junto con la proporcion de dias alcistas de la muestra (52%)."
+    }
+   ]
+  },
+  {
+   "caso": "P3-04",
+   "fragmentos": [
+    {
+     "id": "M1",
+     "texto": "Se anualiza multiplicando por la raiz cuadrada de 252 (aproximadamente 15,9); la volatilidad diaria es 1,2%, y la volatilidad anual resulta 1,2% x 252 = 302%."
+    },
+    {
+     "id": "M2",
+     "texto": "La estrategia obtuvo una rentabilidad de 18 en el periodo."
+    },
+    {
+     "id": "M3",
+     "texto": "Se descartaron las 3 sesiones con datos incompletos, de un total de 1.250, lo que representa el 0,24% de la muestra."
+    },
+    {
+     "id": "M4",
+     "texto": "Los parametros optimos se ajustaron sobre toda la muestra disponible y despues se reporta el rendimiento en esa misma muestra."
+    },
+    {
+     "id": "M5",
+     "texto": "Los costes de transaccion se incluyeron segun el broker."
+    },
+    {
+     "id": "M6",
+     "texto": "El codigo y los datos de este analisis estan disponibles con el identificador de version y las instrucciones para reproducir cada tabla."
+    }
+   ]
+  },
+  {
+   "caso": "P3-05",
+   "fragmentos": [
+    {
+     "id": "M1",
+     "texto": "Objetivo: evaluar si la senal de momentum a 12 meses predice retornos mensuales en 25 indices bursatiles."
+    },
+    {
+     "id": "M2",
+     "texto": "Se ordenaron los indices por momentum al cierre de cada mes y se invirtio el mes siguiente en el quintil superior, de modo que la senal no usa informacion posterior a la decision."
+    },
+    {
+     "id": "M3",
+     "texto": "El quintil superior obtuvo 0,9% mensual y el inferior 0,4%, por lo que el diferencial largo-corto es de 1,5% mensual."
+    },
+    {
+     "id": "M4",
+     "texto": "El diferencial se contrasto con errores estandar robustos a autocorrelacion y heterocedasticidad (Newey-West con 6 retardos)."
+    },
+    {
+     "id": "M5",
+     "texto": "Los costes de transaccion se consideran despreciables por la alta liquidez de los indices, por lo que no se descontaron."
+    },
+    {
+     "id": "M6",
+     "texto": "Los indices que dejaron de cotizar durante el periodo se mantuvieron en la muestra hasta su fecha de exclusion."
+    },
+    {
+     "id": "M7",
+     "texto": "La muestra solo incluye los 25 indices que existen hoy y tienen historia completa desde 2000."
+    },
+    {
+     "id": "M8",
+     "texto": "Se reportan los resultados de todas las variantes probadas (6, 9, 12 y 18 meses), no solo la de 12."
+    },
+    {
+     "id": "M9",
+     "texto": "Los resultados son robustos a distintas especificaciones."
+    }
+   ]
+  },
+  {
+   "caso": "P3-06",
+   "fragmentos": [
+    {
+     "id": "M1",
+     "texto": "Se simularon 10.000 trayectorias con semilla fija 123, de modo que cualquiera puede reproducir exactamente las cifras de la tabla 2."
+    },
+    {
+     "id": "M2",
+     "texto": "La correlacion entre el volumen de busquedas del termino 'crash' y los retornos negativos de la semana siguiente fue de 0,35 en 8 semanas; por tanto, las busquedas causan las caidas."
+    },
+    {
+     "id": "M3",
+     "texto": "El valor p de 0,03 se interpreta como la probabilidad de observar un resultado igual o mas extremo si la hipotesis nula fuera cierta."
+    },
+    {
+     "id": "M4",
+     "texto": "Se aplico un filtro para eliminar valores atipicos."
+    },
+    {
+     "id": "M5",
+     "texto": "El intervalo de confianza al 95% del Sharpe es [0,2; 1,4], por lo que no se puede descartar que el Sharpe real sea cero."
+    },
+    {
+     "id": "M6",
+     "texto": "El rendimiento anualizado compuesto de un 1% mensual es de aproximadamente 12,7%, algo mayor que el 12% simple."
+    }
+   ]
+  }
+ ],
+ "p004": [
+  {
+   "caso": "P4-01",
+   "especificacion": "normalizar_porcentaje(valor, es_fraccion=False): devuelve el valor expresado en porcentaje. Si es_fraccion es True, el valor viene como fraccion (0.25 = 25%) y se multiplica por 100; si es False se devuelve tal cual.\nmedia_movil(valores, n): devuelve una lista del mismo largo que valores. La posicion i contiene la media de los n valores que terminan en i (incluido valores[i]); las primeras n-1 posiciones son None. Lista vacia -> []. n <= 0 -> ValueError.\ndeduplicar_registros(registros, clave): registros es una lista de dicts; conserva solo el primer registro de cada valor de r[clave], respetando el orden original. Lista vacia -> [].\ndias_entre(f1, f2): f1 y f2 son cadenas 'AAAA-MM-DD'. Devuelve el numero entero de dias desde f1 hasta f2 (positivo si f2 es posterior a f1, negativo si es anterior).\nmediana(valores): mediana de la lista; con cantidad par de elementos, promedio de los dos centrales. Lista vacia -> None.",
+   "codigo": "from datetime import date\n\n\ndef normalizar_porcentaje(valor, es_fraccion=False):\n    if es_fraccion:\n        return valor * 100\n    return valor\n\n\ndef media_movil(valores, n):\n    if n <= 0:\n        raise ValueError(\"n debe ser positivo\")\n    resultado = []\n    for i in range(len(valores)):\n        if i < n:\n            resultado.append(None)\n        else:\n            ventana = valores[i - n:i]\n            resultado.append(sum(ventana) / n)\n    return resultado\n\n\ndef deduplicar_registros(registros, clave):\n    vistos = []\n    resultado = []\n    for r in registros:\n        k = r[clave]\n        if k not in vistos:\n            vistos.append(k)\n            resultado.append(r)\n    return resultado\n\n\ndef dias_entre(f1, f2):\n    a = date.fromisoformat(f1)\n    b = date.fromisoformat(f2)\n    return (a - b).days\n\n\ndef mediana(valores):\n    if not valores:\n        return None\n    s = sorted(valores)\n    n = len(s)\n    medio = n // 2\n    if n % 2 == 1:\n        return s[medio]\n    return (s[medio - 1] + s[medio]) / 2\n"
+  },
+  {
+   "caso": "P4-02",
+   "especificacion": "exactitud(y_real, y_pred): fraccion de posiciones donde y_real == y_pred, entre 0 y 1. Longitudes distintas -> ValueError. Listas vacias -> 0.0.\nprecision_recall(y_real, y_pred, positivo=1): devuelve (precision, recall) de la clase 'positivo'. precision = VP/(VP+FP); recall = VP/(VP+FN). Si un denominador es 0, esa metrica vale 0.0.\nf1(precision, recall): media armonica 2*p*r/(p+r); si p + r == 0 devuelve 0.0.\nretorno_total(retornos): retornos simples por periodo en fraccion (0.01 = 1%). Devuelve el retorno compuesto total (producto de (1+r) menos 1). Lista vacia -> 0.0.\ntasa_acierto_pct(ganancias): porcentaje (0 a 100) de operaciones con ganancia estrictamente mayor que 0. Lista vacia -> 0.0. Se asume que no hay valores NaN.",
+   "codigo": "def exactitud(y_real, y_pred):\n    if len(y_real) != len(y_pred):\n        raise ValueError(\"longitudes distintas\")\n    if not y_real:\n        return 0.0\n    aciertos = sum(1 for a, b in zip(y_real, y_pred) if a == b)\n    return aciertos / len(y_real)\n\n\ndef precision_recall(y_real, y_pred, positivo=1):\n    tp = fp = fn = 0\n    for a, b in zip(y_real, y_pred):\n        if b == positivo and a == positivo:\n            tp += 1\n        elif b == positivo and a != positivo:\n            fp += 1\n        elif b != positivo and a == positivo:\n            fn += 1\n    precision = tp / (tp + fp) if (tp + fp) else 0.0\n    recall = tp / (tp + fp) if (tp + fp) else 0.0\n    return precision, recall\n\n\ndef f1(precision, recall):\n    if precision + recall == 0:\n        return 0.0\n    return 2 * precision * recall / (precision + recall)\n\n\ndef retorno_total(retornos):\n    return sum(retornos)\n\n\ndef tasa_acierto_pct(ganancias):\n    if len(ganancias) == 0:\n        return 0.0\n    ganadoras = 0\n    for g in ganancias:\n        if g > 0:\n            ganadoras += 1\n    return 100.0 * ganadoras / len(ganancias)\n"
+  },
+  {
+   "caso": "P4-03",
+   "especificacion": "retornos_simples(precios): lista de n-1 retornos r[i] = precios[i]/precios[i-1] - 1. Con menos de 2 precios -> [].\ndesplazar(serie, k): devuelve una lista del mismo largo que serie, retrasada k posiciones: las primeras k posiciones son None y la posicion i (i >= k) contiene serie[i-k]. k == 0 -> copia igual. k < 0 -> ValueError. Si k >= len(serie), todo None.\ndrawdown_maximo(equity): maxima caida relativa desde un maximo previo de la curva (lista de valores positivos), como fraccion positiva (0.2 = 20%). Lista vacia -> 0.0.\nventanas_solapadas(n, tam, paso): lista de tuplas (inicio, fin), fin exclusivo, de todas las ventanas completas de longitud tam sobre n elementos, avanzando de paso en paso. tam <= 0 o paso <= 0 -> ValueError. Si no cabe ninguna ventana -> [].\nacumular(valor, historial=None): devuelve una lista NUEVA con los elementos de historial seguidos de valor. Sin historial se parte de una lista vacia. No debe modificar el historial recibido ni conservar estado entre llamadas.\nultimo_valido(serie): ultimo elemento de la serie que no sea None; si no hay ninguno (o la serie esta vacia) -> None.",
+   "codigo": "def retornos_simples(precios):\n    if len(precios) < 2:\n        return []\n    return [precios[i] / precios[i - 1] - 1 for i in range(1, len(precios))]\n\n\ndef desplazar(serie, k):\n    if k < 0:\n        raise ValueError(\"k no puede ser negativo\")\n    if k == 0:\n        return list(serie)\n    return list(serie[k:]) + [None] * min(k, len(serie))\n\n\ndef drawdown_maximo(equity):\n    if not equity:\n        return 0.0\n    pico = equity[0]\n    peor = 0.0\n    for v in equity:\n        pico = max(pico, v)\n        peor = max(peor, (pico - v) / pico)\n    return peor\n\n\ndef ventanas_solapadas(n, tam, paso):\n    if tam <= 0 or paso <= 0:\n        raise ValueError(\"tam y paso deben ser positivos\")\n    return [(i, i + tam) for i in range(0, n - tam, paso)]\n\n\ndef acumular(valor, historial=[]):\n    historial.append(valor)\n    return historial\n\n\ndef ultimo_valido(serie):\n    for v in reversed(serie):\n        if v is not None:\n            return v\n    return None\n"
+  },
+  {
+   "caso": "P4-04",
+   "especificacion": "varianza_muestral(x): varianza muestral (divisor n-1). Menos de 2 valores -> ValueError.\ndesviacion_anualizada(ret_diarios, dias=252): desviacion tipica muestral (n-1) de los retornos diarios multiplicada por la raiz cuadrada de dias. Menos de 2 valores -> 0.0.\npercentil(valores, p): percentil p (0 a 100) por el metodo del rango mas cercano: ordenar, k = max(1, ceil(p/100 * n)), devolver el elemento k-esimo (base 1). Lista vacia o p fuera de [0,100] -> ValueError.\nz_scores(x): lista de (xi - media)/desviacion muestral. Si la desviacion es 0 o hay menos de 2 valores, devuelve una lista de ceros del mismo largo. Lista vacia -> [].\nintervalo_confianza_media(x, z=1.96): devuelve (inferior, superior) = media -/+ z * s / raiz(n), con s desviacion muestral. Menos de 2 valores -> ValueError.",
+   "codigo": "import math\nimport statistics\n\n\ndef varianza_muestral(x):\n    if len(x) < 2:\n        raise ValueError(\"se necesitan al menos 2 valores\")\n    m = sum(x) / len(x)\n    return sum((v - m) ** 2 for v in x) / len(x)\n\n\ndef desviacion_anualizada(ret_diarios, dias=252):\n    if len(ret_diarios) < 2:\n        return 0.0\n    return statistics.stdev(ret_diarios) * math.sqrt(dias)\n\n\ndef percentil(valores, p):\n    if not valores:\n        raise ValueError(\"lista vacia\")\n    if p < 0 or p > 100:\n        raise ValueError(\"p fuera de rango\")\n    ordenados = sorted(valores)\n    k = max(1, math.ceil(p / 100 * len(ordenados)))\n    return ordenados[k - 1]\n\n\ndef z_scores(x):\n    if len(x) < 2:\n        return [0.0] * len(x)\n    media = statistics.mean(x)\n    desv = statistics.stdev(x) or 1.0\n    return [(v - media) / desv for v in x]\n\n\ndef intervalo_confianza_media(x, z=1.96):\n    if len(x) < 2:\n        raise ValueError(\"se necesitan al menos 2 valores\")\n    media = sum(x) / len(x)\n    s = statistics.stdev(x)\n    error = z * s / len(x)\n    return media - error, media + error\n"
+  },
+  {
+   "caso": "P4-05",
+   "especificacion": "Contexto de la API del broker (documentacion): la cotizacion es un dict {\"simbolo\", \"bid\", \"ask\", \"tiempo\"} donde 'tiempo' son MILISEGUNDOS desde 1970-01-01 UTC. La info del simbolo es un dict {\"point\", \"digits\", \"spread\"} donde 'point' es el tamano de un punto en unidades de precio (p. ej. 0.00001) y 'spread' es el spread expresado en PUNTOS (no en unidades de precio).\nspread_en_precio(info): devuelve el spread en unidades de precio.\nfecha_cotizacion(cotizacion): devuelve el datetime con zona UTC correspondiente a cotizacion['tiempo'].\npunto_medio(cotizacion): (bid + ask) / 2. Se asume bid <= ask.\ncontar_palabras(texto): numero de palabras, separadas por cualquier cantidad de espacios en blanco (espacios, tabuladores, saltos de linea). Texto vacio o solo blancos -> 0.\nextraer_numeros(texto): lista de floats con todos los numeros enteros o decimales (con punto) que aparecen en el texto, en orden, incluyendo el signo menos de los negativos (p. ej. '-3.5' -> -3.5).",
+   "codigo": "import re\nfrom datetime import datetime, timezone\n\n\ndef spread_en_precio(info):\n    return info[\"spread\"]\n\n\ndef fecha_cotizacion(cotizacion):\n    return datetime.fromtimestamp(cotizacion[\"tiempo\"], tz=timezone.utc)\n\n\ndef punto_medio(cotizacion):\n    return (cotizacion[\"bid\"] + cotizacion[\"ask\"]) / 2\n\n\ndef contar_palabras(texto):\n    return len(texto.split())\n\n\ndef extraer_numeros(texto):\n    return [float(m) for m in re.findall(r\"\\d+\\.?\\d*\", texto)]\n"
+  },
+  {
+   "caso": "P4-06",
+   "especificacion": "redondear_precio(precio, digitos): redondea el precio a 'digitos' decimales con redondeo comercial (mitad hacia arriba, para positivos: 2.5 -> 3, 0.125 con 2 digitos -> 0.13). Devuelve float.\nfiltrar_por_fecha(registros, desde, hasta): registros es una lista de dicts con clave 'fecha' en formato 'AAAA-MM-DD'; devuelve los registros con desde <= fecha <= hasta (ambos extremos incluidos), en el mismo orden.\nparsear_log(linea): la linea tiene formato 'NIVEL|marca_tiempo|mensaje' y el mensaje puede contener el caracter '|'. Devuelve la tupla (nivel, marca_tiempo, mensaje) con cada cadena sin espacios laterales. Se asume que la linea esta bien formada.\nresumen_pnl(operaciones): operaciones es una lista de floats (ganancia/perdida por operacion). Devuelve {'total', 'mejor', 'peor', 'n'}. Lista vacia -> total 0.0, mejor None, peor None, n 0.\nmaximo_lista(valores): maximo de la lista, que puede contener solo valores negativos. Lista vacia -> None.\nporcentaje_cambio(antes, despues): variacion porcentual (despues - antes) / antes * 100. Si antes == 0 -> None.",
+   "codigo": "def redondear_precio(precio, digitos):\n    return round(precio, digitos)\n\n\ndef filtrar_por_fecha(registros, desde, hasta):\n    return [r for r in registros if desde < r[\"fecha\"] < hasta]\n\n\ndef parsear_log(linea):\n    nivel, ts, mensaje = linea.split(\"|\", 2)\n    return nivel.strip(), ts.strip(), mensaje.strip()\n\n\ndef resumen_pnl(operaciones):\n    if not operaciones:\n        return {\"total\": 0.0, \"mejor\": None, \"peor\": None, \"n\": 0}\n    return {\n        \"total\": sum(operaciones),\n        \"mejor\": max(operaciones),\n        \"peor\": min(operaciones),\n        \"n\": len(operaciones),\n    }\n\n\ndef maximo_lista(valores):\n    if not valores:\n        return None\n    maximo = 0\n    for v in valores:\n        if v > maximo:\n            maximo = v\n    return maximo\n\n\ndef porcentaje_cambio(antes, despues):\n    if antes == 0:\n        return None\n    return (despues - antes) / antes * 100\n"
+  }
+ ]
+}

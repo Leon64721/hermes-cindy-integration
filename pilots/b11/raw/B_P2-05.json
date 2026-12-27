@@ -1,0 +1,35 @@
+{
+ "grupo": "B",
+ "caso": "P2-05",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 9.0,
+    "carga_s": 0.0,
+    "prefill_s": 0.91,
+    "gen_s": 7.99,
+    "tok_in": 483,
+    "tok_out": 172,
+    "tok_s_gen": 21.5
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"S7\",\"evidencia\":\"quitar el sesgo bajo el rendimiento anual de veinte por ciento a doce, una caida del sesenta por ciento.\",\"problema\":\"Ambiguo: La frase 'una caida del sesenta por ciento' es gramaticalmente incompleta y carece de contexto claro sobre qué variable o porcentaje específico ha sufrido la caída (¿rendimiento? riesgo?).\",\"categoria\":\"ambiguo\",\"gravedad\":\"media\",\"correccion\":\"Verificar si se refiere a una caída del rendimiento del 60% o si falta el objeto de la caída; sugerir reescribir como 'una caída del rendimiento al sesenta por ciento' o especificar el indicador afectado.\",\"confianza\":0.9,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S7",
+   "evidencia": "quitar el sesgo bajo el rendimiento anual de veinte por ciento a doce, una caida del sesenta por ciento.",
+   "problema": "Ambiguo: La frase 'una caida del sesenta por ciento' es gramaticalmente incompleta y carece de contexto claro sobre qué variable o porcentaje específico ha sufrido la caída (¿rendimiento? riesgo?).",
+   "categoria": "ambiguo",
+   "gravedad": "media",
+   "correccion": "Verificar si se refiere a una caída del rendimiento del 60% o si falta el objeto de la caída; sugerir reescribir como 'una caída del rendimiento al sesenta por ciento' o especificar el indicador afectado.",
+   "confianza": 0.9,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

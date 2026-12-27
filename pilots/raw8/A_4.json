@@ -1,0 +1,29 @@
+{
+ "cond": "A",
+ "tarea": 4,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 10.4,
+    "ttft_s": 0.64,
+    "carga_s": 0.0,
+    "prefill_s": 0.6,
+    "gen_s": 9.79,
+    "tok_in": 244,
+    "tok_out": 199
+   },
+   "validacion": {
+    "json_sintactico": true,
+    "esquema_ok": true,
+    "ids_exactos": true,
+    "aciertos": 5,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": false
+   },
+   "crudo": "{\"resultados\":[{\"id\":\"R383\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais PE (no XR/QZ) e importe 2306 >= 1000\"},{\"id\":\"R803\",\"clasificacion\":\"MEDIO\",\"justificacion\":\"Pais PE (no XR/QZ) e importe 131 < 1000 pero >= 100\"},{\"id\":\"R642\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais PE (no XR/QZ) e importe 3732 >= 1000\"},{\"id\":\"R929\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais es XR, cumple regla 1\"},{\"id\":\"R759\",\"clasificacion\":\"MEDIO\",\"justificacion\":\"Pais ES (no XR/QZ) e importe 886 < 1000 pero >= 100\"}]}"
+  }
+ ]
+}

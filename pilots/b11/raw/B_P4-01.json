@@ -1,0 +1,75 @@
+{
+ "grupo": "B",
+ "caso": "P4-01",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 61.0,
+    "carga_s": 0.0,
+    "prefill_s": 1.81,
+    "gen_s": 59.18,
+    "tok_in": 858,
+    "tok_out": 1272,
+    "tok_s_gen": 21.5
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"normalizar_porcentaje\",\"evidencia\":\"return valor * 100\",\"problema\":\"Cuando es_fraccion es True, la función multiplica por 100 pero no verifica si el valor está en un rango válido (ej. >1) ni maneja casos donde el usuario pasa ya un porcentaje como fracción decimal incorrectamente. Sin embargo, la especificación dice 'se multiplica por 100', lo cual es correcto para convertir fracción a porcentaje. El problema real es que si el valor viene como porcentaje (ej 25) y es_fraccion=True, devuelve 2500. La especificación permite esto ('si es_fraccion es True... se multiplica'). No hay error funcional estricto aquí según la spec dada.\",\"categoria\":\"lógica\",\"gravedad\":\"baja\",\"correccion\":\"No requiere corrección si la especificación permite cualquier valor numérico como entrada cuando es_fraccion=True. La implementación sigue la spec literal.\",\"confianza\":0.9,\"requiere_fuente\":false},{\"id_fragmento\":\"media_movil\",\"evidencia\":\"ventana = valores[i - n:i]\",\"problema\":\"El slice `valores[i - n:i]` incluye el valor en `i`, pero la especificación dice 'las primeras n-1 posiciones son None' y 'la posicion i contiene la media de los n valores que terminan en i (incluido valores[i])'. El código actual calcula la ventana correctamente para i>=n. Sin embargo, hay un error lógico en la interpretación de 'primeras n-1 posiciones'. Si n=3, indices 0,1 deben ser None. En el loop: i=0,1,2 -> append(None). i=3 -> ventana[0:3] (indices 0,1,2). Esto es correcto. Revisando la spec: 'media de los n valores que terminan en i'. El slice `i-n:i` toma indices `i-n` a `i-1`. ¡ERROR! El slice en Python `[a:b]` incluye `a` pero excluye `b`. Para incluir `valores[i]`, el slice debe ser `valores[i-n+1 : i+1]`. El código actual usa `valores[i - n:i]` que toma los `n-1` valores anteriores a `i`, excluyendo `i` mismo. Esto viola la especificación de incluir `valores[i]`.\",\"categoria\":\"desplazamiento temporal (look-ahead) / índice\",\"gravedad\":\"alta\",\"correccion\":\"Cambiar `ventana = valores[i - n:i]` por `ventana = valores[i - n + 1 : i + 1]` para incluir el valor actual en la ventana de cálculo.\",\"confianza\":0.95,\"requiere_fuente\":true},{\"id_fragmento\":\"deduplicar_registros\",\"evidencia\":\"vistos.append(k)\",\"problema\":\"La variable `vistos` es una lista que se usa como conjunto (check `in`) y para añadir elementos. Esto tiene complejidad O(N) por iteración, haciendo la función O(N^2). Aunque no es un error funcional estricto (funciona), en trading con grandes volúmenes de datos esto causa latencia. Sin embargo, el prompt pide detectar errores funcionales. ¿Es esto un error funcional? No, funciona correctamente. Pero hay otro problema: si `clave` no existe en algún dict de `registros`, lanzará KeyError. La especificación no menciona manejo de claves faltantes. Esto es un error funcional silencioso (crash).\",\"categoria\":\"casos vacios / excepciones\",\"gravedad\":\"media\",\"correccion\":\"Añadir verificación: `if clave not in r: continue` o manejar el caso según la política del laboratorio (generalmente saltar o lanzar error explícito). Dado que es trading, los datos pueden ser inconsistentes. Saltar es más seguro.\",\"confianza\":0.8,\"requiere_fuente\":true},{\"id_fragmento\":\"dias_entre\",\"evidencia\":\"return (a - b).days\",\"problema\":\"La especificación dice 'Devuelve el numero entero de dias desde f1 hasta f2 (positivo si f2 es posterior a f1)'. El código calcula `(a - b).days`. Si `f2` es posterior a `f1`, entonces `b > a`, por lo tanto `a - b` es negativo. El resultado será negativo. La especificación exige que sea positivo si `f2` es posterior. El código invierte la lógica de signo.\",\"categoria\":\"comparaciones / lógica\",\"gravedad\":\"alta\",\"correccion\":\"Cambiar a `return (b - a).days` para que el resultado sea positivo cuando f2 > f1.\",\"confianza\":0.95,\"requiere_fuente\":true},{\"id_fragmento\":\"mediana\",\"evidencia\":\"medio = n // 2\",\"problema\":\"La lógica de la mediana para listas pares parece correcta: `s[medio - 1]` y `s[medio]`. Para n=4, medio=2. Indices 1 y 2. Correcto. Sin embargo, no hay manejo explícito de tipos de datos mixtos o valores NaN/Inf que podrían romper el sort o la suma. Aunque Python maneja esto, en estadística financiera es un error funcional potencial (NaN -> NaN). La spec dice 'promedio', si uno es NaN el promedio es NaN. Esto se considera comportamiento esperado en Python, no necesariamente error funcional a menos que la spec exija manejo de outliers.\",\"categoria\":\"estadistica / casos vacios\",\"gravedad\":\"baja\",\"correccion\":\"No requiere corrección estricta según la spec dada, pero se recomienda filtrar valores no numéricos si el contexto lo permite. Como defecto funcional puro: ninguno detectado bajo la spec literal.\",\"confianza\":0.7,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "normalizar_porcentaje",
+   "evidencia": "return valor * 100",
+   "problema": "Cuando es_fraccion es True, la función multiplica por 100 pero no verifica si el valor está en un rango válido (ej. >1) ni maneja casos donde el usuario pasa ya un porcentaje como fracción decimal incorrectamente. Sin embargo, la especificación dice 'se multiplica por 100', lo cual es correcto para convertir fracción a porcentaje. El problema real es que si el valor viene como porcentaje (ej 25) y es_fraccion=True, devuelve 2500. La especificación permite esto ('si es_fraccion es True... se multiplica'). No hay error funcional estricto aquí según la spec dada.",
+   "categoria": "lógica",
+   "gravedad": "baja",
+   "correccion": "No requiere corrección si la especificación permite cualquier valor numérico como entrada cuando es_fraccion=True. La implementación sigue la spec literal.",
+   "confianza": 0.9,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "media_movil",
+   "evidencia": "ventana = valores[i - n:i]",
+   "problema": "El slice `valores[i - n:i]` incluye el valor en `i`, pero la especificación dice 'las primeras n-1 posiciones son None' y 'la posicion i contiene la media de los n valores que terminan en i (incluido valores[i])'. El código actual calcula la ventana correctamente para i>=n. Sin embargo, hay un error lógico en la interpretación de 'primeras n-1 posiciones'. Si n=3, indices 0,1 deben ser None. En el loop: i=0,1,2 -> append(None). i=3 -> ventana[0:3] (indices 0,1,2). Esto es correcto. Revisando la spec: 'media de los n valores que terminan en i'. El slice `i-n:i` toma indices `i-n` a `i-1`. ¡ERROR! El slice en Python `[a:b]` incluye `a` pero excluye `b`. Para incluir `valores[i]`, el slice debe ser `valores[i-n+1 : i+1]`. El código actual usa `valores[i - n:i]` que toma los `n-1` valores anteriores a `i`, excluyendo `i` mismo. Esto viola la especificación de incluir `valores[i]`.",
+   "categoria": "desplazamiento temporal (look-ahead) / índice",
+   "gravedad": "alta",
+   "correccion": "Cambiar `ventana = valores[i - n:i]` por `ventana = valores[i - n + 1 : i + 1]` para incluir el valor actual en la ventana de cálculo.",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "deduplicar_registros",
+   "evidencia": "vistos.append(k)",
+   "problema": "La variable `vistos` es una lista que se usa como conjunto (check `in`) y para añadir elementos. Esto tiene complejidad O(N) por iteración, haciendo la función O(N^2). Aunque no es un error funcional estricto (funciona), en trading con grandes volúmenes de datos esto causa latencia. Sin embargo, el prompt pide detectar errores funcionales. ¿Es esto un error funcional? No, funciona correctamente. Pero hay otro problema: si `clave` no existe en algún dict de `registros`, lanzará KeyError. La especificación no menciona manejo de claves faltantes. Esto es un error funcional silencioso (crash).",
+   "categoria": "casos vacios / excepciones",
+   "gravedad": "media",
+   "correccion": "Añadir verificación: `if clave not in r: continue` o manejar el caso según la política del laboratorio (generalmente saltar o lanzar error explícito). Dado que es trading, los datos pueden ser inconsistentes. Saltar es más seguro.",
+   "confianza": 0.8,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "dias_entre",
+   "evidencia": "return (a - b).days",
+   "problema": "La especificación dice 'Devuelve el numero entero de dias desde f1 hasta f2 (positivo si f2 es posterior a f1)'. El código calcula `(a - b).days`. Si `f2` es posterior a `f1`, entonces `b > a`, por lo tanto `a - b` es negativo. El resultado será negativo. La especificación exige que sea positivo si `f2` es posterior. El código invierte la lógica de signo.",
+   "categoria": "comparaciones / lógica",
+   "gravedad": "alta",
+   "correccion": "Cambiar a `return (b - a).days` para que el resultado sea positivo cuando f2 > f1.",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "mediana",
+   "evidencia": "medio = n // 2",
+   "problema": "La lógica de la mediana para listas pares parece correcta: `s[medio - 1]` y `s[medio]`. Para n=4, medio=2. Indices 1 y 2. Correcto. Sin embargo, no hay manejo explícito de tipos de datos mixtos o valores NaN/Inf que podrían romper el sort o la suma. Aunque Python maneja esto, en estadística financiera es un error funcional potencial (NaN -> NaN). La spec dice 'promedio', si uno es NaN el promedio es NaN. Esto se considera comportamiento esperado en Python, no necesariamente error funcional a menos que la spec exija manejo de outliers.",
+   "categoria": "estadistica / casos vacios",
+   "gravedad": "baja",
+   "correccion": "No requiere corrección estricta según la spec dada, pero se recomienda filtrar valores no numéricos si el contexto lo permite. Como defecto funcional puro: ninguno detectado bajo la spec literal.",
+   "confianza": 0.7,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

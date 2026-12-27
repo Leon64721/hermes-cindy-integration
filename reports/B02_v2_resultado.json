@@ -1,0 +1,93 @@
+﻿{
+    "id":  "B02v2",
+    "fecha":  "2026-12-27T10:02:09",
+    "este_proceso":  {
+                         "pid":  46240,
+                         "es_admin_rol":  false,
+                         "TokenElevationType":  "Limited",
+                         "TokenIsElevated":  "NoElevado",
+                         "integridad":  "Media (RID 8192)"
+                     },
+    "uac_EnableLUA":  1,
+    "procesos":  [
+                     {
+                         "proceso":  "explorer",
+                         "pid":  18572,
+                         "TokenElevationType":  "Limited",
+                         "TokenIsElevated":  "NoElevado",
+                         "integridad":  "Media (RID 8192)"
+                     },
+                     {
+                         "proceso":  "Cindy",
+                         "pid":  6948,
+                         "TokenElevationType":  "Limited",
+                         "TokenIsElevated":  "NoElevado",
+                         "integridad":  "Baja (RID 4096)"
+                     },
+                     {
+                         "proceso":  "Cindy",
+                         "pid":  15972,
+                         "TokenElevationType":  "Limited",
+                         "TokenIsElevated":  "NoElevado",
+                         "integridad":  "Media (RID 8192)"
+                     },
+                     {
+                         "proceso":  "Cindy",
+                         "pid":  17704,
+                         "TokenElevationType":  "Limited",
+                         "TokenIsElevated":  "NoElevado",
+                         "integridad":  "Baja (RID 4096)"
+                     },
+                     {
+                         "proceso":  "claude",
+                         "pid":  5416,
+                         "TokenElevationType":  "Limited",
+                         "TokenIsElevated":  "NoElevado",
+                         "integridad":  "Media (RID 8192)"
+                     },
+                     {
+                         "proceso":  "claude",
+                         "pid":  6348,
+                         "TokenElevationType":  "Limited",
+                         "TokenIsElevated":  "NoElevado",
+                         "integridad":  "Media (RID 8192)"
+                     },
+                     {
+                         "proceso":  "claude",
+                         "pid":  12776,
+                         "TokenElevationType":  "Limited",
+                         "TokenIsElevated":  "NoElevado",
+                         "integridad":  "Baja (RID 4096)"
+                     },
+                     {
+                         "proceso":  "ollama",
+                         "pid":  3856,
+                         "TokenElevationType":  "Limited",
+                         "TokenIsElevated":  "NoElevado",
+                         "integridad":  "Media (RID 8192)"
+                     },
+                     {
+                         "proceso":  "powershell",
+                         "pid":  8428,
+                         "TokenElevationType":  "Limited",
+                         "TokenIsElevated":  "NoElevado",
+                         "integridad":  "Media (RID 8192)"
+                     },
+                     {
+                         "proceso":  "powershell",
+                         "pid":  15356,
+                         "TokenElevationType":  "Limited",
+                         "TokenIsElevated":  "NoElevado",
+                         "integridad":  "Media (RID 8192)"
+                     },
+                     {
+                         "proceso":  "powershell",
+                         "pid":  18192,
+                         "TokenElevationType":  "Limited",
+                         "TokenIsElevated":  "NoElevado",
+                         "integridad":  "Media (RID 8192)"
+                     }
+                 ],
+    "status":  "PASS",
+    "nota":  "PASS = este proceso no esta elevado. Procesos con UNKNOWN(win32=5) son de mayor integridad que este proceso (acceso denegado), no valores por defecto."
+}

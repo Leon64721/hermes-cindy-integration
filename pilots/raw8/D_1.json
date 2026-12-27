@@ -1,0 +1,28 @@
+{
+ "cond": "D",
+ "tarea": 1,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 14.5,
+    "status": "OK",
+    "tok_in": 1247,
+    "tok_out": 200,
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "validacion": {
+    "json_sintactico": true,
+    "esquema_ok": true,
+    "ids_exactos": true,
+    "aciertos": 2,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": true
+   },
+   "crudo": "{\"resultados\": [{\"id\": \"R908\", \"clasificacion\": \"BAJO\", \"justificacion\": \"Pais ES no es XR/QZ e importe 601 < 1000\"}, {\"id\": \"R265\", \"clasificacion\": \"REVISAR\", \"justificacion\": \"Pais es XR -> clasificacion REVISAR\"}, {\"id\": \"R203\", \"clasificacion\": \"BAJO\", \"justificacion\": \"Pais CL no es XR/QZ e importe 563 < 1000 (pero >=100)\"}, {\"id\": \"R467\", \"clasificacion\": \"BAJO\", \"justificacion\": \"Pais PE no es XR/QZ e importe 838 < 1000\"}, {\"id\": \"R209\", \"clasificacion\": \"ALTO\", \"justificacion\": \"Pais PE no es XR/QZ e importe 4797 >= 1000\"}], \"verificado\": true}"
+  }
+ ]
+}

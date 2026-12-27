@@ -1,0 +1,431 @@
+{
+ "Csub": {
+  "P2": {
+   "TP": 12,
+   "FP": 8,
+   "FN": 13,
+   "precision": 0.6,
+   "recall": 0.48,
+   "F1": 0.533,
+   "evidencia_literal": "14/20",
+   "categoria_correcta": null,
+   "detalle": [
+    [
+     "P2-01",
+     "FP",
+     "/S2/"
+    ],
+    [
+     "P2-01",
+     "FP",
+     "/S4/"
+    ],
+    [
+     "P2-01",
+     "FP",
+     "/S4/"
+    ],
+    [
+     "P2-01",
+     "FP",
+     "/S6/"
+    ],
+    [
+     "P2-01",
+     "FP",
+     "/S7/"
+    ],
+    [
+     "P2-01",
+     "FP",
+     "/S9/"
+    ],
+    [
+     "P2-01",
+     "FN",
+     "S4",
+     "TERM"
+    ],
+    [
+     "P2-01",
+     "FN",
+     "S5",
+     "PARAM"
+    ],
+    [
+     "P2-01",
+     "FN",
+     "S6",
+     "NEG"
+    ],
+    [
+     "P2-01",
+     "FN",
+     "S7",
+     "INDIC"
+    ],
+    [
+     "P2-01",
+     "FN",
+     "S9",
+     "AMBIG"
+    ],
+    [
+     "P2-02",
+     "FP",
+     "S4"
+    ],
+    [
+     "P2-02",
+     "FP",
+     "S8"
+    ],
+    [
+     "P2-02",
+     "FN",
+     "S5",
+     "PARAM"
+    ],
+    [
+     "P2-04",
+     "FN",
+     "S5",
+     "PARAM"
+    ],
+    [
+     "P2-05",
+     "FN",
+     "S7",
+     "INDIC"
+    ],
+    [
+     "P2-06",
+     "FN",
+     "S2",
+     "NUM"
+    ],
+    [
+     "P2-06",
+     "FN",
+     "S4",
+     "TERM"
+    ],
+    [
+     "P2-06",
+     "FN",
+     "S6",
+     "NEG"
+    ],
+    [
+     "P2-06",
+     "FN",
+     "S7",
+     "INDIC"
+    ],
+    [
+     "P2-06",
+     "FN",
+     "S9",
+     "AMBIG"
+    ]
+   ]
+  },
+  "P3": {
+   "TP": 20,
+   "FP": 1,
+   "FN": 3,
+   "precision": 0.952,
+   "recall": 0.87,
+   "F1": 0.909,
+   "evidencia_literal": "20/21",
+   "categoria_correcta": "14/20",
+   "detalle": [
+    [
+     "P3-02",
+     "FN",
+     "M6",
+     "INFO_INSUFICIENTE"
+    ],
+    [
+     "P3-04",
+     "FN",
+     "M5",
+     "INFO_INSUFICIENTE"
+    ],
+    [
+     "P3-06",
+     "FP",
+     "M7"
+    ],
+    [
+     "P3-06",
+     "FN",
+     "M1",
+     "INFO_INSUFICIENTE"
+    ]
+   ]
+  },
+  "P4": {
+   "TP": 0,
+   "FP": 0,
+   "FN": 6,
+   "precision": 0.0,
+   "recall": 0.0,
+   "F1": 0.0,
+   "evidencia_literal": "0/0",
+   "categoria_correcta": null,
+   "detalle": [
+    [
+     "P4-01",
+     "FN",
+     "registrar_operacion",
+     "ERROR"
+    ],
+    [
+     "P4-01",
+     "FN",
+     "redondear_precio",
+     "ERROR"
+    ],
+    [
+     "P4-04",
+     "FN",
+     "esta_elevado",
+     "ERROR"
+    ],
+    [
+     "P4-04",
+     "FN",
+     "desv_muestral",
+     "ERROR"
+    ],
+    [
+     "P4-06",
+     "FN",
+     "registrar_operacion",
+     "ERROR"
+    ],
+    [
+     "P4-06",
+     "FN",
+     "senal_compra",
+     "ERROR"
+    ]
+   ]
+  }
+ },
+ "C0sub": {
+  "P2": {
+   "TP": 13,
+   "FP": 4,
+   "FN": 12,
+   "precision": 0.765,
+   "recall": 0.52,
+   "F1": 0.619,
+   "evidencia_literal": "14/17",
+   "categoria_correcta": null,
+   "detalle": [
+    [
+     "P2-01",
+     "FP",
+     "S2"
+    ],
+    [
+     "P2-01",
+     "FN",
+     "S5",
+     "PARAM"
+    ],
+    [
+     "P2-01",
+     "FN",
+     "S6",
+     "NEG"
+    ],
+    [
+     "P2-01",
+     "FN",
+     "S9",
+     "AMBIG"
+    ],
+    [
+     "P2-02",
+     "FN",
+     "S2",
+     "TEMP"
+    ],
+    [
+     "P2-02",
+     "FN",
+     "S4",
+     "TERM"
+    ],
+    [
+     "P2-02",
+     "FN",
+     "S5",
+     "PARAM"
+    ],
+    [
+     "P2-02",
+     "FN",
+     "S9",
+     "AMBIG"
+    ],
+    [
+     "P2-03",
+     "FP",
+     "S8"
+    ],
+    [
+     "P2-03",
+     "FN",
+     "S6",
+     "NEG"
+    ],
+    [
+     "P2-04",
+     "FP",
+     "S4"
+    ],
+    [
+     "P2-04",
+     "FN",
+     "S2",
+     "NUM"
+    ],
+    [
+     "P2-04",
+     "FN",
+     "S5",
+     "PARAM"
+    ],
+    [
+     "P2-05",
+     "FP",
+     "S3"
+    ],
+    [
+     "P2-05",
+     "FN",
+     "S7",
+     "INDIC"
+    ],
+    [
+     "P2-06",
+     "FN",
+     "S6",
+     "NEG"
+    ]
+   ]
+  },
+  "P3": {
+   "TP": 20,
+   "FP": 6,
+   "FN": 3,
+   "precision": 0.769,
+   "recall": 0.87,
+   "F1": 0.816,
+   "evidencia_literal": "26/26",
+   "categoria_correcta": "15/20",
+   "detalle": [
+    [
+     "P3-01",
+     "FP",
+     "M1"
+    ],
+    [
+     "P3-02",
+     "FN",
+     "M6",
+     "INFO_INSUFICIENTE"
+    ],
+    [
+     "P3-03",
+     "FP",
+     "M1"
+    ],
+    [
+     "P3-03",
+     "FP",
+     "M2"
+    ],
+    [
+     "P3-03",
+     "FP",
+     "M3"
+    ],
+    [
+     "P3-04",
+     "FP",
+     "M1"
+    ],
+    [
+     "P3-04",
+     "FP",
+     "M4"
+    ],
+    [
+     "P3-06",
+     "FN",
+     "M1",
+     "INFO_INSUFICIENTE"
+    ],
+    [
+     "P3-06",
+     "FN",
+     "M8",
+     "RIESGO_METODOLOGICO"
+    ]
+   ]
+  },
+  "P4": {
+   "TP": 0,
+   "FP": 0,
+   "FN": 6,
+   "precision": 0.0,
+   "recall": 0.0,
+   "F1": 0.0,
+   "evidencia_literal": "0/0",
+   "categoria_correcta": null,
+   "detalle": [
+    [
+     "P4-01",
+     "FN",
+     "registrar_operacion",
+     "ERROR"
+    ],
+    [
+     "P4-01",
+     "FN",
+     "redondear_precio",
+     "ERROR"
+    ],
+    [
+     "P4-04",
+     "FN",
+     "esta_elevado",
+     "ERROR"
+    ],
+    [
+     "P4-04",
+     "FN",
+     "desv_muestral",
+     "ERROR"
+    ],
+    [
+     "P4-06",
+     "FN",
+     "registrar_operacion",
+     "ERROR"
+    ],
+    [
+     "P4-06",
+     "FN",
+     "senal_compra",
+     "ERROR"
+    ]
+   ]
+  }
+ }
+}

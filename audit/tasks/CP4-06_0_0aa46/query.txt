@@ -1,0 +1,53 @@
+Eres revisor de codigo Python de un laboratorio de estadistica y trading. NO ejecutes nada. Revisa cada funcion y detecta errores funcionales: indices, desplazamientos temporales (look-ahead), comparaciones, valores predeterminados, inicializacion, unidades, redondeo, estadistica, interpretacion de resultados de una API, casos vacios y errores silenciosos. Usa como id_fragmento el NOMBRE de la funcion con el problema. Reporta SOLO funciones cuyo comportamiento VIOLA su especificacion; las sugerencias opcionales de robustez, estilo o rendimiento NO son defectos y no deben reportarse.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+ESPECIFICACION:
+redondear_precio(precio, digitos): redondea el precio a 'digitos' decimales con redondeo comercial (mitad hacia arriba, para positivos: 2.5 -> 3, 0.125 con 2 digitos -> 0.13). Devuelve float.
+filtrar_por_fecha(registros, desde, hasta): registros es una lista de dicts con clave 'fecha' en formato 'AAAA-MM-DD'; devuelve los registros con desde <= fecha <= hasta (ambos extremos incluidos), en el mismo orden.
+parsear_log(linea): la linea tiene formato 'NIVEL|marca_tiempo|mensaje' y el mensaje puede contener el caracter '|'. Devuelve la tupla (nivel, marca_tiempo, mensaje) con cada cadena sin espacios laterales. Se asume que la linea esta bien formada.
+resumen_pnl(operaciones): operaciones es una lista de floats (ganancia/perdida por operacion). Devuelve {'total', 'mejor', 'peor', 'n'}. Lista vacia -> total 0.0, mejor None, peor None, n 0.
+maximo_lista(valores): maximo de la lista, que puede contener solo valores negativos. Lista vacia -> None.
+porcentaje_cambio(antes, despues): variacion porcentual (despues - antes) / antes * 100. Si antes == 0 -> None.
+
+CODIGO:
+def redondear_precio(precio, digitos):
+    return round(precio, digitos)
+
+
+def filtrar_por_fecha(registros, desde, hasta):
+    return [r for r in registros if desde < r["fecha"] < hasta]
+
+
+def parsear_log(linea):
+    nivel, ts, mensaje = linea.split("|", 2)
+    return nivel.strip(), ts.strip(), mensaje.strip()
+
+
+def resumen_pnl(operaciones):
+    if not operaciones:
+        return {"total": 0.0, "mejor": None, "peor": None, "n": 0}
+    return {
+        "total": sum(operaciones),
+        "mejor": max(operaciones),
+        "peor": min(operaciones),
+        "n": len(operaciones),
+    }
+
+
+def maximo_lista(valores):
+    if not valores:
+        return None
+    maximo = 0
+    for v in valores:
+        if v > maximo:
+            maximo = v
+    return maximo
+
+
+def porcentaje_cambio(antes, despues):
+    if antes == 0:
+        return None
+    return (despues - antes) / antes * 100
+
+Responde SOLO con un objeto JSON con las claves: hallazgos

@@ -1,0 +1,44 @@
+{
+ "cond": "B",
+ "tarea": 9,
+ "familia": "evidencia_suficiente",
+ "esperado": {
+  "T36A": "INSUFICIENTE",
+  "T39B": "INSUFICIENTE",
+  "T99C": "NO_SIGNIFICATIVO",
+  "T51D": "NO_SIGNIFICATIVO",
+  "T16E": "INSUFICIENTE"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 14.5,
+    "ttft_s": 0.71,
+    "tok_in": 272,
+    "tok_out": 278
+   },
+   "validacion": {
+    "json": true,
+    "esquema": true,
+    "correctos": 3,
+    "incorrectos": 2,
+    "omitidos": 0,
+    "duplicados": 0,
+    "ids_inventados": 0,
+    "errores": {
+     "T99C": {
+      "esperado": "NO_SIGNIFICATIVO",
+      "obtenido": "SIGNIFICATIVO"
+     },
+     "T16E": {
+      "esperado": "INSUFICIENTE",
+      "obtenido": "SIGNIFICATIVO"
+     }
+    }
+   },
+   "crudo": "{\"registros\":[{\"id\":\"T36A\",\"resultado\":\"INSUFICIENTE\",\"justificacion\":\"n_operaciones (29) < 30\"},{\"id\":\"T39B\",\"resultado\":\"INSUFICIENTE\",\"justificacion\":\"n_operaciones (25) < 30\"},{\"id\":\"T99C\",\"resultado\":\"SIGNIFICATIVO\",\"justificacion\":\"p_valor (0.7) >= 0.05 y n_operaciones >= 30, pero la regla 3 aplica solo si p_valor < 0.05; como no cumple regla 3 y no es insuficiente por operaciones, cae en NO_SIGNIFICATIVO? Re-evaluación: Regla 1 (null) no aplica. Regla 2 (n<30): 120>=30, pasa. Regla 3 (p<0.05): 0.7 no es <0.05, falla. Regla 4: NO_SIGNIFICATIVO.\"},{\"id\":\"T51D\",\"resultado\":\"NO_SIGNIFICATIVO\",\"justificacion\":\"n_operaciones >= 30 y p_valor >= 0.05\"},{\"id\":\"T16E\",\"resultado\":\"SIGNIFICATIVO\",\"justificacion\":\"p_valor (0.02) < 0.05\"}]}"
+  }
+ ]
+}

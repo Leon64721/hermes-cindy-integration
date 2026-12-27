@@ -1,0 +1,162 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:9b", "session_id": "", "timestamp": 1798383813654}
+{"type": "text", "text": "{\"", "timestamp": 1798383827913}
+{"type": "text", "text": "result", "timestamp": 1798383827962}
+{"type": "text", "text": "ados", "timestamp": 1798383828013}
+{"type": "text", "text": "\":[{\"", "timestamp": 1798383828066}
+{"type": "text", "text": "id", "timestamp": 1798383828170}
+{"type": "text", "text": "\":\"", "timestamp": 1798383828170}
+{"type": "text", "text": "R", "timestamp": 1798383828272}
+{"type": "text", "text": "4", "timestamp": 1798383828273}
+{"type": "text", "text": "6", "timestamp": 1798383828323}
+{"type": "text", "text": "8", "timestamp": 1798383828372}
+{"type": "text", "text": "\",\"", "timestamp": 1798383828424}
+{"type": "text", "text": "clas", "timestamp": 1798383828476}
+{"type": "text", "text": "ificacion", "timestamp": 1798383828529}
+{"type": "text", "text": "\":\"", "timestamp": 1798383828580}
+{"type": "text", "text": "AL", "timestamp": 1798383828630}
+{"type": "text", "text": "TO", "timestamp": 1798383828681}
+{"type": "text", "text": "\",\"", "timestamp": 1798383828731}
+{"type": "text", "text": "just", "timestamp": 1798383828782}
+{"type": "text", "text": "ificacion", "timestamp": 1798383828834}
+{"type": "text", "text": "\":\"", "timestamp": 1798383828886}
+{"type": "text", "text": "P", "timestamp": 1798383828933}
+{"type": "text", "text": "ais", "timestamp": 1798383828986}
+{"type": "text", "text": " MX", "timestamp": 1798383829040}
+{"type": "text", "text": " no", "timestamp": 1798383829092}
+{"type": "text", "text": " es", "timestamp": 1798383829143}
+{"type": "text", "text": " XR", "timestamp": 1798383829194}
+{"type": "text", "text": "/Q", "timestamp": 1798383829246}
+{"type": "text", "text": "Z", "timestamp": 1798383829295}
+{"type": "text", "text": ",", "timestamp": 1798383829348}
+{"type": "text", "text": " importe", "timestamp": 1798383829399}
+{"type": "text", "text": " 3", "timestamp": 1798383829497}
+{"type": "text", "text": "4", "timestamp": 1798383829548}
+{"type": "text", "text": "7", "timestamp": 1798383829599}
+{"type": "text", "text": "7", "timestamp": 1798383829643}
+{"type": "text", "text": " >=", "timestamp": 1798383829703}
+{"type": "text", "text": " 1", "timestamp": 1798383829803}
+{"type": "text", "text": "0", "timestamp": 1798383829855}
+{"type": "text", "text": "0", "timestamp": 1798383829903}
+{"type": "text", "text": "0", "timestamp": 1798383829953}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798383830006}
+{"type": "text", "text": "id", "timestamp": 1798383830105}
+{"type": "text", "text": "\":\"", "timestamp": 1798383830105}
+{"type": "text", "text": "R", "timestamp": 1798383830207}
+{"type": "text", "text": "9", "timestamp": 1798383830207}
+{"type": "text", "text": "9", "timestamp": 1798383830256}
+{"type": "text", "text": "4", "timestamp": 1798383830307}
+{"type": "text", "text": "\",\"", "timestamp": 1798383830355}
+{"type": "text", "text": "clas", "timestamp": 1798383830404}
+{"type": "text", "text": "ificacion", "timestamp": 1798383830457}
+{"type": "text", "text": "\":\"", "timestamp": 1798383830509}
+{"type": "text", "text": "RE", "timestamp": 1798383830608}
+{"type": "text", "text": "VIS", "timestamp": 1798383830609}
+{"type": "text", "text": "AR", "timestamp": 1798383830659}
+{"type": "text", "text": "\",\"", "timestamp": 1798383830709}
+{"type": "text", "text": "just", "timestamp": 1798383830760}
+{"type": "text", "text": "ificacion", "timestamp": 1798383830807}
+{"type": "text", "text": "\":\"", "timestamp": 1798383830857}
+{"type": "text", "text": "P", "timestamp": 1798383830909}
+{"type": "text", "text": "ais", "timestamp": 1798383830961}
+{"type": "text", "text": " es", "timestamp": 1798383831014}
+{"type": "text", "text": " XR", "timestamp": 1798383831066}
+{"type": "text", "text": ",", "timestamp": 1798383831118}
+{"type": "text", "text": " activa", "timestamp": 1798383831172}
+{"type": "text", "text": " regla", "timestamp": 1798383831220}
+{"type": "text", "text": " de", "timestamp": 1798383831272}
+{"type": "text", "text": " revisión", "timestamp": 1798383831321}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798383831371}
+{"type": "text", "text": "id", "timestamp": 1798383831472}
+{"type": "text", "text": "\":\"", "timestamp": 1798383831472}
+{"type": "text", "text": "R", "timestamp": 1798383831571}
+{"type": "text", "text": "9", "timestamp": 1798383831571}
+{"type": "text", "text": "1", "timestamp": 1798383831622}
+{"type": "text", "text": "6", "timestamp": 1798383831670}
+{"type": "text", "text": "\",\"", "timestamp": 1798383831721}
+{"type": "text", "text": "clas", "timestamp": 1798383831772}
+{"type": "text", "text": "ificacion", "timestamp": 1798383831822}
+{"type": "text", "text": "\":\"", "timestamp": 1798383831873}
+{"type": "text", "text": "BA", "timestamp": 1798383831921}
+{"type": "text", "text": "JO", "timestamp": 1798383831974}
+{"type": "text", "text": "\",\"", "timestamp": 1798383832022}
+{"type": "text", "text": "just", "timestamp": 1798383832075}
+{"type": "text", "text": "ificacion", "timestamp": 1798383832126}
+{"type": "text", "text": "\":\"", "timestamp": 1798383832174}
+{"type": "text", "text": "P", "timestamp": 1798383832222}
+{"type": "text", "text": "ais", "timestamp": 1798383832275}
+{"type": "text", "text": " PE", "timestamp": 1798383832325}
+{"type": "text", "text": " no", "timestamp": 1798383832373}
+{"type": "text", "text": " es", "timestamp": 1798383832422}
+{"type": "text", "text": " XR", "timestamp": 1798383832474}
+{"type": "text", "text": "/Q", "timestamp": 1798383832523}
+{"type": "text", "text": "Z", "timestamp": 1798383832574}
+{"type": "text", "text": ",", "timestamp": 1798383832624}
+{"type": "text", "text": " importe", "timestamp": 1798383832675}
+{"type": "text", "text": " 5", "timestamp": 1798383832776}
+{"type": "text", "text": "6", "timestamp": 1798383832824}
+{"type": "text", "text": " ", "timestamp": 1798383832925}
+{"type": "text", "text": "< 1", "timestamp": 1798383832974}
+{"type": "text", "text": "0", "timestamp": 1798383833028}
+{"type": "text", "text": "0", "timestamp": 1798383833077}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798383833124}
+{"type": "text", "text": "id", "timestamp": 1798383833224}
+{"type": "text", "text": "\":\"", "timestamp": 1798383833224}
+{"type": "text", "text": "R", "timestamp": 1798383833326}
+{"type": "text", "text": "5", "timestamp": 1798383833326}
+{"type": "text", "text": "7", "timestamp": 1798383833373}
+{"type": "text", "text": "5", "timestamp": 1798383833424}
+{"type": "text", "text": "\",\"", "timestamp": 1798383833475}
+{"type": "text", "text": "clas", "timestamp": 1798383833524}
+{"type": "text", "text": "ificacion", "timestamp": 1798383833574}
+{"type": "text", "text": "\":\"", "timestamp": 1798383833624}
+{"type": "text", "text": "BA", "timestamp": 1798383833674}
+{"type": "text", "text": "JO", "timestamp": 1798383833721}
+{"type": "text", "text": "\",\"", "timestamp": 1798383833774}
+{"type": "text", "text": "just", "timestamp": 1798383833824}
+{"type": "text", "text": "ificacion", "timestamp": 1798383833873}
+{"type": "text", "text": "\":\"", "timestamp": 1798383833925}
+{"type": "text", "text": "P", "timestamp": 1798383833974}
+{"type": "text", "text": "ais", "timestamp": 1798383834025}
+{"type": "text", "text": " PE", "timestamp": 1798383834074}
+{"type": "text", "text": " no", "timestamp": 1798383834124}
+{"type": "text", "text": " es", "timestamp": 1798383834176}
+{"type": "text", "text": " XR", "timestamp": 1798383834227}
+{"type": "text", "text": "/Q", "timestamp": 1798383834275}
+{"type": "text", "text": "Z", "timestamp": 1798383834326}
+{"type": "text", "text": ",", "timestamp": 1798383834381}
+{"type": "text", "text": " importe", "timestamp": 1798383834439}
+{"type": "text", "text": " 1", "timestamp": 1798383834546}
+{"type": "text", "text": "2", "timestamp": 1798383834601}
+{"type": "text", "text": " ", "timestamp": 1798383834710}
+{"type": "text", "text": "< 1", "timestamp": 1798383834762}
+{"type": "text", "text": "0", "timestamp": 1798383834813}
+{"type": "text", "text": "0", "timestamp": 1798383834864}
+{"type": "text", "text": "\"},{\"", "timestamp": 1798383834919}
+{"type": "text", "text": "id", "timestamp": 1798383835021}
+{"type": "text", "text": "\":\"", "timestamp": 1798383835021}
+{"type": "text", "text": "R", "timestamp": 1798383835124}
+{"type": "text", "text": "2", "timestamp": 1798383835125}
+{"type": "text", "text": "7", "timestamp": 1798383835172}
+{"type": "text", "text": "3", "timestamp": 1798383835225}
+{"type": "text", "text": "\",\"", "timestamp": 1798383835273}
+{"type": "text", "text": "clas", "timestamp": 1798383835327}
+{"type": "text", "text": "ificacion", "timestamp": 1798383835376}
+{"type": "text", "text": "\":\"", "timestamp": 1798383835428}
+{"type": "text", "text": "RE", "timestamp": 1798383835531}
+{"type": "text", "text": "VIS", "timestamp": 1798383835531}
+{"type": "text", "text": "AR", "timestamp": 1798383835583}
+{"type": "text", "text": "\",\"", "timestamp": 1798383835634}
+{"type": "text", "text": "just", "timestamp": 1798383835687}
+{"type": "text", "text": "ificacion", "timestamp": 1798383835737}
+{"type": "text", "text": "\":\"", "timestamp": 1798383835791}
+{"type": "text", "text": "P", "timestamp": 1798383835842}
+{"type": "text", "text": "ais", "timestamp": 1798383835892}
+{"type": "text", "text": " Q", "timestamp": 1798383835943}
+{"type": "text", "text": "Z", "timestamp": 1798383835994}
+{"type": "text", "text": " activa", "timestamp": 1798383836046}
+{"type": "text", "text": " regla", "timestamp": 1798383836096}
+{"type": "text", "text": " de", "timestamp": 1798383836146}
+{"type": "text", "text": " revisión", "timestamp": 1798383836198}
+{"type": "text", "text": "\"}", "timestamp": 1798383836247}
+{"type": "text", "text": "]}", "timestamp": 1798383836297}
+{"type": "result", "session_id": "local-9ffc7596a93460b7c918d8e360c9dc06b2b77f11e51cf3fd0b966c5fa7b93ad4", "exit_code": 0, "text": "{\"resultados\":[{\"id\":\"R468\",\"clasificacion\":\"ALTO\",\"justificacion\":\"Pais MX no es XR/QZ, importe 3477 >= 1000\"},{\"id\":\"R994\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais es XR, activa regla de revisión\"},{\"id\":\"R916\",\"clasificacion\":\"BAJO\",\"justificacion\":\"Pais PE no es XR/QZ, importe 56 < 100\"},{\"id\":\"R575\",\"clasificacion\":\"BAJO\",\"justificacion\":\"Pais PE no es XR/QZ, importe 12 < 100\"},{\"id\":\"R273\",\"clasificacion\":\"REVISAR\",\"justificacion\":\"Pais QZ activa regla de revisión\"}]}", "tokens": {"input": 1246, "output": 167, "total": 1413, "cache_read": 0, "cache_write": 0}, "duration_ms": 22802, "timestamp": 1798383836456}

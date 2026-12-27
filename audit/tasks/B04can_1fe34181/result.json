@@ -1,0 +1,35 @@
+{
+ "task_id": "B04can_1fe34181",
+ "status": "PROCESS_ERROR",
+ "findings": null,
+ "evidence": {
+  "return_code": 2,
+  "events": 2,
+  "malformed_lines": 0,
+  "session_id": "",
+  "tokens": {
+   "input": 0,
+   "output": 0,
+   "total": 0,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 1,
+  "model_reported": "mock-model"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [
+  "Hermes informo fallo en el turno"
+ ],
+ "duration": 1.521,
+ "model_used": "mock-model",
+ "provider_used": "custom@http://127.0.0.1:11555/v1",
+ "tools_executed": []
+}

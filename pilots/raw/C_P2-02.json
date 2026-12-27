@@ -1,0 +1,79 @@
+{
+ "grupo": "C",
+ "caso": "P2-02",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 55.0,
+    "tokens": {
+     "input": 1502,
+     "output": 1121,
+     "total": 2623,
+     "cache_read": 986,
+     "cache_write": 0
+    },
+    "status": "OK",
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "crudo": "{\"hallazgos\": [{\"id_fragmento\": \"S2\", \"evidencia\": \"El backtest va de 2018 a 2012, es decir 6 años de datos.\", \"problema\": \"Rango temporal inconsistente: 2018 a 2012 no sigue orden cronológico lógico\", \"categoria\": \"temporal\", \"gravedad\": \"alta\", \"correccion\": \"El backtest va de 2012 a 2018, es decir 6 años de datos.\", \"confianza\": 0.95, \"requiere_fuente\": true}, {\"id_fragmento\": \"S4\", \"evidencia\": \"el draw down máximo máximo del 23 por ciento.\", \"problema\": \"Repetición errónea del término 'máximo' dos veces consecutivas\", \"categoria\": \"termino\", \"gravedad\": \"baja\", \"correccion\": \"draw down máximo del 23 por ciento.\", \"confianza\": 0.99, \"requiere_fuente\": false}, {\"id_fragmento\": \"S4\", \"evidencia\": \"El ratio de Sharpe-ratio de Sharp fue de 0,69\", \"problema\": \"Redundancia: 'Sharpe-ratio de Sharp' repite el nombre innecesariamente\", \"categoria\": \"termino\", \"gravedad\": \"media\", \"correccion\": \"El ratio de Sharpe fue de 0,69.\", \"confianza\": 0.95, \"requiere_fuente\": false}, {\"id_fragmento\": \"S8\", \"evidencia\": \"Por eso la descartamos, porque no superó la prueba fuera de muestra.\", \"problema\": \"Referencia ambigua: no queda claro qué estrategia específica se descarta tras las múltiples mencionadas (RSI 14, RSI 5)\", \"categoria\": \"ambiguo\", \"gravedad\": \"media\", \"correccion\": \"Por eso la descartamos (la de RSI), porque no superó la prueba fuera de muestra.\", \"confianza\": 0.75, \"requiere_fuente\": true}, {\"id_fragmento\": \"S9\", \"evidencia\": \"Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo.\", \"problema\": \"Valor numérico incierto: el speaker expresa duda explícita sobre el dato\", \"categoria\": \"parametro\", \"gravedad\": \"media\", \"correccion\": \"Documentar como valor aproximado entre 18 y 20 puntos base (o verificar con fuente primaria).\", \"confianza\": 0.85, \"requiere_fuente\": true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S2",
+   "evidencia": "El backtest va de 2018 a 2012, es decir 6 años de datos.",
+   "problema": "Rango temporal inconsistente: 2018 a 2012 no sigue orden cronológico lógico",
+   "categoria": "temporal",
+   "gravedad": "alta",
+   "correccion": "El backtest va de 2012 a 2018, es decir 6 años de datos.",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "S4",
+   "evidencia": "el draw down máximo máximo del 23 por ciento.",
+   "problema": "Repetición errónea del término 'máximo' dos veces consecutivas",
+   "categoria": "termino",
+   "gravedad": "baja",
+   "correccion": "draw down máximo del 23 por ciento.",
+   "confianza": 0.99,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S4",
+   "evidencia": "El ratio de Sharpe-ratio de Sharp fue de 0,69",
+   "problema": "Redundancia: 'Sharpe-ratio de Sharp' repite el nombre innecesariamente",
+   "categoria": "termino",
+   "gravedad": "media",
+   "correccion": "El ratio de Sharpe fue de 0,69.",
+   "confianza": 0.95,
+   "requiere_fuente": false
+  },
+  {
+   "id_fragmento": "S8",
+   "evidencia": "Por eso la descartamos, porque no superó la prueba fuera de muestra.",
+   "problema": "Referencia ambigua: no queda claro qué estrategia específica se descarta tras las múltiples mencionadas (RSI 14, RSI 5)",
+   "categoria": "ambiguo",
+   "gravedad": "media",
+   "correccion": "Por eso la descartamos (la de RSI), porque no superó la prueba fuera de muestra.",
+   "confianza": 0.75,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "S9",
+   "evidencia": "Y la comisión era como dieciocho o veinte, no estoy seguro ahora mismo.",
+   "problema": "Valor numérico incierto: el speaker expresa duda explícita sobre el dato",
+   "categoria": "parametro",
+   "gravedad": "media",
+   "correccion": "Documentar como valor aproximado entre 18 y 20 puntos base (o verificar con fuente primaria).",
+   "confianza": 0.85,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

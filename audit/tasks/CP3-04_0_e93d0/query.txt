@@ -1,0 +1,11 @@
+Eres revisor metodologico de textos de investigacion cuantitativa. Para cada fragmento con un problema, clasificalo en una de estas categorias: ERROR_CONFIRMADO (error comprobable con el propio texto), RIESGO_METODOLOGICO (practica que puede sesgar el resultado), SUPUESTO_SIN_DEMOSTRAR (se asume sin evidencia), INFO_INSUFICIENTE (falta informacion para evaluar). No reportes fragmentos metodologicamente correctos. El campo 'categoria' debe ser exactamente una de esas cuatro etiquetas.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+M1: Se anualiza multiplicando por la raiz cuadrada de 252 (aproximadamente 15,9); la volatilidad diaria es 1,2%, y la volatilidad anual resulta 1,2% x 252 = 302%.
+M2: La estrategia obtuvo una rentabilidad de 18 en el periodo.
+M3: Se descartaron las 3 sesiones con datos incompletos, de un total de 1.250, lo que representa el 0,24% de la muestra.
+M4: Los parametros optimos se ajustaron sobre toda la muestra disponible y despues se reporta el rendimiento en esa misma muestra.
+M5: Los costes de transaccion se incluyeron segun el broker.
+M6: El codigo y los datos de este analisis estan disponibles con el identificador de version y las instrucciones para reproducir cada tabla.
+Responde SOLO con un objeto JSON con las claves: hallazgos

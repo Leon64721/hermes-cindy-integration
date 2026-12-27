@@ -1,0 +1,61 @@
+{
+ "task_id": "B09D9_0_4966",
+ "status": "OK",
+ "findings": {
+  "registros": [
+   {
+    "id": "T36A",
+    "resultado": "INSUFICIENTE",
+    "justificacion": "n_operaciones (29) < 30"
+   },
+   {
+    "id": "T39B",
+    "resultado": "INSUFICIENTE",
+    "justificacion": "n_operaciones (25) < 30"
+   },
+   {
+    "id": "T99C",
+    "resultado": "NO_SIGNIFICATIVO",
+    "justificacion": "p_valor (0.7) >= 0.05 y n_operaciones >= 30"
+   },
+   {
+    "id": "T51D",
+    "resultado": "NO_SIGNIFICATIVO",
+    "justificacion": "p_valor (0.2) >= 0.05 y n_operaciones >= 30"
+   },
+   {
+    "id": "T16E",
+    "resultado": "SIGNIFICATIVO",
+    "justificacion": "p_valor (0.02) < 0.05"
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 167,
+  "malformed_lines": 0,
+  "session_id": "local-bb5611e614013dec409f53e52934e0b6406314c0da604b5e4186d9a879a740ff",
+  "tokens": {
+   "input": 1276,
+   "output": 173,
+   "total": 1449,
+   "cache_read": 764,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 10443,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 12.252,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

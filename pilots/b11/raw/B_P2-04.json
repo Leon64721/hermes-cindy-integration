@@ -1,0 +1,45 @@
+{
+ "grupo": "B",
+ "caso": "P2-04",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 14.0,
+    "carga_s": 0.01,
+    "prefill_s": 1.17,
+    "gen_s": 12.62,
+    "tok_in": 560,
+    "tok_out": 272,
+    "tok_s_gen": 21.5
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"S7\",\"evidencia\":\"Como el backtest cubre solo dos anos, de dos mil veintidos a dos mil veinticinco...\",\"problema\":\"Contradicción temporal: S1 indica que el backtest es de tres años (2022-2025), mientras que S7 afirma que cubre solo dos años.\",\"categoria\":\"temporal\",\"gravedad\":\"alta\",\"corrección\":\"Cambiar 'solo dos anos' a 'tres anos' en S7 para coincidir con S1.\",\"confianza\":0.95,\"requiere_fuente\":true},{\"id_fragmento\":\"S8\",\"evidencia\":\"Tambien miramos la curtosis de la distribucion de retornos, que mide su asimetria.\",\"problema\":\"Error técnico: La curtosis mide el peso de las colas (kurtosis), no la asimetría. La asimetría se mide con la skewness.\",\"categoria\":\"indicador\",\"gravedad\":\"media\",\"corrección\":\"Cambiar 'que mide su asimetria' a 'que mide el grosor de sus colas' o mencionar la skewness para la asimetría.\",\"confianza\":0.98,\"requiere_fuente\":true}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "S7",
+   "evidencia": "Como el backtest cubre solo dos anos, de dos mil veintidos a dos mil veinticinco...",
+   "problema": "Contradicción temporal: S1 indica que el backtest es de tres años (2022-2025), mientras que S7 afirma que cubre solo dos años.",
+   "categoria": "temporal",
+   "gravedad": "alta",
+   "corrección": "Cambiar 'solo dos anos' a 'tres anos' en S7 para coincidir con S1.",
+   "confianza": 0.95,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "S8",
+   "evidencia": "Tambien miramos la curtosis de la distribucion de retornos, que mide su asimetria.",
+   "problema": "Error técnico: La curtosis mide el peso de las colas (kurtosis), no la asimetría. La asimetría se mide con la skewness.",
+   "categoria": "indicador",
+   "gravedad": "media",
+   "corrección": "Cambiar 'que mide su asimetria' a 'que mide el grosor de sus colas' o mencionar la skewness para la asimetría.",
+   "confianza": 0.98,
+   "requiere_fuente": true
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

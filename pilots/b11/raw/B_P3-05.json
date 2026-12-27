@@ -1,0 +1,45 @@
+{
+ "grupo": "B",
+ "caso": "P3-05",
+ "intentos": [
+  {
+   "intento": 1,
+   "valido": true,
+   "error": null,
+   "metricas": {
+    "total_s": 16.2,
+    "carga_s": 0.0,
+    "prefill_s": 1.22,
+    "gen_s": 14.96,
+    "tok_in": 579,
+    "tok_out": 322,
+    "tok_s_gen": 21.5
+   },
+   "crudo": "{\"hallazgos\":[{\"id_fragmento\":\"M5\",\"evidencia\":\"Los costes de transaccion se consideran despreciables por la alta liquidez de los indices, por lo que no se descontaron.\",\"problema\":\"Supuesto sin demostrar: Asumir que los costos son despreciables solo por 'alta liquidez' sin cuantificarlos o justificar el umbral es un sesgo de supervivencia (look-ahead bias en costos) y omite una variable clave del modelo.\",\"categoria\":\"SUPUESTO_SIN_DEMOSTRAR\",\"gravedad\":\"media\",\"correccion\":\"Calcular los costos estimados basándose en la liquidez real de cada índice o citar estudios que validen la despreciablez para ese mercado específico antes de excluirlos del cálculo.\",\"confianza\":0.9,\"requiere_fuente\":true},{\"id_fragmento\":\"M6\",\"evidencia\":\"Los indices que dejaron de cotizar durante el periodo se mantuvieron en la muestra hasta su fecha de exclusion.\",\"problema\":\"Error metodológico: Mantener índices que dejaron de cotizar en la muestra implica usar datos futuros (look-ahead bias) para predecir retornos pasados, invalidando la prueba de momentum.\",\"categoria\":\"ERROR_CONFIRMADO\",\"gravedad\":\"alta\",\"correccion\":\"Excluir inmediatamente los índices desde el momento en que dejan de cotizar o se anotan como no disponibles, sin incluir sus retornos posteriores al cierre del mercado.\",\"confianza\":1.0,\"requiere_fuente\":false}]}"
+  }
+ ],
+ "hallazgos": [
+  {
+   "id_fragmento": "M5",
+   "evidencia": "Los costes de transaccion se consideran despreciables por la alta liquidez de los indices, por lo que no se descontaron.",
+   "problema": "Supuesto sin demostrar: Asumir que los costos son despreciables solo por 'alta liquidez' sin cuantificarlos o justificar el umbral es un sesgo de supervivencia (look-ahead bias en costos) y omite una variable clave del modelo.",
+   "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+   "gravedad": "media",
+   "correccion": "Calcular los costos estimados basándose en la liquidez real de cada índice o citar estudios que validen la despreciablez para ese mercado específico antes de excluirlos del cálculo.",
+   "confianza": 0.9,
+   "requiere_fuente": true
+  },
+  {
+   "id_fragmento": "M6",
+   "evidencia": "Los indices que dejaron de cotizar durante el periodo se mantuvieron en la muestra hasta su fecha de exclusion.",
+   "problema": "Error metodológico: Mantener índices que dejaron de cotizar en la muestra implica usar datos futuros (look-ahead bias) para predecir retornos pasados, invalidando la prueba de momentum.",
+   "categoria": "ERROR_CONFIRMADO",
+   "gravedad": "alta",
+   "correccion": "Excluir inmediatamente los índices desde el momento en que dejan de cotizar o se anotan como no disponibles, sin incluir sus retornos posteriores al cierre del mercado.",
+   "confianza": 1.0,
+   "requiere_fuente": false
+  }
+ ],
+ "reintento_usado": false,
+ "primer_intento_valido": true
+}

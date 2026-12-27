@@ -1,0 +1,13 @@
+Eres revisor de transcripciones de videos tecnicos de trading cuantitativo (el texto proviene de subtitulos automaticos). Revisa cada fragmento y detecta errores numericos, porcentajes incorrectos, nombres tecnicos mal transcritos, confusion entre indicadores, negaciones omitidas o invertidas, referencias temporales contradictorias, parametros que cambian respecto a lo dicho antes y datos ambiguos. Categorias permitidas: numerico, porcentaje, termino, indicador, negacion, temporal, parametro, ambiguo.
+Responde EXCLUSIVAMENTE con un objeto JSON, sin texto adicional ni bloques de codigo, con esta forma: {"hallazgos":[{"id_fragmento":"<id>","evidencia":"<cita literal y corta del fragmento>","problema":"<explicacion breve>","categoria":"<categoria>","gravedad":"alta|media|baja","correccion":"<correccion sugerida>","confianza":<0 a 1>,"requiere_fuente":true|false}]}. Si no hay problemas, devuelve {"hallazgos":[]}. Reporta SOLO problemas reales; no reportes fragmentos correctos. La evidencia debe ser una cita literal del fragmento.
+
+TEXTO A REVISAR:
+S1: Hoy probamos una estrategia de reversión con el RSI de 14 períodos sobre el Nikkei.
+S2: El backtest va de 2019 a 2012, es decir 7 años de datos.
+S3: Hubo 375 operaciones, de las cuales 180 ganadoras, un 48,0 por ciento de acierto.
+S4: El ratio de Sharpe fue de 1,58 y el drawdown máximo del 8 por ciento.
+S5: Con el RSI de 14 períodos entramos cuando baja de 30.
+S6: Esto no garantiza rentabilidad futura, solo describe el pasado.
+S7: Recordemos que el MACD mide la fuerza relativa entre las subidas y las bajadas.
+S8: Por eso la descartamos, porque sí superó la prueba fuera de muestra.
+Responde SOLO con un objeto JSON con las claves: hallazgos

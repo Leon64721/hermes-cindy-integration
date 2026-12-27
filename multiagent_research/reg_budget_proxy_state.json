@@ -1,0 +1,1 @@
+{"exp": "REG_budget", "inference_consumidas": 2, "inference_max": 2, "probes": 0, "meta": 9, "violaciones": 3, "rechazadas_presupuesto": 1, "rechazadas_plazo_o_cancelacion": 0, "en_espera_max": 1, "ejecutando_max": 1, "cancelado": false, "causa_cancelacion": "", "req": 15, "inicio": "2026-12-27T14:10:27", "transcurrido_s": 5.9}

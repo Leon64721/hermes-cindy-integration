@@ -1,0 +1,559 @@
+{
+ "grupo": "C",
+ "respuestas": {
+  "P2-01": [
+   {
+    "id_fragmento": "S4",
+    "evidencia": "con doce de optimizacion y tres de prueba salen unas veinte ventanas en total",
+    "problema": "Inconsistencia matemática: 60 meses (5 años) divididos entre ciclos de 12+3=15 meses rinden máx. 4 bloques, no 20 ventanas.",
+    "categoria": "numerico",
+    "gravedad": "alta",
+    "correccion": "Verificar duración total del periodo o número de iteraciones; 60 meses solo permiten ~4 ventanas con ese esquema.",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "S6",
+    "evidencia": "Recordad que la media rapida era de veinticinco periodos",
+    "problema": "Contradicción: En S3 se estableció que la media rápida es de veinte periodos, aquí cambia a veinticinco sin transición explícita.",
+    "categoria": "parametro",
+    "gravedad": "alta",
+    "correccion": "Mantener el valor original (20) o confirmar si hubo actualización en la configuración.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S8",
+    "evidencia": "obtenemos un rendimiento de ocho por ciento fuera de muestra frente a diez dentro, o sea una eficiencia del ciento veinticinco por ciento",
+    "problema": "Error aritmético: 8/10 equivale al 80%, no al 125% (para obtener 125% necesitaría un rendimiento externo superior al interno).",
+    "categoria": "porcentaje",
+    "gravedad": "alta",
+    "correccion": "Corregir el cálculo matemático o los valores de porcentaje reportados.",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ],
+  "P2-02": [
+   {
+    "id_fragmento": "S4",
+    "evidencia": "Despues suavizamos ambas series con una media exponencial de alfa uno entre catorce, que es el suavizado de Wilder.",
+    "problema": "El factor de suavizado de Wilder estándar utiliza 2/(N+1) (para N=14 sería 2/15), no 1/N.",
+    "categoria": "parametro",
+    "gravedad": "alta",
+    "correccion": "usar alpha igual a dos entre quince (0.133)",
+    "confianza": 0.98,
+    "requiere_fuente": true
+   }
+  ],
+  "P2-03": [],
+  "P2-04": [
+   {
+    "id_fragmento": "S1",
+    "evidencia": "backtest de tres anos, entre dos mil veintidos y dos mil veinticinco",
+    "problema": "El rango 2021-2025 cubre 4 o 5 anos completos no 3",
+    "categoria": "temporal",
+    "gravedad": "alta",
+    "correccion": "backtest de cuatro a cinco anos",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S7",
+    "evidencia": "Como el backtest cubre solo dos anos, de dos mil veintidos a dos mil veinticinco",
+    "problema": "La duracion declarada (dos anos) contradice la fecha inicial y final (4 o 5 anos)",
+    "categoria": "temporal",
+    "gravedad": "alta",
+    "correccion": "backtest cubre cuatro a cinco anos",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S3",
+    "evidencia": "Eso nos da una esperanza matematica de quince dolares por operacion",
+    "problema": "Calculo numerico incorrecto basado en S2: (0.55*40) + (0.45*-30) = 8.5 USD no 15",
+    "categoria": "numerico",
+    "gravedad": "alta",
+    "correccion": "esperanza matematica de ocho coma cinco dolares",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S8",
+    "evidencia": "curtosis de la distribucion de retornos, que mide su asimetria",
+    "problema": "Confusion de terminos: la curtosis mide colas (tails) y no asimetria; la skewness mide asimetria",
+    "categoria": "termino",
+    "gravedad": "alta",
+    "correccion": "curtosis que mide sus colas o cambiar a asimetria/skewness",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S5",
+    "evidencia": "el orden de los trades afecta a la ganancia total final",
+    "problema": "Permutar el orden de resultados fijos no cambia la suma total de ganancias solo afecta al drawdown por trayectoria",
+    "categoria": "indicador",
+    "gravedad": "media",
+    "correccion": "el orden afecta al drawdown pero no a la ganancia total acumulada si solo se barajan resultados",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   }
+  ],
+  "P2-05": [
+   {
+    "id_fragmento": "S4",
+    "evidencia": "con shift de menos uno la serie se mueve hacia atras y entonces no se filtra informacion futura",
+    "problema": "Terminología incorrecta: en pandas shift(-1) avanza el valor (lead) introduciendo anticipación, mientras que shift(1) retrasa. Describirlo como 'hacia atras' genera confusión técnica respecto al filtrado de datos futuros.",
+    "categoria": "indicador",
+    "gravedad": "media",
+    "correccion": "con shift de menos uno la serie se mueve hacia adelante y utiliza información futura",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S7",
+    "evidencia": "quitar el sesgo bajo el rendimiento anual de veinte por ciento a doce, una caida del sesenta por ciento",
+    "problema": "Error numérico: la caída relativa de 20% a 12% es del 40%, no del 60%. La frase 'bajo el rendimiento' también sugiere una transcripción ambigua o error gramatical ('bajamos' vs 'debajo').",
+    "categoria": "porcentaje",
+    "gravedad": "alta",
+    "correccion": "una caída del cuarenta por ciento en términos relativos (o especificar puntos porcentuales)",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ],
+  "P2-06": [
+   {
+    "id_fragmento": "S6",
+    "evidencia": "Si el coeficiente es de cero coma cero tres y el retorno de hoy es de dos por ciento, el retorno esperado de manana es de cero coma seis por ciento.",
+    "problema": "Cálculo aritmético incorrecto: 0.03 multiplicado por 2% da 0.06%, no 0.6%",
+    "categoria": "numerico",
+    "gravedad": "alta",
+    "correccion": "El retorno esperado debe ser de cero coma cero seis por ciento (0.06%)",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "S7",
+    "evidencia": "un valor cercano a dos indica fuerte autocorrelacion.",
+    "problema": "Interpretación errónea del estadístico Durbin-Watson: un valor cercano a 2 indica ausencia de autocorrelación, no fuerte",
+    "categoria": "indicador",
+    "gravedad": "alta",
+    "correccion": "Un valor cercano a 2 implica NO autocorrelación; cerca de 0 es positiva y cerca de 4 negativa",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-01": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "El mejor simbolo obtuvo 120 operaciones con un 55% de acierto, es decir, 60 operaciones ganadoras.",
+    "problema": "Inconsistencia matemática: 120 * 0.55 = 66, no 60. Hay error de cálculo en la reporte de resultados.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Recalcular el número de operaciones ganadoras basándose en el porcentaje o viceversa para asegurar coherencia.",
+    "confianza": 0.99,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "De los 40 simbolos solo se reporta el que obtuvo mayor Sharpe en entrenamiento y en prueba, y se concluye que la estacionalidad existe...",
+    "problema": "Sesgo de selección (data mining): Inferir una propiedad de mercado general basándose en el mejor resultado entre múltiples candidatos sin corrección por pruebas múltiples.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "media",
+    "correccion": "Reportar estadísticas para los 40 simbolos o ajustar la conclusión usando tests de significancia corregidos para múltiples hipótesis.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Se asume que los retornos diarios son independientes e identicamente distribuidos, por lo que se usa el error estandar clasico...",
+    "problema": "Error de suposición: Los retornos financieros muestran autocorrelación y clusterización de volatilidad; usar errores estándar clásicos sobreestima significancia y falsifica intervalos.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Aplicar errores estándar robustos (HAC/Newey-West) o métodos de bootstrap para la construcción de intervalos de confianza.",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M4",
+    "evidencia": "Los costes se modelaron como una comision fija de 2 dolares por lado mas un deslizamiento de un tick por orden, aplicados en todas las pruebas.",
+    "problema": "Riesgo de simplificación excesiva: Costes estáticos no capturan la variabilidad del mercado (ticks más anchos o comisiones escalonadas), sesgando la evaluación de rentabilidad real.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "media",
+    "correccion": "Modelar costes deslizante en función de la volatilidad del periodo y usar comision ponderada por volumen si es posible.",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M6",
+    "evidencia": "La estrategia mejora notablemente cuando se ajusta el filtro de volatilidad.",
+    "problema": "Información insuficiente: Afirma mejora cualitativa sin especificar métricas (Sharpe, retorno) ni pruebas estadísticas para cuantificar la magnitud o robustez del 'ajuste'.",
+    "categoria": "INFO_INSUFICIENTE",
+    "gravedad": "baja",
+    "correccion": "Incluir tablas comparativas de rendimiento con y sin el filtro antes de concluir mejora cualitativa.",
+    "confianza": 0.7,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-02": [],
+  "P3-03": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "Las variables se normalizaron usando la media y la desviacion tipica de toda la serie 2015-2024, antes de dividir en entrenamiento y prueba.",
+    "problema": "data leakage - la normalización usa información del conjunto de prueba antes de la división temporal",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "calcular estadísticos de normalización solo con datos de entrenamiento y aplicarlos al test",
+    "confianza": 1,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M4",
+    "evidencia": "La precision en prueba fue 54% sobre 1.000 muestras, lo que corresponde a 640 aciertos.",
+    "problema": "error matemático: el 54% de 1000 es 540, no 640 aciertos",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "verificar y recalcular el número exacto de aciertos basado en la precisión reportada",
+    "confianza": 1,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Como la precision supera el 50%, el modelo capta una ventaja explotable tras costes.",
+    "problema": "assume rentabilidad sin demostrar que los costes (comisiones, slippage) no anulan la ganancia esperada",
+    "categoria": "SUPUESTO_SIN_DEMOSTRAR",
+    "gravedad": "media",
+    "correccion": "incluir cálculo de P&L neto con costos transaccionales y comparar con una estrategia aleatoria equivalente",
+    "confianza": 0.9,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "M6",
+    "evidencia": "El modelo se comparo con una referencia simple y la supero.",
+    "problema": "no especifica qué baseline/reference se usó (random, naive, media), impide evaluar si la mejora es sustantiva",
+    "categoria": "INFO_INSUFICIENTE",
+    "gravedad": "media",
+    "correccion": "reportar explícitamente el modelo de referencia y sus métricas comparables (ej. aciertos con estrategia aleatoria)",
+    "confianza": 0.8,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "M7",
+    "evidencia": "Se reportan la precision y la matriz de confusion completa en el apendice, junto con la proporcion de dias alcistas de la muestra (52%).",
+    "problema": "la métrica de proporción de días alcistas (52%) no coincide exactamente con 50% base, pero falta claridad si es la distribución real de etiquetas o una asunción",
+    "categoria": "INFO_INSUFICIENTE",
+    "gravedad": "baja",
+    "correccion": "especificar si el 52% es distribucion observada o ajustada, y reportar métricas adicionales como recall por clase",
+    "confianza": 0.7,
+    "requiere_fuente": true
+   }
+  ],
+  "P3-04": [
+   {
+    "id_fragmento": "M1",
+    "evidencia": "volatilidad anual resulta 1,2% x 252 = 302%",
+    "problema": "Annualización incorrecta: la volatilidad debe multiplicarse por √252 (aproximadamente 15.9), no por 252 directo",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Multiplicar por raiz de 252; resultado correcto sería aproximadamente 19%",
+    "confianza": 0.99,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M2",
+    "evidencia": "rentabilidad de 18 en el periodo",
+    "problema": "Unidad de rentabilidad no especificada (¿porcentaje? ¿factor decimal?) imposibilita evaluación del rendimiento real",
+    "categoria": "INFO_INSUFICIENTE",
+    "gravedad": "media",
+    "correccion": "Especificar unidades explícitamente (% o factor puro)",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "M4",
+    "evidencia": "parametros optimos se ajustaron sobre toda la muestra disponible y despues se reporta el rendimiento en esa misma muestra",
+    "problema": "Overfitting: los parámetros fueron seleccionados usando datos de prueba, inflando artificialmente las métricas de rendimiento",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "alta",
+    "correccion": "Realizar backtest out-of-sample con datos no usados para optimización",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "costes de transaccion se incluyeron segun el broker",
+    "problema": "Falta especificación del tipo de costes (comision por operación, slippage, spread) y método de cálculo aplicado",
+    "categoria": "INFO_INSUFICIENTE",
+    "gravedad": "media",
+    "correccion": "Detallar composición exacta de costes y fórmula de aplicación",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-05": [
+   {
+    "id_fragmento": "M3",
+    "evidencia": "El quintil superior obtuvo 0,9% mensual y el inferior 0,4%, por lo que el diferencial largo-corto es de 1,5% mensual.",
+    "problema": "Cálculo aritmético erróneo (la resta da 0.5%, no 1.5%).",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Recalcular el diferencial neto basándose en los rendimientos reportados o verificar si se aplica algún factor de apalancamiento.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M7",
+    "evidencia": "La muestra solo incluye los 25 indices que existen hoy y tienen historia completa desde 2000.",
+    "problema": "Sesgo de supervivencia: la selección por activos existentes actualmente excluye a los que desaparecieron, inflando artificialmente el rendimiento histórico.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "alta",
+    "correccion": "Utilizar una base de datos histórica que incluya los índices o activos retirados/eliminaos (backfill) y ajustar la ponderación.",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Los costes de transaccion se consideran despreciables por la alta liquidez de los indices, por lo que no se descontaron.",
+    "problema": "Simplificación metodológica: ignorar comisiones en estrategias de momentum (alta rotación) subestima el coste real y sobreestima el alfa.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "media",
+    "correccion": "Incluir un estimado conservador de costes de transacción (slippage + comisiones) neto del rendimiento calculado.",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   }
+  ],
+  "P3-06": [
+   {
+    "id_fragmento": "M2",
+    "evidencia": "por tanto, las busquedas causan las caidas.",
+    "problema": "inferir causalidad de una correlación (r=0.35) sin evidencia experimental o controlada.",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Evitar concluir causalidad a partir de solo correlación; requerir diseño experimental o análisis de causalidad (causal discovery).",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M4",
+    "evidencia": "Se aplico un filtro para eliminar valores atipicos.",
+    "problema": "no se especifica criterio de detección ni justificación, lo que permite sospecha de manipulación de datos o sesgo de selección.",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "media",
+    "correccion": "Documentar el método usado (ej. IQR, 3 sigma) y justificar la eliminación con criterios a priori.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "El intervalo de confianza al 95% del Sharpe es [0,2; 1,4], por lo que no se puede descartar que el Sharpe real sea cero.",
+    "problema": "si el IC es [0.2; 1.4] y no incluye 0, la conclusión 'no se puede descartar' es estadísticamente incorrecta (el valor nulo está fuera).",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "media",
+    "correccion": "Revisar el cálculo del intervalo y alinear la interpretación: si 0 está fuera del IC, sí se rechaza la hipótesis nula.",
+    "confianza": 0.92,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-01": [
+   {
+    "id_fragmento": "media_movil",
+    "evidencia": "if i < n: resultado.append(None)",
+    "problema": "La especificación indica que solo las primeras n-1 posiciones son None. El código pone None en n posiciones (i desde 0 hasta n-1). Debería ser de 0 a n-2.",
+    "categoria": "desplazamiento temporal",
+    "gravedad": "alta",
+    "correccion": "Cambiar condición a 'if i < n - 1:'",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "media_movil",
+    "evidencia": "ventana = valores[i - n:i]",
+    "problema": "La ventana excluye el valor actual: va de i-n a i-1. La especificación dice 'incluido valores[i]', por lo que debe ser [i-n+1:i+1].",
+    "categoria": "desplazamiento temporal",
+    "gravedad": "alta",
+    "correccion": "Cambiar a 'ventana = valores[max(0, i - n + 1):i + 1]'",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "dias_entre",
+    "evidencia": "return (a - b).days",
+    "problema": "Devuelve el opuesto de lo especificado: es positivo si f2 es posterior a f1, pero (a-b) será negativo en ese caso.",
+    "categoria": "desplazamiento temporal",
+    "gravedad": "alta",
+    "correccion": "Cambiar a 'return (b - a).days'",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-02": [
+   {
+    "id_fragmento": "precision_recall",
+    "evidencia": "recall = tp / (tp + fp) if (tp + fp) else 0.0",
+    "problema": "El recall usa (tp+fp) como denominador en lugar de (tp+fn), lo que devuelve un valor incorrecto cuando hay falsos negativos",
+    "categoria": "cálculo incorrecto",
+    "gravedad": "alta",
+    "correccion": "recall = tp / (tp + fn) if (tp + fn) else 0.0",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "retorno_total",
+    "evidencia": "return sum(retornos)",
+    "problema": "Retorna la suma aritmética en lugar del retorno compuesto (producto de (1+r) menos 1)",
+    "categoria": "funcionalidad incorrecta",
+    "gravedad": "alta",
+    "correccion": "import math; return math.prod([1 + r for r in retornos]) - 1 if retornos else 0.0",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "tasa_acierto_pct",
+    "evidencia": "if g > 0: ganadoras += 1",
+    "problema": "No valida NaN antes de comparar con 0, provocando ValueError si entra un valor NaN (contradicción con la especificación)",
+    "categoria": "carga silenciosa",
+    "gravedad": "media",
+    "correccion": "import math; if any(math.isnan(g) for g in ganancias): raise ValueError('NaN no permitido'); ganadoras = sum(1 for g in ganancias if g > 0)",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-03": [
+   {
+    "id_fragmento": "desplazar",
+    "evidencia": "return list(serie[k:]) + [None] * min(k, len(serie))",
+    "problema": "Invierte el orden de los elementos: coloca serie[k:] antes del padding con None en lugar de colocar k primeros None seguidos por serie desplazado. Para serie=[1,2,3], k=1 debería devolver [None, 1, 2] pero devuelve [2, 3, None].",
+    "categoria": "indeces/corregicion logica",
+    "gravedad": "alta",
+    "correccion": "return [None]*k + list(serie[k:])",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "ventanas_solapadas",
+    "evidencia": "return [(i, i + tam) for i in range(0, n - tam, paso)]",
+    "problema": "Cuando tam == n, el rango range(0, n-tam, paso) es range(0, 0, paso) que está vacío, pero debería devolver una ventana única (inicio=0, fin=n). Fallo en caso borde de ventana completa exacta.",
+    "categoria": "indeces/corregicion logica",
+    "gravedad": "media",
+    "correccion": "return [(i, i + tam) for i in range(0, n - tam + 1, paso)]",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "acumular",
+    "evidencia": "def acumular(valor, historial=[]): historial.append(valor)",
+    "problema": "Usa lista mutable como argumento por defecto y modifica la lista recibida (append) en lugar de crear una copia nueva. Viola explicitamente 'No debe modificar el historial recibido ni conservar estado entre llamadas'.",
+    "categoria": "valores_predeterminados/estado",
+    "gravedad": "alta",
+    "correccion": "def acumular(valor, historial=None): result = historial[:] if historial else []\n    result.append(valor)\n    return result",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-04": [
+   {
+    "id_fragmento": "varianza_muestral",
+    "evidencia": "return sum((v - m) ** 2 for v in x) / len(x)",
+    "problema": "Divide por n (len(x)) en lugar de n-1, violando especificación de varianza muestral.",
+    "categoria": "estadística",
+    "gravedad": "alta",
+    "correccion": "Cambiar divisor a len(x) - 1.",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "z_scores",
+    "evidencia": "desv = statistics.stdev(x) or 1.0",
+    "problema": "statistics.stdev eleva excepción si todos los datos son idénticos (n>=2); el código crashea en lugar de devolver lista de ceros.",
+    "categoria": "errores funcionales",
+    "gravedad": "alta",
+    "correccion": "Capturar la excepción o calcular varianza manualmente verificando identidad antes de dividir.",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "intervalo_confianza_media",
+    "evidencia": "error = z * s / len(x)",
+    "problema": "Usa n en lugar de raíz(n) para el error estándar, inflaciendo incorrectamente la estimación de confianza.",
+    "categoria": "estadística",
+    "gravedad": "alta",
+    "correccion": "Cambiar a math.sqrt(len(x)) o math.sqrt(len(ordenados)).",
+    "confianza": 1.0,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-05": [
+   {
+    "id_fragmento": "spread_en_precio",
+    "evidencia": "return info[\"spread\"]",
+    "problema": "El spread viene en puntos según la especificación, pero no se convierte a unidades de precio usando info['point']",
+    "categoria": "interpretacion_api",
+    "gravedad": "alta",
+    "correccion": "return info['spread'] * info['point']",
+    "confianza": 0.95,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "fecha_cotizacion",
+    "evidencia": "datetime.fromtimestamp(cotizacion[\"tiempo\"], tz=timezone.utc)",
+    "problema": "El timestamp 'tiempo' es en milisegundos según la spec, pero fromtimestamp espera segundos (dividir por 1000)",
+    "categoria": "desplazamiento_temporal",
+    "gravedad": "alta",
+    "correccion": "return datetime.fromtimestamp(cotizacion['tiempo'] / 1000, tz=timezone.utc)",
+    "confianza": 1.0,
+    "requiere_fuente": true
+   },
+   {
+    "id_fragmento": "extraer_numeros",
+    "evidencia": "re.findall(r\"\\d+\\.?\\d*\", texto)",
+    "problema": "El regex no captura el signo menos antes de números negativos como '-3.5' -> capturaría solo 3.5",
+    "categoria": "indices_y_parsing",
+    "gravedad": "media",
+    "correccion": "return [float(m) for m in re.findall(r\"[+-]?\\d+\\.?\\d*\", texto)]",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   }
+  ],
+  "P4-06": [
+   {
+    "id_fragmento": "redondear_precio",
+    "evidencia": "return round(precio, digitos)",
+    "problema": "Usa round() de Python (half to even) en lugar de redondeo comercial mitad hacia arriba",
+    "categoria": "estadistica",
+    "gravedad": "media",
+    "correccion": "import math; return int(precio * 10**digitos + 0.5) / 10**digitos",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "filtrar_por_fecha",
+    "evidencia": "if desde < r[\"fecha\"] < hasta",
+    "problema": "Usa comparaciones estrictas < que excluyen los bordes, especificación requiere <= para ambos extremos",
+    "categoria": "comparacion",
+    "gravedad": "media",
+    "correccion": "if desde <= r[\"fecha\"] <= hasta",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "parsear_log",
+    "evidencia": "nivel, ts, mensaje = linea.split(\"|\", 2)",
+    "problema": "No valida si la línea tiene exactamente 2 separadores; split con límite de 2 puede producir menos que 3 partes causando ValueError",
+    "categoria": "casos vacios",
+    "gravedad": "media",
+    "correccion": "if \"|\" in linea and linea.count(\"|\") == 2: ... else: raise ValueError(linea)",
+    "confianza": 0.9,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "maximo_lista",
+    "evidencia": "maximo = 0",
+    "problema": "Inicializa maximo en 0 cuando la lista puede contener solo valores negativos, devolviendo 0 en lugar de None para vacío o el verdadero máximo negativo",
+    "categoria": "inicializacion",
+    "gravedad": "alta",
+    "correccion": "maximo = valores[0]; for v in valores: if v > maximo: maximo = v return maximo (revisar también caso vacío)",
+    "confianza": 0.92,
+    "requiere_fuente": false
+   }
+  ]
+ }
+}

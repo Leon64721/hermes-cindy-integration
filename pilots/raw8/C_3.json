@@ -1,0 +1,50 @@
+{
+ "cond": "C",
+ "tarea": 3,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 25.5,
+    "status": "BAD_JSON",
+    "tok_in": 1245,
+    "tok_out": 444,
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "validacion": {
+    "json_sintactico": false,
+    "esquema_ok": false,
+    "ids_exactos": false,
+    "aciertos": 0,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": false
+   },
+   "crudo": ""
+  },
+  {
+   "intento": 2,
+   "error": null,
+   "metricas": {
+    "total_s": 22.0,
+    "status": "BAD_JSON",
+    "tok_in": 1261,
+    "tok_out": 371,
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "validacion": {
+    "json_sintactico": false,
+    "esquema_ok": false,
+    "ids_exactos": false,
+    "aciertos": 0,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": false
+   },
+   "crudo": ""
+  }
+ ]
+}

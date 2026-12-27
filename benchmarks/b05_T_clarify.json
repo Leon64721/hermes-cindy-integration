@@ -1,0 +1,21 @@
+{
+ "variante": "T_clarify",
+ "extra_args": [
+  "-t",
+  "clarify"
+ ],
+ "fecha": "2026-12-26T22:19:28",
+ "nota": "MOCK: mide la solicitud enviada, no inferencia",
+ "tiempo_total_s": 4.88,
+ "rc": 0,
+ "stderr_cabecera": "Session: local-e02c3aa18960bdfdce48b97ca0f978916e207976a9c27c7912324707e81e6632\r\n\r\nsession_id: local-e02c3aa18960bdfdce48b97ca0f978916e207976a9c27c7912324707e81e6632\r\n",
+ "error_hermes": null,
+ "texto_ok": true,
+ "herramientas": 0,
+ "nombres_herramientas": [],
+ "bytes_sistema": 4033,
+ "bytes_cuerpo": 4331,
+ "bytes_definiciones_aprox": 232,
+ "tokens_estimados_cuerpo": 1082,
+ "peticiones_chat": 1
+}

@@ -1,0 +1,35 @@
+{
+ "task_id": "PILOT001_215048_d50f60",
+ "status": "BAD_JSON",
+ "findings": null,
+ "evidence": {
+  "return_code": 0,
+  "events": 162,
+  "malformed_lines": 0,
+  "session_id": "local-64a7ff8efbbbc735a73cd94796c823b6d31ce5bc8a82c30c999c78953bb2bcd6",
+  "tokens": {
+   "input": 1247,
+   "output": 454,
+   "total": 1701,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 72346,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [
+  "la respuesta no contiene JSON valido"
+ ],
+ "duration": 74.071,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

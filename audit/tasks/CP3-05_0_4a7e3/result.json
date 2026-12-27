@@ -1,0 +1,76 @@
+{
+ "task_id": "CP3-05_0_4a7e3",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "M1",
+    "evidencia": "Normalizamos los precios con la media y la desviación estándar de todo el período 2011-2024, y luego dividimos en entrenamiento hasta 2017 y prueba desde 2017.",
+    "problema": "Data leakage: estadísticos calculados con información del conjunto test (2018-2024) contaminan el entrenamiento",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Calcular normalización solo con datos de entrenamiento (hasta 2017)",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M3",
+    "evidencia": "Los resultados no incluyen spread, comisiones ni swaps.",
+    "problema": "Costos de transacción ignorados pueden inflar artificialmente la rentabilidad reportada",
+    "categoria": "RIESGO_METODOLOGICO",
+    "gravedad": "media",
+    "correccion": "Incluir costes estimados en backtest o usar datos limpios con fricción incorporada",
+    "confianza": 0.85,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M5",
+    "evidencia": "Probamos 3000 combinaciones de parámetros y reportamos la de mejor Sharpe (1.8) sin ninguna corrección.",
+    "problema": "Overfitting por data snooping: selección post-hoc sin penalización infla métricas",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Usar walk-forward con validación externa, penalizar número de parámetros o reportar distribución completa",
+    "confianza": 0.92,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "M6",
+    "evidencia": "por lo tanto el indicador causa los rallies",
+    "problema": "Error causal: correlación temporal asumida como causalidad (post hoc ergo propter hoc)",
+    "categoria": "ERROR_CONFIRMADO",
+    "gravedad": "alta",
+    "correccion": "Incluir controles temporales, usar Granger causality o pruebas de cointegración, declarar hipótesis falsables",
+    "confianza": 0.88,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 452,
+  "malformed_lines": 0,
+  "session_id": "local-f8a8cd858c2d6047ffc3267feea7976e0832dfc88d9c4a1bbb396d17b8cdf152",
+  "tokens": {
+   "input": 1478,
+   "output": 792,
+   "total": 2270,
+   "cache_read": 946,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 39660,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 41.274,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

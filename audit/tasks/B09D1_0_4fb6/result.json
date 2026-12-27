@@ -1,0 +1,61 @@
+{
+ "task_id": "B09D1_0_4fb6",
+ "status": "OK",
+ "findings": {
+  "registros": [
+   {
+    "id": "T26A",
+    "resultado": "5,93",
+    "justificacion": "Expreso como '5,93 puntos'"
+   },
+   {
+    "id": "T83B",
+    "resultado": "NULL",
+    "justificacion": "Texto indica que no se informo comision"
+   },
+   {
+    "id": "T10C",
+    "resultado": "3,0",
+    "justificacion": "Expreso como '3,0 puntos'"
+   },
+   {
+    "id": "T75D",
+    "resultado": "7,78",
+    "justificacion": "Expreso como '7,78 puntos'"
+   },
+   {
+    "id": "T99E",
+    "resultado": "0,3",
+    "justificacion": "Expreso como '0,3 puntos'"
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 143,
+  "malformed_lines": 0,
+  "session_id": "local-2e110cf11a580fcadc64609e242ab8eb6afade3339834d78e2b1e45cb1d17639",
+  "tokens": {
+   "input": 1274,
+   "output": 142,
+   "total": 1416,
+   "cache_read": 746,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 9066,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 10.949,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

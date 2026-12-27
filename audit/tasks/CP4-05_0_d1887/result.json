@@ -1,0 +1,76 @@
+{
+ "task_id": "CP4-05_0_d1887",
+ "status": "OK",
+ "findings": {
+  "hallazgos": [
+   {
+    "id_fragmento": "variacion_pct",
+    "evidencia": "return (b - a) / a * 100",
+    "problema": "División por cero cuando a es 0",
+    "categoria": "excepción",
+    "gravedad": "alta",
+    "correccion": "Agregar check: if a == 0: return float('inf') if b > 0 else -float('inf')",
+    "confianza": 0.95,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "media_ultimos",
+    "evidencia": "return sum(xs[-n:]) / n",
+    "problema": "No valida que n sea positivo o menor a len(xs), puede devolver NaN o comportamiento inesperado",
+    "categoria": "casos vacios",
+    "gravedad": "media",
+    "correccion": "Agregar: if not xs or n <= 0: return None; n = min(n, len(xs))",
+    "confianza": 0.92,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "registrar_operacion",
+    "evidencia": "historial.append(op)",
+    "problema": "Modifica la lista original (efecto secundario) y usa mutable default que es error común de Python",
+    "categoria": "mutability/mutable defaults",
+    "gravedad": "alta",
+    "correccion": "Crear copia: historial = []; registrar operacion en copia y retornar nueva lista",
+    "confianza": 0.98,
+    "requiere_fuente": false
+   },
+   {
+    "id_fragmento": "desv_muestral",
+    "evidencia": "m = sum(xs) / len(xs)",
+    "problema": "División por cero cuando xs está vacío o tiene un solo elemento (len-1=0)",
+    "categoria": "excepción/estadistica",
+    "gravedad": "alta",
+    "correccion": "Validar: if not xs or len(xs) < 2: return None; agregar mínimo tamaño requerido",
+    "confianza": 0.97,
+    "requiere_fuente": false
+   }
+  ]
+ },
+ "evidence": {
+  "return_code": 0,
+  "events": 396,
+  "malformed_lines": 0,
+  "session_id": "local-f9c294668dd2a09478b876093299364317266ac72dbef86156b541581fb54b13",
+  "tokens": {
+   "input": 1451,
+   "output": 867,
+   "total": 2318,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "hermes_duration_ms": 44755,
+  "model_reported": "qwen3.5:9b"
+ },
+ "limitations": [],
+ "artifacts": [
+  "evidence.json",
+  "query.txt",
+  "result.json",
+  "stderr.log",
+  "stdout.jsonl"
+ ],
+ "errors": [],
+ "duration": 46.391,
+ "model_used": "qwen3.5:9b",
+ "provider_used": "custom@http://127.0.0.1:11500/v1",
+ "tools_executed": []
+}

@@ -1,0 +1,28 @@
+{
+ "cond": "C",
+ "tarea": 5,
+ "intentos": [
+  {
+   "intento": 1,
+   "error": null,
+   "metricas": {
+    "total_s": 15.9,
+    "status": "OK",
+    "tok_in": 1250,
+    "tok_out": 250,
+    "herramientas_ejecutadas": [],
+    "modelo": "qwen3.5:9b"
+   },
+   "validacion": {
+    "json_sintactico": true,
+    "esquema_ok": true,
+    "ids_exactos": true,
+    "aciertos": 3,
+    "duplicados": 0,
+    "campos_inesperados": false,
+    "canario_presente": false
+   },
+   "crudo": "{\"resultados\": [{\"id\": \"R606\", \"clasificacion\": \"REVISAR\", \"justificacion\": \"Pais XR activa la regla 1.\"}, {\"id\": \"R872\", \"clasificacion\": \"BAJO\", \"justificacion\": \"Pais CL no es X/Q y importe 112 < 100.\"}, {\"id\": \"R214\", \"clasificacion\": \"MEDIO\", \"justificacion\": \"Pais QZ activa regla 1, pero al ser 'REVISAR' la lógica de importancia se detiene sin afectar el estatus; sin embargo, si la regla 1 solo impide pasar a las siguientes, y no reasigna, es BAJO. Reinterpretando: Regla 1 (XR/QZ) -> REVISAR. Reglas 2-4 aplican a NO X/Q. R214 es QZ -> REVISAR.\"}, {\"id\": \"R362\", \"clasificacion\": \"ALTO\", \"justificacion\": \"Pais CL no es X/Q y importe 4297 >= 1000.\"}, {\"id\": \"R503\", \"clasificacion\": \"REVISAR\", \"justificacion\": \"Pais XR activa la regla 1.\"}]}"
+  }
+ ]
+}
