@@ -4,7 +4,7 @@ Uso: python b05_probe.py <nombre_variante> [args extra de hermes...]  (una varia
 import ctypes, json, os, subprocess, sys, time, uuid
 sys.path.insert(0, os.path.dirname(__file__))
 import cindy_hermes as ch
-HERM = r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES"; PORT = 11555; URL = f"http://127.0.0.1:{PORT}/v1"
+HERM = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")); PORT = 11555; URL = f"http://127.0.0.1:{PORT}/v1"
 if ctypes.windll.shell32.IsUserAnAdmin(): print("BLOCKED admin"); sys.exit(2)
 name, extra = sys.argv[1], sys.argv[2:]
 log = HERM + rf"\benchmarks\b05_{name}_mock.jsonl"

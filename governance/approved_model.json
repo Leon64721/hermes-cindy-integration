@@ -1,0 +1,9 @@
+{
+ "model": "qwen3.5:9b",
+ "digest_sha256": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+ "size_bytes": 6550825550,
+ "quantization": "Q4_K_M",
+ "architecture": "qwen35",
+ "verificado": "2026-12-27",
+ "fuente": "GET /api/tags del servidor local principal (solo lectura)"
+}

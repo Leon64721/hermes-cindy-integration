@@ -1,15 +1,35 @@
-# Sandbox: solo se publica la carpeta de trabajo sintetica y la config del perfil de pruebas
+# === Sandbox: solo la carpeta de trabajo sintetica; el config REAL del perfil de pruebas es local (ver examples/) ===
 sandbox/*
 !sandbox/workspace_synth/
-!sandbox/hermes_home_test/
-sandbox/hermes_home_test/*
-!sandbox/hermes_home_test/config.yaml
-# Referencia oculta del piloto HMA-08: no publicar hasta congelar las respuestas (caso ciego)
+# === Configuracion y datos locales reales (NO versionar) ===
+local/
+*.local.*
+.env
+.env.*
+*.pem
+*.pfx
+*.p12
+*.key
+id_rsa*
+auth.json
+*credentials*
+*cookies*
+*.db
+*.sqlite*
+# === Referencias ocultas de experimentos PENDIENTES: no publicar hasta congelar respuestas ===
 multiagent_research/pilot_hma08/_ref/
-# Caches y binarios
+multiagent_research/pilot_hma08/gen_caso.py
+# === Generados / temporales ===
 __pycache__/
 *.pyc
-*.db
 *.gguf
 *.bak*
 *.corrupt*
+*.hma_guard
+*.prev_*
+*.tmp
+audit/*.PID
+*.maxinflight
+# Evidencia administrativa privada (p. ej. copia minima del incidente): revisar y publicar solo a mano
+evidencia_privada/
+reports/evidencia_HMA07/

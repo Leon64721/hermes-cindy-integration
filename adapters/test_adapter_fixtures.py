@@ -1,6 +1,6 @@
 """NIVEL 1 — fixtures sinteticos del adaptador (sin Hermes, sin modelo). Resultados MOCK claramente identificados."""
 import json, os, shutil, subprocess, sys, tempfile, threading, unittest, uuid
-sys.path.insert(0, r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cindy_hermes as ch
 
 WS = ch.ALLOWED_ROOTS[0]; TMPBASE = ch.SANDBOX_BASE + r"\tmp"

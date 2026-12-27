@@ -4,7 +4,7 @@ Datos sinteticos, sin archivos, sin proveedores externos, sin memoria persistent
 import ctypes, json, os, random, re, secrets, subprocess, sys, threading, time, uuid, http.client, urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
 import cindy_hermes as ch, memguard as mg
-HERM = r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES"; PORT = 11500; MODEL = "qwen3.5:9b"; GIB = 1024 ** 3
+HERM = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")); PORT = 11500; MODEL = "qwen3.5:9b"; GIB = 1024 ** 3
 if ctypes.windll.shell32.IsUserAnAdmin(): print("BLOCKED admin"); sys.exit(2)
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 1
 
@@ -39,7 +39,7 @@ def main():
            "OLLAMA_HOST": f"127.0.0.1:{PORT}", "OLLAMA_MODELS": r"E:\Ollama_Models", "OLLAMA_VULKAN": "true", "OLLAMA_DEBUG": "INFO", "OLLAMA_NUM_PARALLEL": "1",
            "OLLAMA_MAX_LOADED_MODELS": "1", "OLLAMA_FLASH_ATTENTION": "1", "OLLAMA_KV_CACHE_TYPE": "q8_0", "OLLAMA_CONTEXT_LENGTH": "65536"}
     slog = HERM + r"\reports\B07_ollama_server.log"; errf = open(slog, "wb")
-    srv = subprocess.Popen([r"C:\Users\LEON6\AppData\Local\Programs\Ollama\ollama.exe", "serve"], env=env, stdout=errf, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL)
+    srv = subprocess.Popen([os.path.join(os.environ.get("LOCALAPPDATA", ""), "Programs", "Ollama", "ollama.exe"), "serve"], env=env, stdout=errf, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL)
     ad = ch.Adapter(base_url=f"http://127.0.0.1:{PORT}/v1")
     guard = mg.MemGuard(on_cancel=ad.cancel.set, interval=0.3, log_path=HERM + r"\reports\B07_memguard.json")
     try:

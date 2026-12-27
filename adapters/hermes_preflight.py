@@ -3,7 +3,7 @@ Uso: python hermes_preflight.py   -> imprime PASS / WARN / FAIL por comprobacion
 import ctypes, json, os, subprocess, sys, time, urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
 import memguard as mg, cindy_hermes as ch
-H = r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES"; OLLAMA = "http://127.0.0.1:11434"; MODEL = "qwen3.5:9b"; DIGEST12 = "56671c2ab938"
+H = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")); OLLAMA = "http://127.0.0.1:11434"; MODEL = "qwen3.5:9b"; DIGEST12 = "56671c2ab938"
 R = []
 def add(n, st, d): R.append({"comprobacion": n, "estado": st, "detalle": d})
 def get(url):

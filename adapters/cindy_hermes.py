@@ -3,14 +3,16 @@ Principios: subprocess con lista de argumentos y shell=False; entorno de proceso
 rutas validadas (raices autorizadas, sin junctions/symlinks); sin recursion; sin duplicados; una tarea a la vez;
 la salida de Hermes es DATO que se valida, jamas se ejecuta."""
 import hashlib, json, os, re, subprocess, sys, threading, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dataclasses import dataclass
 
 # ------------------------------- configuracion (fija, no viene del modelo) -------------------------------
 HERMES_EXE = os.path.join(os.environ.get("LOCALAPPDATA", ""), "hermes", "bin", "hermes.exe")
-ALLOWED_ROOTS = [r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\sandbox\workspace_synth"]
-RESULTS_ROOT = r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\audit\tasks"
-SANDBOX_BASE = r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\sandbox"
-HERMES_HOME = SANDBOX_BASE + r"\hermes_home_test"
+import hma_paths as _hp
+ALLOWED_ROOTS = [_hp.WORKSPACE_SYNTH]
+RESULTS_ROOT = _hp.lab("audit", "tasks")
+SANDBOX_BASE = _hp.SANDBOX
+HERMES_HOME = _hp.HERMES_HOME_TEST
 ALLOWED_PROJECTS = {"SYNTHETIC"}
 ALLOWED_MODELS = {"mock-model", "qwen3.5:9b", "gemma4:e4b"}            # el titular amplia esta lista
 LOCAL_BASE_URLS = {"http://127.0.0.1:11434/v1", "http://127.0.0.1:11555/v1", "http://127.0.0.1:11500/v1"}   # solo loopback

@@ -1,7 +1,7 @@
 """Pruebas del proxy contador contra un upstream FALSO local (sin Ollama, sin Hermes, sin red externa). Resultado: PASS/FAIL por prueba -> test_proxy_resultado.json"""
 import http.client, json, os, subprocess, sys, threading, time, tempfile, socket
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-HERM = r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES"; PROXY = HERM + r"\adapters\inference_proxy.py"; TMP = tempfile.mkdtemp(prefix="proxytest_")
+HERM = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")); PROXY = HERM + r"\adapters\inference_proxy.py"; TMP = tempfile.mkdtemp(prefix="proxytest_")
 UPORT, DECOY, PBASE = 11571, 11572, 11573; MODEL = "qwen3.5:9b"
 ST = {"n": 0, "max": 0, "cur": 0, "mode": "ok", "lock": threading.Lock()}; DECOY_N = {"n": 0}
 class Up(BaseHTTPRequestHandler):

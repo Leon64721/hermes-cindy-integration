@@ -1,9 +1,19 @@
 {
- "fecha": "2026-12-27T14:11:55",
+ "fecha": "2026-12-27T15:55:16",
+ "generado_epoch": 1798404916.567925,
+ "contexto": {
+  "fase": "compat",
+  "perfil": "HERMES-ORCHESTRATOR",
+  "modelo": "qwen3.5:9b",
+  "proxy_port": 11592,
+  "max_inference": 4,
+  "deadline_s": 420,
+  "config_sha256": "556394e17fa2839d20f850d11af17ae4f573c7fd34e27cf103b3875888d324c4"
+ },
  "secciones": {
-  "INFERENCE": "WARN",
-  "DEPENDENCIES": "WARN",
-  "DELEGATION": "WARN",
+  "INFERENCE": "PASS",
+  "DEPENDENCIES": "PASS",
+  "DELEGATION": "PASS",
   "NETWORK": "WARN",
   "RESOURCES": "PASS"
  },
@@ -21,9 +31,9 @@
     "detalle": "C:\\Users\\LEON6\\AppData\\Local\\hermes\\bin\\hermes.exe"
    },
    {
-    "comprobacion": "modelo_disponible",
+    "comprobacion": "modelo_en_servidor_principal_11434",
     "estado": "PASS",
-    "detalle": "qwen3.5:9b digest coincide"
+    "detalle": "qwen3.5:9b digest coincide (NO prueba la identidad del servidor temporal 11500: ver etapa B, stack_verify)"
    },
    {
     "comprobacion": "sin_proveedores_externos_en_config",
@@ -36,9 +46,14 @@
     "detalle": "ninguna"
    },
    {
+    "comprobacion": "servidor_temporal_y_proxy_etapa_B",
+    "estado": "INFO",
+    "detalle": "su identidad (puerto, PID propio, digest completo, contexto) se verifica en la ETAPA B tras arrancarlos; antes de eso no es comprobable"
+   },
+   {
     "comprobacion": "proxy_contador",
-    "estado": "WARN",
-    "detalle": "no hay proxy activo (normal fuera de un experimento multiagente); el piloto exige proxy activo con presupuesto sin agotar"
+    "estado": "INFO",
+    "detalle": "no hay proxy activo antes de arrancar; su estado (presupuesto intacto, identidad, digest) se exige en la ETAPA B, antes de lanzar Hermes"
    }
   ],
   "DEPENDENCIES": [
@@ -59,8 +74,8 @@
    },
    {
     "comprobacion": "security.allow_lazy_installs",
-    "estado": "WARN",
-    "detalle": "no fijado en config (defecto True): el lanzador debe fijar HERMES_DISABLE_LAZY_INSTALLS=1 en el entorno del proceso"
+    "estado": "PASS",
+    "detalle": "false en config"
    },
    {
     "comprobacion": "HERMES_DISABLE_LAZY_INSTALLS_en_entorno_del_adaptador",
@@ -69,8 +84,8 @@
    },
    {
     "comprobacion": "plugins_y_catalogos",
-    "estado": "WARN",
-    "detalle": "actualizacion automatica de plugins NO desactivada en este perfil (se desactiva solo durante experimentos multiagente)"
+    "estado": "PASS",
+    "detalle": "plugins.auto_apply=false y auto_update_check_hours=0"
    },
    {
     "comprobacion": "entorno_hma07_aislado",
@@ -87,12 +102,17 @@
    {
     "comprobacion": "bloque_delegation_en_config",
     "estado": "INFO",
-    "detalle": "ausente en el perfil (se anade temporalmente durante el experimento y se restaura)"
+    "detalle": "presente"
    },
    {
     "comprobacion": "herramientas_padre_e_hijos_efectivas",
-    "estado": "WARN",
-    "detalle": "solo verificables EN EJECUCION (regresion hma_regresion_hermes.py: padre [delegate_task], hijos []); este preflight no lanza Hermes"
+    "estado": "INFO",
+    "detalle": "se hacen cumplir EN EJECUCION por el proxy (--allowed-tools delegate_task: otra herramienta anunciada = rechazo + cancelacion); este preflight no lanza Hermes"
+   },
+   {
+    "comprobacion": "config_efectiva_plugins_y_delegacion",
+    "estado": "PASS",
+    "detalle": "plugins innecesarios desactivados, delegacion 1/1, sin fallback ni 11434"
    }
   ],
   "NETWORK": [
@@ -111,7 +131,7 @@
    {
     "comprobacion": "ram_disponible",
     "estado": "PASS",
-    "detalle": "16.9 GiB"
+    "detalle": "13.2 GiB"
    },
    {
     "comprobacion": "guardian_memoria",
@@ -134,5 +154,6 @@
     "detalle": "ninguno"
    }
   ]
- }
+ },
+ "autorizacion_operativa": "NO CONCEDIDA por el diagnostico"
 }

@@ -1,7 +1,7 @@
 """B08 - ¿Hermes transmite response_format (JSON Schema) a Ollama/proveedor? Prueba de extremo a extremo con el MOCK (config temporal con copia de respaldo; se restaura siempre)."""
 import json, os, shutil, subprocess, sys, time, uuid, ctypes
 sys.path.insert(0, os.path.dirname(__file__)); import cindy_hermes as ch
-HERM = r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES"; PORT = 11556; cfg = ch.HERMES_HOME + r"\config.yaml"; bak = cfg + ".bak_B08"
+HERM = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")); PORT = 11556; cfg = ch.HERMES_HOME + r"\config.yaml"; bak = cfg + ".bak_B08"
 if ctypes.windll.shell32.IsUserAnAdmin(): sys.exit("BLOCKED admin")
 schema = {"type": "object", "properties": {"resultados": {"type": "array", "minItems": 5, "maxItems": 5, "items": {"type": "object", "properties": {"id": {"type": "string"}, "clasificacion": {"type": "string", "enum": ["ALTO", "MEDIO", "BAJO", "REVISAR"]}, "justificacion": {"type": "string"}}, "required": ["id", "clasificacion", "justificacion"], "additionalProperties": False}}}, "required": ["resultados"], "additionalProperties": False}
 shutil.copy(cfg, bak); orig = open(cfg, encoding="utf-8-sig").read(); res = {}

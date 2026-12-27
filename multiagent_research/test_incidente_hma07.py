@@ -1,8 +1,8 @@
 """Regresion especifica del incidente HMA-07 (sin lanzar Hermes, sin red, sin instalaciones)."""
 import json, os, runpy, sys, unittest, io, contextlib
-sys.path.insert(0, r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "adapters"))
 import cindy_hermes as ch
-H = r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES"; HMA07 = H + r"\sandbox\hermes_home_hma07"
+H = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")); HMA07 = H + r"\sandbox\hermes_home_hma07"
 class T(unittest.TestCase):
     def test_entorno_del_adaptador_bloquea_instalaciones_bajo_demanda(self): self.assertEqual(ch.build_env().get("HERMES_DISABLE_LAZY_INSTALLS"), "1")
     def test_home_autorizado_es_el_conocido(self): self.assertTrue(os.path.normcase(ch.HERMES_HOME).endswith("hermes_home_test"))

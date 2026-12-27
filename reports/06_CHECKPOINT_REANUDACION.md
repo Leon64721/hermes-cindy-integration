@@ -58,3 +58,13 @@ Sin inferencia externa, sin fallback, sin credenciales reales, sin acceso a proy
 
 ## 2026-12-27 tarde (Etapa 3)
 Incidente HMA-07 documentado; proxy 16/16; regresion Hermes+proxy+MOCK PASS; preflight v2 (5 secciones) WARN; caso HMA-08 generado (referencia oculta). **BLOQUEADO**: lanzar Hermes con Qwen real (`multiagent_research\hma_real.py compat|pilot`) hasta que el titular acepte el riesgo de red residual.
+
+
+---
+## ACTUALIZACIÓN 2026-12-27 (HMA-07R) — recuperación humana
+- Estado vigente: `reports/CURRENT_STATE.json` (v2, solo vigente) · cronología: `reports/HISTORY.jsonl`.
+- Etapas 1 y 2 cerradas. Etapa 3 en curso: **HMA-07R** (auditoría integral y correcciones) hecha en la rama local `review/hma07r-preflight-safety` (sin push).
+- Informe: `multiagent_research/HMA_07R_AUDITORIA_INTEGRAL.md`. Auditor independiente: `audit/AUDITOR_HMA07R.md`.
+- **No ejecutado**: `hma_real.py` (compat/pilot), HMA-08A/B, HMA-09. Bloqueo vigente: NETWORK (sin aislamiento de red del SO) + falta de autorización del titular. `python multiagent_research/hma_launch_gate.py compat` → DENEGADO.
+- Arranque de Cindy sin elevación: `Start-Process "C:\Program Files\Cindy\Cindy.exe"` desde PowerShell estándar (causa raíz de la elevación: no demostrada).
+- Pendiente del titular: D1 riesgo de red (V1/V2/V3), D2 destino de `hermes_home_hma07`, D3 aprobar push.

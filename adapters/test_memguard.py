@@ -1,5 +1,6 @@
+import os
 import sys, time, unittest
-sys.path.insert(0, r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import memguard as mg
 
 class Sim:

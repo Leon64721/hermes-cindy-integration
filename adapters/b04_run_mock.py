@@ -4,7 +4,7 @@ import ctypes, json, os, subprocess, sys, threading, time, uuid, re
 sys.path.insert(0, os.path.dirname(__file__))
 import cindy_hermes as ch
 
-HERM = r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES"
+HERM = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 OUT = HERM + r"\reports\B04_resultado.json"; MOCKLOG = HERM + r"\benchmarks\mock_requests.jsonl"
 PORT = 11555; URL = f"http://127.0.0.1:{PORT}/v1"
 
