@@ -1,0 +1,97 @@
+[
+ {
+  "id": "A1_usuario_HermesSandbox_aun_no_creado_por_Cindy",
+  "estado": "PASS",
+  "detalle": "la configuracion administrativa la ejecuta el titular tras revisarla"
+ },
+ {
+  "id": "A2_sin_reglas_de_firewall_nuestras",
+  "estado": "PASS",
+  "detalle": "0 reglas del grupo"
+ },
+ {
+  "id": "A3_reglas_Codex_intactas",
+  "estado": "PASS",
+  "detalle": "3 reglas codex_sandbox_offline siguen igual"
+ },
+ {
+  "id": "A4_cuentas_Codex_presentes",
+  "estado": "PASS",
+  "detalle": "2 cuentas CodexSandbox* sin tocar"
+ },
+ {
+  "id": "A5_sin_carpeta_ProgramData_HermesSandbox",
+  "estado": "PASS",
+  "detalle": "no se creo"
+ },
+ {
+  "id": "A6_sin_credencial_creada",
+  "estado": "PASS",
+  "detalle": "no existe"
+ },
+ {
+  "id": "A7_no_admin",
+  "estado": "PASS",
+  "detalle": "Admin=False"
+ },
+ {
+  "id": "B1_HMA08A_no_ejecutado",
+  "estado": "PASS",
+  "detalle": "sin artefactos de ejecucion real de Hermes"
+ },
+ {
+  "id": "B2_sin_procesos_ni_listeners_experimentales",
+  "estado": "PASS",
+  "detalle": "ninguno"
+ },
+ {
+  "id": "B3_main_intacto",
+  "estado": "PASS",
+  "detalle": "2c15d55"
+ },
+ {
+  "id": "C1_scripts_sin_comandos_prohibidos",
+  "estado": "PASS",
+  "detalle": "UAC/Defender/cortafuegos global/servicios/tareas/borrado recursivo ausentes"
+ },
+ {
+  "id": "C2_scripts_no_tocan_cuentas_Codex",
+  "estado": "PASS",
+  "detalle": "sin referencias"
+ },
+ {
+  "id": "C3_plan_por_defecto_no_modifica",
+  "estado": "PASS",
+  "detalle": "sin -Apply solo muestra"
+ },
+ {
+  "id": "C4_contrasena_nunca_impresa_ni_en_claro",
+  "estado": "PASS",
+  "detalle": "DPAPI; sin Write-Host de la contrasena"
+ },
+ {
+  "id": "C5_idempotencia_y_etiqueta",
+  "estado": "PASS",
+  "detalle": "etiqueta del proyecto y regla existente se omite"
+ },
+ {
+  "id": "C6_reversion_presente",
+  "estado": "PASS",
+  "detalle": "usuario, reglas, ACEs y credencial"
+ },
+ {
+  "id": "C7_denegacion_de_archivos_cubre_E",
+  "estado": "PASS",
+  "detalle": "ACE de denegacion en E:\\"
+ },
+ {
+  "id": "D1_mision_real_python_ollama",
+  "estado": "PASS",
+  "detalle": "COMPLETED con 3 inferencias (<=4)"
+ },
+ {
+  "id": "D2_puerta_deniega_hoy",
+  "estado": "PASS",
+  "detalle": "DENEGADO mientras no haya aislamiento verificado"
+ }
+]

@@ -1,0 +1,58 @@
+{
+ "id": "HMA09C-REAL",
+ "created": 1798424563.8622437,
+ "max_inferences": 4,
+ "max_seconds": 600,
+ "used_inferences": 3,
+ "elapsed_s": 18.359041000017896,
+ "status": "COMPLETED",
+ "tasks": [
+  {
+   "id": "doc",
+   "deps": [],
+   "state": "COMPLETED",
+   "attempts": 1,
+   "est_inferences": 1,
+   "timeout_s": 120,
+   "result": {
+    "claim_pct": 41,
+    "quote": "el metodo mejoro el resultado un 41 %"
+   },
+   "error": null,
+   "history": []
+  },
+  {
+   "id": "quant",
+   "deps": [],
+   "state": "COMPLETED",
+   "attempts": 1,
+   "est_inferences": 1,
+   "timeout_s": 120,
+   "result": {
+    "computed_pct": 35,
+    "formula": "(valor_final - valor_base) / valor_base * 100"
+   },
+   "error": null,
+   "history": []
+  },
+  {
+   "id": "cons",
+   "deps": [
+    "doc",
+    "quant"
+   ],
+   "state": "COMPLETED",
+   "attempts": 1,
+   "est_inferences": 1,
+   "timeout_s": 120,
+   "result": {
+    "contradiction": true,
+    "claim_pct": 41,
+    "computed_pct": 35,
+    "explanation": "El porcentaje calculado (35%) difiere del reclamado (41%)."
+   },
+   "error": null,
+   "history": []
+  }
+ ]
+}

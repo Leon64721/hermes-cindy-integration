@@ -1,125 +1,168 @@
 {
- "actualizado": "2026-12-26T21:55:03",
- "privilegios": {
+ "schema_version": 2,
+ "updated_at": "2026-12-27T21:28:35-05:00",
+ "current_stage": "HMA-07R2 cerrado (correcciones F01-F07, T01, D01); HMA-08A preparado y SIN ejecutar",
+ "current_task": "Titular revisa sandbox_e/README_E.md y ejecuta E_SETUP_ADMIN.ps1 -Apply una vez (admin, misma cuenta que lanza Cindy); luego Cindy verifica con adapters/isolation_e.py y ejecuta HMA-08A (autorizado condicionado)",
+ "status": "E_PREPARADA__ESPERANDO_REVISION_Y_EJECUCION_ADMIN_DEL_TITULAR",
+ "completed_stages": [
+  "ETAPA_1",
+  "ETAPA_2"
+ ],
+ "active_processes": [],
+ "verified_configuration": {
   "admin": false,
-  "integridad": "Media",
+  "integridad": "Medium",
   "metodo_arranque_cindy": "Start-Process \"C:\\Program Files\\Cindy\\Cindy.exe\" desde PowerShell estandar",
-  "causa_raiz_elevacion": "NO demostrada"
- },
- "ollama": {
-  "version": "0.40.25",
-  "modelo_piloto": "qwen3.5:9b",
-  "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
-  "global_predeterminado": "SIN CAMBIOS",
-  "deferred": [
-   "gemma4:31b"
-  ],
-  "no_descargados": [
-   "gemma4:e4b",
-   "gemma4:e2b",
-   "qwen3.5:4b"
-  ]
- },
- "hermes": {
-  "version": "1.1.1 (canary 4f19896848cf)",
-  "home": "sandbox\\hermes_home_test",
-  "perfil_lite": "-t clarify (0 herramientas)",
-  "servidor_piloto": "Ollama temporal 127.0.0.1:11500 FA=1 KV=q8_0 ctx=65536 parallel=1"
- },
- "hitos": {
-  "B01": "PASS",
-  "B02v2": "PASS",
-  "B03": "PASS 22/22",
-  "B04": "PASS 9/9 (MOCK)",
-  "B05": "PASS: 19->0 herramientas, -90% bytes",
-  "B06": "PASS 4k/64k/FA+Q8",
-  "B07": "PILOT-001: 3 PASS de 4 ejecuciones (1 BAD_JSON del modelo); NO se declara fiabilidad general"
- },
- "pendientes": [
-  "PILOT-002 transcripcion sintetica",
-  "PILOT-003 texto metodologico sintetico",
-  "PILOT-004 revision de codigo sintetico",
-  "Cindy sola vs Cindy+Hermes",
-  "Procesar cola de 10 videos",
-  "Papers: 16 filas no terminales en REGISTRO_EDGES.csv",
-  "Decidir causa raiz de arranque elevado (no bloqueante)"
- ],
- "reglas": [
-  "sin inferencia externa",
-  "sin fallback",
-  "sin toolset file sobre originales",
-  "sin gemma4:31b",
-  "sin servicios/tareas programadas",
-  "no reiniciar Cindy con trabajos activos"
- ],
- "etapa2": {
-  "fecha": "2026-12-26",
-  "gateway": "INFO justificado (idle-exit 600s, loopback, sandbox)",
-  "variables_proveedor_a_hermes": 0,
-  "salida_estructurada": "Hermes reenvia response_format via custom_providers.extra_body (MOCK verificado); falta prueba real con Ollama",
-  "cola_videos": "COMPLETED 10/10 (fichas + PROCESADOS)",
-  "pilotos_002_004": "B y C puntuados; A no ciego (contaminado); informe PILOTS_002_004_RESULTADOS.md",
-  "papers_matriz": "plans/MATRIZ_PAPERS_NO_TERMINALES_20261226.csv",
-  "reasoning_effort_none": "mediana 81->67 s, max 435->117 s, calidad mixta; no se adopta por defecto",
-  "B08_salida_estructurada_real": "PASS compatibilidad (canario 12/12 con esquema, 0/12 sin); exactitud semantica Hermes<Ollama directo (hallazgo abierto); informe 07_SALIDA_ESTRUCTURADA_REAL.md",
-  "latencia": "Hermes reasoning none ~12-15 s vs ~10 s directo en tarea corta: sobrecarga fija ~2-5 s; hipotesis 45-50 s refutada para esta tarea (pendiente B10)",
-  "proximo": "B12 valor anadido, documentos largos, recomendacion final",
-  "B09_20_tareas": "PASS formato (40/40 JSON valido, 0 reintentos); exactitud B 88/100, D(Hermes) 93/100: diferencias = ruido; informe 08_FIABILIDAD_20_TAREAS.md",
-  "B10_latencia": "PASS: sobrecarga Hermes+adaptador 2.1 s caliente, 15.9 s fria (gateway); hipotesis 45-50 s REFUTADA, el coste es inferencia/razonamiento; informe 09_DESGLOSE_LATENCIA_HERMES.md",
-  "B11": "PASS: comparacion ciega independiente (subagentes G y A autorizados); A F1=1.0, C 0.85-0.97, B 0.53-0.79, D=A (Hermes aporta 0 TP adicionales); confusion razonamiento en C vs B; informe 10",
-  "documentos_largos": "PASS hasta 15k tokens (8/8; RAM libre min 6.48 GiB); 32k/64k NO PROBADOS; informe 13_DOCUMENTOS_LARGOS.md",
-  "B12_valor_anadido": "borrador 11_VALOR_ANADIDO_HERMES.md: sin valor intelectual demostrado, ruido",
-  "recomendacion": "12_RECOMENDACION_FINAL_ETAPA_2.md (provisional)",
-  "estado_etapa2": "CERRADA 2026-12-27 (ver multiagent_research/AUDITORIA_ETAPA_2.md): valor del REVISOR INDIVIDUAL HERMES-LITE no demostrado; NO se evaluo Hermes como plataforma multiagente"
- },
- "etapa3": {
-  "nombre": "HERMES MULTI-AGENT ORCHESTRATION",
-  "inicio": "2026-12-27",
-  "carpeta": "multiagent_research",
-  "estado": "IN_PROGRESS",
-  "hito_actual": "HMA-01..07,09..12 documentados; HMA-08 BLOCKED",
-  "autorizado": [
-   "documental oficial",
-   "inspeccion local",
-   "auditoria integracion",
-   "perfiles experimentales independientes",
-   "MOCK delegacion",
-   "1 piloto real limitado si aislamiento/permisos/presupuestos demostrados"
-  ],
-  "no_autorizado": [
-   "equipos de produccion",
-   "proyectos reales",
-   "instalaciones",
-   "inferencia externa",
-   "subagentes Sonnet adicionales",
-   "workers permanentes",
-   "pruebas de horas",
-   "32k/64k"
-  ],
-  "pendiente": [
-   "HMA-01..12"
-  ],
-  "informes": "multiagent_research/HMA_01..12",
-  "resultados": {
-   "HMA-07": "PASS_MECANICA delegacion real contra MOCK: 2 hijos reales, 0 herramientas en hijos, padre solo delegate_task, max 1 en vuelo",
-   "incidente": "HERMES_HOME nuevo (hma07) provoco instalacion de dependencias (411 MB en sandbox) y conexiones externas (GitHub, PyPI, hermes-assets); instalacion global intacta; etapa detenida"
+  "causa_raiz_elevacion": "NO demostrada (no bloqueante)",
+  "hermes": {
+   "version": "1.1.1 (canary 4f19896848cf)",
+   "home": "sandbox\\hermes_home_test",
+   "perfil_lite": "-t clarify (0 herramientas)",
+   "servidor_piloto": "Ollama temporal 127.0.0.1:11500 FA=1 KV=q8_0 ctx=65536 parallel=1"
   },
-  "bloqueos_decision_titular": [
-   "destino del entorno hma07 (reutilizar/borrar/usar hermes_home_test)",
-   "autorizar proxy contador para tope de peticiones",
-   "autorizar generador independiente para HMA-09",
-   "probar tool-calling real de qwen3.5:9b (1 delegate_task)"
-  ],
-  "procesos_temporales": "2 gateways Hermes con --idle-exit (hermes_home_test y hma07) lanzados por mis pruebas; saldran solos; MOCK 11558 detenido",
-  "configuraciones_restauradas": "hermes_home_test no modificado; hma07 es un home nuevo independiente",
-  "actualizado": "2026-12-27T14:40",
-  "incidente_hma07": "DOCUMENTADO (multiagent_research/INCIDENTE_HMA07.md); hallazgo: el mismo patron ocurrio en hermes_home_test el 26-dic",
-  "proxy_contador": "PASS 16/16 (test_proxy.py)",
-  "regresion_hermes_mock": "PASS base/schema/budget",
-  "preflight_v2": "WARN (NETWORK no garantizable)",
-  "caso_hma08": "generado con referencia oculta en pilot_hma08/_ref (no leer hasta congelar respuestas)",
-  "bloqueo": "HMA real (compat y piloto) NO lanzado: requiere decision del titular sobre la condicion de red (prevencion no garantizable); el modo automatico bloqueo el lanzamiento",
-  "siguiente": "hma_real.py compat -> hma_real.py pilot cuando el titular decida",
-  "hma07_411MB": "conservado, sin ejecutar; recomendacion en INCIDENTE_HMA07.md s.9"
+  "ollama": {
+   "version": "0.40.25",
+   "modelo_piloto": "qwen3.5:9b",
+   "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+   "global_predeterminado": "SIN CAMBIOS",
+   "deferred": [
+    "gemma4:31b"
+   ],
+   "no_descargados": [
+    "gemma4:e4b",
+    "gemma4:e2b",
+    "qwen3.5:4b"
+   ]
+  },
+  "modelo_aprobado": "governance/approved_model.json (digest completo)",
+  "hermes_home_aprobado": "sandbox/hermes_home_test",
+  "hermes_home_hma07": "evidencia conservada, NO ejecutar"
+ },
+ "blockers": [
+  {
+   "id": "HMA-08A/B",
+   "ops": [
+    "HMA-08A",
+    "HMA-08B"
+   ],
+   "causa": "ejecucion real NO autorizada: requiere frase expresa del titular y ventana V2 (red desconectada y atendida); hoy la puerta deniega por ruta por defecto activa (correcto)"
+  },
+  {
+   "id": "RUNTIME",
+   "ops": [],
+   "causa": "RUNTIME_NOT_TESTED: hma_real.py extremo a extremo, tool calling real de qwen3.5:9b, plugins no importados, comportamiento de Hermes sin red"
+  },
+  {
+   "id": "G01-08B",
+   "ops": [
+    "HMA-08B"
+   ],
+   "causa": "HMA-08B necesita un caso ciego NUEVO con referencia no publicada y congelada"
+  }
+ ],
+ "pending_decisions": [
+  {
+   "id": "D6",
+   "decision": "revisar y ejecutar E_SETUP_ADMIN.ps1 -Apply (intervencion unica) y aceptar la limitacion E-L1 (loopback efimero >=49152) y la denegacion de archivos en E:\\ (opcional -ProtectD)",
+   "ops": [
+    "HMA-08A"
+   ]
+  }
+ ],
+ "next_authorized_action": "Sin admin: verificar E tras \"E aplicada\"; lanzar como HermesSandbox; una unica ejecucion HMA-08A si la puerta da PASS. HMA-08B/HMA-09 NO autorizados.",
+ "last_verified_checkpoint": "reports/06_CHECKPOINT_REANUDACION.md",
+ "references": {
+  "incidente": "multiagent_research/INCIDENTE_HMA07.md",
+  "auditoria": "multiagent_research/HMA_07R_AUDITORIA_INTEGRAL.md",
+  "etapa2": "multiagent_research/AUDITORIA_ETAPA_2.md",
+  "historial": "reports/HISTORY.jsonl",
+  "manifiesto": "audit/REPOSITORY_MANIFEST.json"
+ },
+ "operations": {
+  "ETAPA_1": "COMPLETED",
+  "ETAPA_2": "COMPLETED",
+  "B01": "COMPLETED",
+  "B02v2": "COMPLETED",
+  "B03": "COMPLETED",
+  "B04": "COMPLETED",
+  "B05": "COMPLETED",
+  "B06": "COMPLETED",
+  "B07": "COMPLETED",
+  "B08": "COMPLETED",
+  "B09": "COMPLETED",
+  "B10": "COMPLETED",
+  "B11": "COMPLETED",
+  "B12": "COMPLETED",
+  "PILOT-001": "COMPLETED",
+  "PILOT-002": "COMPLETED",
+  "PILOT-003": "COMPLETED",
+  "PILOT-004": "COMPLETED",
+  "VIDEOS_10": "COMPLETED",
+  "HMA-01..12": "COMPLETED",
+  "HMA-07R": "IN_PROGRESS",
+  "HMA-08A": "AUTHORIZED_NOT_RUN",
+  "HMA-08B": "BLOCKED",
+  "HMA-09": "NOT_TESTED",
+  "HMA-13": "DEFERRED"
+ },
+ "projects": {
+  "hermes": {
+   "estado": "HMA-07R2 cerrado; HMA-08A preparado, no ejecutado",
+   "arranque_cindy": "Start-Process \"C:\\Program Files\\Cindy\\Cindy.exe\" desde PowerShell estandar (causa raiz de la elevacion NO demostrada)"
+  },
+  "videos": {
+   "completados": 10,
+   "pendientes_confirmados": 0,
+   "estrenos_programados_sin_publicar": 2,
+   "nota": "los 5 registros antiguos no se declaran perdidos"
+  },
+  "papers": {
+   "filas_no_terminales": 16,
+   "matriz": "plans/MATRIZ_PAPERS_NO_TERMINALES_20261226.csv",
+   "nota": "no equivale a 16 trabajos ejecutables"
+  }
+ },
+ "audit_state": {
+  "rama": "review/hma07r-preflight-safety",
+  "main": "2c15d558ee1bd6641e41d8878c83de2de071a575",
+  "pr": "#1 borrador",
+  "commit_codigo_hma07r2": "809d02e996381bd3be2f60aad6b48994815fea7e",
+  "requisitos": {
+   "total": 148,
+   "PASS": 114,
+   "PARTIAL": 30,
+   "BLOCKED": 2,
+   "DEFERRED": 2,
+   "FAIL": 0
+  },
+  "pruebas_locales": "146/146 PASS (97 previas + 49 nuevas)",
+  "hallazgos": {
+   "F01": "CERRADO",
+   "F02": "CERRADO",
+   "F03": "MITIGADO (rediseno DEFERRED)",
+   "F04": "CERRADO",
+   "F05": "CERRADO",
+   "F06": "CERRADO",
+   "F07": "CERRADO",
+   "T01": "CERRADO",
+   "D01": "CERRADO",
+   "G01": "DECIDIDO",
+   "G02": "DECIDIDO"
+  },
+  "independencia": "NO_INDEPENDIENTE: verificador del implementador; revision externa pendiente (Monica)",
+  "hma10": {
+   "controlador": "adapters/mission_controller.py",
+   "control_hma09": "multiagent_research/hma09_control.py",
+   "pruebas_mock": "15/15",
+   "updates_check_false": "aplicado y validado",
+   "regresion_afectadas": "33+18+16+11 OK",
+   "publicado": "NO (solo local)"
+  },
+  "hma10_E": {
+   "scripts": "sandbox_e/E_SETUP_ADMIN.ps1,E_ROLLBACK_ADMIN.ps1 (plan probado, nada creado)",
+   "verificador": "adapters/isolation_e.py (27 pruebas MOCK)",
+   "mision_real_python_ollama": "COMPLETED 3 inferencias 18.4 s RAM min 9.06 GiB",
+   "auditor": "audit/check_hma10.py 19/19"
+  }
  }
 }

@@ -4,10 +4,10 @@ Comprueba: sin instalaciones, Python/Hermes global intacto, config restaurada, h
 Variante 'schema': response_format via extra_body en TODOS los turnos (interaccion con tool calling). Uso: python hma_regresion_hermes.py [base|schema]"""
 import ctypes, hashlib, json, os, re, shutil, subprocess, sys, time
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-sys.path.insert(0, r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "adapters"))
 import cindy_hermes as ch, b04_run_mock as b4
-H = r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES"; VAR = sys.argv[1] if len(sys.argv) > 1 else "base"; MP, PP = 11558, 11591
-R = H + r"\multiagent_research"; OUT = f"{R}\\HMA_regresion_{VAR}.json"; GLOBAL = r"C:\Users\LEON6\AppData\Local\hermes"
+H = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")); VAR = sys.argv[1] if len(sys.argv) > 1 else "base"; MP, PP = 11558, 11591
+R = H + r"\multiagent_research"; OUT = f"{R}\\HMA_regresion_{VAR}.json"; GLOBAL = os.path.join(os.environ.get("LOCALAPPDATA", ""), "hermes")
 sys_ = None
 DELEG = "\ndelegation:\n  max_concurrent_children: 1\n  max_tasks_per_call: 2\n  max_spawn_depth: 1\n  child_timeout_seconds: 60\n  oneshot_max_children: 2\n  max_iterations: 4\n  inherit_mcp_toolsets: false\nsecurity:\n  allow_lazy_installs: false\nmodel_catalog:\n  enabled: false\n"
 def fp(root, skip_pyc=True, sub=None):

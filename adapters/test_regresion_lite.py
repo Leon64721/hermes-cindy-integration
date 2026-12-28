@@ -5,7 +5,7 @@ Incidente de configuracion corregido (2026-12-26): con allowed_tools=[] el adapt
 import json, os, subprocess, sys, time, unittest, uuid
 sys.path.insert(0, os.path.dirname(__file__))
 import cindy_hermes as ch
-HERM = r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES"; PORT = 11556
+HERM = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")); PORT = 11556
 PELIGROSAS = {"terminal", "execute_code", "write_file", "patch", "read_file", "search_files", "browser_exec", "delegate_task", "manage_connections", "memory", "image_generate", "process", "cronjob"}
 PROVEEDORES = ("OPENAI", "GEMINI", "ANTHROPIC", "OPENROUTER", "NOUS", "GOOGLE", "AZURE", "GROQ", "MISTRAL")
 

@@ -1,8 +1,8 @@
 """HMA-07: delegacion REAL de Hermes (delegate_task) contra el MOCK de delegacion. NO es inferencia real. Sin admin. Solo loopback."""
 import json, os, shutil, subprocess, sys, time, ctypes
-sys.path.insert(0, r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES\adapters")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "adapters"))
 import cindy_hermes as ch, b04_run_mock as b4
-HERM = r"E:\PROYECTOS\_AI_INFRASTRUCTURE\HERMES"; HOME = HERM + r"\sandbox\hermes_home_hma07"; PORT = 11558; URL = f"http://127.0.0.1:{PORT}/v1"
+HERM = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")); HOME = HERM + r"\sandbox\hermes_home_hma07"; PORT = 11558; URL = f"http://127.0.0.1:{PORT}/v1"
 LOG = HERM + r"\multiagent_research\hma07_mock_requests.jsonl"; OUT = HERM + r"\multiagent_research\HMA_07_resultado.json"
 TOOLSETS = sys.argv[1] if len(sys.argv) > 1 else "delegation"; TAG = sys.argv[2] if len(sys.argv) > 2 else "base"
 DELEG = "\ndelegation:\n  max_concurrent_children: 1\n  max_tasks_per_call: 2\n  max_spawn_depth: 1\n  child_timeout_seconds: 60\n  oneshot_max_children: 2\n  max_iterations: 4\n  inherit_mcp_toolsets: false\n"

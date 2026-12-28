@@ -1,0 +1,4 @@
+{
+ "_nota": "EJEMPLO inerte. El archivo real local/waivers.json lo crea SOLO el titular con `python audit/make_waiver.py <fase> <check>` en una consola interactiva (frase de confirmacion, nonce, sello de integridad, caducidad <= 24 h). El sello detecta ediciones pero no es una firma criptografica: un proceso local con escritura en local/ podria fabricar una exencion; por eso ningun agente debe crearla (queda como regla organizativa).",
+ "waivers": []
+}

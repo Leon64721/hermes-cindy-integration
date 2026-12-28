@@ -2,7 +2,13 @@
 Redactado 2026-12-27. Etiquetas: **[REG]** confirmado por registros · **[COD]** inferido por código · **[NO OBS]** no observable · **[NO DEM]** no demostrado.
 
 ## 1. Resumen
-Al lanzar Hermes con un `HERMES_HOME` nuevo (`sandbox\hermes_home_hma07`) para la prueba de delegación contra el MOCK, Hermes preparó por su cuenta un entorno Python propio de ese directorio, descargó dependencias y plugins por red y consultó catálogos externos. No era inferencia ni se enviaron datos nuestros (no hubo datos de proyectos en el proceso), pero sí **instalación y comunicaciones externas fuera de lo autorizado**. **Hallazgo adicional de esta revisión:** el mismo patrón ocurrió el 26-dic en `hermes_home_test` (el entorno "aprobado") y no se identificó entonces (ver §7).
+Al lanzar Hermes con un `HERMES_HOME` nuevo (`sandbox\hermes_home_hma07`) para la prueba de delegación contra el MOCK, Hermes preparó por su cuenta un entorno Python propio de ese directorio, descargó dependencias y plugins por red y consultó catálogos externos. No era inferencia. Afirmaciones **separadas por su grado de evidencia** (corregidas en HMA-07R; la versión anterior de este resumen afirmaba que "no se enviaron datos nuestros", cosa que no puede garantizarse):
+- **[REG/diseño]** No se había previsto ningún documento de producción como entrada: el proceso solo recibió una consulta sintética y un MOCK local.
+- **[REG]** No se observó inferencia externa (el único endpoint de inferencia fue el MOCK en loopback).
+- **[REG]** Sí hubo comunicaciones externas de mantenimiento (PyPI, GitHub, catálogo de plugins), observadas por muestreo de conexiones y caché DNS.
+- **[NO OBS]** El contenido del tráfico cifrado (TLS) no es observable con los medios disponibles.
+- **[NO DEM]** No se ha demostrado transferencia de información privada; **tampoco puede descartarse categóricamente** sin observabilidad del contenido. Lo que sí es verificable: en ese proceso no había datos de proyectos ni credenciales externas configuradas en el entorno.
+Fue, por tanto, **instalación y comunicaciones externas fuera de lo autorizado**. **Hallazgo adicional de esta revisión:** el mismo patrón ocurrió el 26-dic en `hermes_home_test` (el entorno "aprobado") y no se identificó entonces (ver §7).
 
 ## 2. Cronología [REG]
 | Hora local (27-dic) | Evento | Fuente |
@@ -21,7 +27,7 @@ Al lanzar Hermes con un `HERMES_HOME` nuevo (`sandbox\hermes_home_hma07`) para l
 - **Desencadenante:** el uso de un directorio `HERMES_HOME` nuevo. **No** fue una orden del modelo ni del MOCK.
 
 ## 4. Qué se creó y cambió
-- **[REG]** `sandbox\hermes_home_hma07\installs\fcb60678b13d544d` (16.425 archivos, **410.253.397 bytes ≈ 391 MiB**, entorno virtual propio en `environments\64b8f0a2…\venv`, `uv.lock` con **336 paquetes**, **115** distribuciones instaladas en el venv) y `cache\uv` (293 MB de ruedas descargadas) + `cache\plugin-catalog.json` (6,5 MB).
+- **[REG]** `sandbox\hermes_home_hma07\installs\fcb60678b13d544d` (16.425 archivos, **410.253.397 bytes ≈ 391 MiB**, entorno virtual propio en `environments\64b8f0a2…\venv`, `uv.lock` con **336 paquetes registrados en el lockfile** — NO equivale al número de paquetes instalados —, **115 distribuciones instaladas** reportadas en el venv) y `cache\uv` (293 MB de ruedas descargadas) + `cache\plugin-catalog.json` (6,5 MB).
 - **Versiones [REG]** (`uv.lock`): p. ej. aiohttp 3.14.5, anthropic 0.125.0 (SDK instalado como dependencia; no se usó ni se configuró), anyio 4.16.0, … Lista completa en `installs\…\workspace\uv.lock`. Fuentes del lock: registro PyPI (`https://pypi.org/simple`), y repositorios Git `giampaolo/psutil` y `NousResearch/misaki` fijados por commit.
 - **Procesos [REG]** (muestreador de red): `uv.exe` (×2), `git-remote-https.exe`, `python.exe` del intérprete administrado por Hermes (`…\hermes\tools\python-3.14.9…`), hasta 13 descendientes a la vez.
 - **Directorios modificados:** solo `hermes_home_hma07` (home nuevo, creado por la prueba) [REG]. **Instalación global** (`C:\Users\LEON6\AppData\Local\hermes`): 13 archivos de bytecode `__pycache__` con fecha de hoy (creados al importar módulos; no son fuentes) y ningún cambio en `tools\`, `hermes-agent` (sin pycache) ni `config.yaml` [REG, comprobado con huellas: recuento, bytes y fecha máxima].
@@ -50,8 +56,20 @@ Al lanzar Hermes con un `HERMES_HOME` nuevo (`sandbox\hermes_home_hma07`) para l
 - Que la combinación de mitigaciones impida **toda** conexión futura: **[NO DEM]** (ver `PREVENCION_INSTALACIONES_Y_RED.md`).
 - Que `models.dev` se contactara en ambos homes: **[COD]**, no [REG].
 
-## 9. Recomendación sobre los 411 MB de `hermes_home_hma07`
-Conservarlo **cerrado y sin uso** hasta terminar esta revisión, y eliminarlo después con autorización explícita: no aporta nada que no tenga `hermes_home_test`, y su contenido ya está inventariado en este documento (versiones en `uv.lock`, recibos y registros). Recomiendo **copiar primero a `reports\evidencia_HMA07\`** solo los recibos, `facts.json`, `uv.lock` y los registros (≈ 7 MB) y borrar después el resto. No lo he hecho: pendiente de su decisión.
+## 8b. Tamaños, sin mezclar (HMA-07R, medidos con Python tras la revisión del auditor)
+| Concepto | Valor | Etiqueta |
+|---|---|---|
+| Paquetes en `uv.lock` | 336 | [REG] lockfile (resolución, no instalación) |
+| Distribuciones instaladas en el venv | 115 | [REG] dist-info del venv |
+| `installs\fcb60678b13d544d` (entorno propiamente dicho) | 410.253.397 B ≈ 391 MiB, 16.425 archivos | [REG] |
+| `installs\` completo | 430.988.788 B ≈ 411 MiB (431 MB), 18.570 archivos | [REG]: la cifra "411 MB" de informes previos era en realidad **411 MiB de `installs`** |
+| `cache\uv` (ruedas descargadas) | 307.344.190 B ≈ 293 MiB (307 MB), 8.413 archivos | [REG], aparte |
+| `cache\` completo (uv + catálogo de plugins + models.dev) | 314.198.441 B ≈ 300 MiB | [REG] |
+| **Total de `hermes_home_hma07`** | **773.263.755 B ≈ 737 MiB (773 MB)**, 27.356 archivos | [REG] |
+Las cifras anteriores "391 MiB" y "411 MB" no se contradicen: son niveles distintos (entorno / `installs` / total del home).
+
+## 9. Recomendación sobre `hermes_home_hma07` (737 MiB en total; entorno 391 MiB)
+Conservarlo **cerrado y sin uso** hasta terminar esta revisión, y eliminarlo después con autorización explícita: no aporta nada que no tenga `hermes_home_test`, y su contenido ya está inventariado en este documento (versiones en `uv.lock`, recibos y registros). Recomiendo **copiar primero a `reports\evidencia_HMA07\`** solo los recibos, `facts.json`, `uv.lock` y los registros (≈ 7 MB) y borrar después el resto. **Hecho en HMA-07R**: copia mínima (10 archivos, 0.0 MB) en `reports\evidencia_HMA07\` (con `INDEX.json` y sha256), local y **no publicada** (ignorada por `.gitignore`). El borrado del resto sigue **pendiente de su decisión (D2)**; no se ha borrado nada.
 
 ## 10. Medidas de prevención adoptadas
 `HERMES_DISABLE_LAZY_INSTALLS=1` en `build_env()` del adaptador (todas las ejecuciones); `security.allow_lazy_installs: false`, `plugins.auto_update_check_hours: 0`, `plugins.auto_apply: false` y `model_catalog.enabled: false` durante los experimentos multiagente; HERMES_HOME único aprobado verificado por preflight (bloquea hma07 o cualquier home nuevo, probado); pruebas de regresión `test_incidente_hma07.py` y `hma_regresion_hermes.py`; preflight en 5 secciones. Detalle y límites en `PREVENCION_INSTALACIONES_Y_RED.md`.

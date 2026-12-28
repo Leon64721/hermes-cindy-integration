@@ -1,0 +1,15 @@
+{
+ "registrado": "2026-12-27",
+ "decision": "titular, mensaje HMA-07R2 §7",
+ "ruta": "pilots/b11/_ref/",
+ "clasificacion": [
+  "PUBLIC_HISTORICAL_BENCHMARK",
+  "NOT_VALID_FOR_FUTURE_BLIND_EVALUATION"
+ ],
+ "motivo": "las referencias y pruebas de la comparacion ciega B11 estan publicadas en main desde 2c15d55; la comparacion B11 ya esta cerrada",
+ "acciones": [
+  "se conservan como informacion historica util",
+  "no se repite B11",
+  "ninguna evaluacion futura puede presentarse como ciega con estos casos"
+ ]
+}

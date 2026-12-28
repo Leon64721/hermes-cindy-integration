@@ -1,0 +1,19 @@
+# EJEMPLO publico. El config real vive en sandbox/hermes_home_test/config.yaml (no versionado).
+# El lanzador compone la config efectiva de forma estructurada (adapters/config_compose.py); no copie este archivo sobre el real sin revisarlo.
+_config_version: 61
+plugins:
+  enabled: []                 # el lanzador desactiva google, hermes-mobile-app-connector, qqbot y weixin
+  disabled: [google, hermes-mobile-app-connector, qqbot, weixin]
+model:
+  provider: custom
+  base_url: http://127.0.0.1:<PUERTO_DEL_PROXY>/v1     # NUNCA el Ollama principal
+  default: qwen3.5:9b
+  context_length: 65536
+agent:
+  run_budget_seconds: 300
+  reasoning_effort: none
+delegation:
+  max_concurrent_children: 1
+  max_spawn_depth: 1
+security:
+  allow_lazy_installs: false

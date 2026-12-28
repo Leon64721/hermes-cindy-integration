@@ -1,0 +1,4291 @@
+{
+ "referencia": "--worktree",
+ "fecha": "2026-12-27T20:23:47-0500",
+ "archivos_escaneados": 1036,
+ "resumen": {
+  "MEDIUM/CORREO_ELECTRONICO": 2,
+  "LOW/IDENTIFICADOR_DE_SESION": 338,
+  "LOW/REFERENCIA_OCULTA_DE_EXPERIMENTO": 13,
+  "LOW/RUTA_PROYECTO_ABSOLUTA": 27,
+  "LOW/RUTA_USUARIO_WINDOWS": 34
+ },
+ "hallazgos": [
+  {
+   "categoria": "CORREO_ELECTRONICO",
+   "gravedad": "MEDIUM",
+   "archivo": "audit/SECURITY_SCAN.md",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    14
+   ],
+   "accion": "comprobar si es dato personal (ignorar noreply/ejemplos)"
+  },
+  {
+   "categoria": "CORREO_ELECTRONICO",
+   "gravedad": "MEDIUM",
+   "archivo": "multiagent_research/docs_oficiales/cli_commands.txt",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    209
+   ],
+   "accion": "comprobar si es dato personal (ignorar noreply/ejemplos)"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04bad_7597ce01/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    9
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04bad_7597ce01/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04bad_7597ce01/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04bad_c7e1f7db/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    9
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04bad_c7e1f7db/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04bad_c7e1f7db/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04can_7597ce01/stderr.log",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    1
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04can_c7e1f7db/stderr.log",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    1
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04err_7597ce01/stderr.log",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    1
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04err_c7e1f7db/stderr.log",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    1
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04ok_7597ce01/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04ok_7597ce01/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04ok_7597ce01/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04ok_c7e1f7db/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04ok_c7e1f7db/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04ok_c7e1f7db/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04tmo_7597ce01/stderr.log",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    1
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B04tmo_c7e1f7db/stderr.log",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    1
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C0_0_984a/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C0_0_984a/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C0_0_984a/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    162
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C1_0_e77c/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C1_0_e77c/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C1_0_e77c/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    155
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C2_0_8325/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C2_0_8325/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C2_0_8325/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    158
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C3_0_b69a/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    9
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C3_0_b69a/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C3_0_b69a/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    422
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C3_1_e48f/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    9
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C3_1_e48f/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C3_1_e48f/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    354
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C4_0_df49/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C4_0_df49/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C4_0_df49/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    184
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C5_0_0de7/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C5_0_0de7/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08C5_0_0de7/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    241
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D0_0_eb95/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    38
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D0_0_eb95/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D0_0_eb95/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    153
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D1_0_1805/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    38
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D1_0_1805/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D1_0_1805/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    193
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D2_0_1aa3/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    38
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D2_0_1aa3/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D2_0_1aa3/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    182
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D3_0_5094/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    38
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D3_0_5094/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D3_0_5094/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    168
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D4_0_fc88/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    38
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D4_0_fc88/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D4_0_fc88/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    170
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D5_0_7d86/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    38
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D5_0_7d86/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08D5_0_7d86/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    154
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08_db6ced1a/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08_db6ced1a/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B08_db6ced1a/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D0_0_1f9f/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D0_0_1f9f/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D0_0_1f9f/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    149
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D10_0_95d7/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D10_0_95d7/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D10_0_95d7/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    174
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D11_0_f602/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D11_0_f602/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D11_0_f602/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    163
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D12_0_fedb/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D12_0_fedb/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D12_0_fedb/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    245
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D13_0_2917/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D13_0_2917/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D13_0_2917/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    163
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D14_0_e83e/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D14_0_e83e/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D14_0_e83e/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    188
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D15_0_8a0f/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D15_0_8a0f/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D15_0_8a0f/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    196
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D16_0_3c1c/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D16_0_3c1c/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D16_0_3c1c/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    166
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D17_0_e77f/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D17_0_e77f/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D17_0_e77f/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    191
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D18_0_6fef/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D18_0_6fef/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D18_0_6fef/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    130
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D19_0_f6a6/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D19_0_f6a6/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D19_0_f6a6/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    155
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D1_0_4fb6/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D1_0_4fb6/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D1_0_4fb6/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    143
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D2_0_5bb3/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D2_0_5bb3/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D2_0_5bb3/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    193
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D3_0_86ef/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D3_0_86ef/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D3_0_86ef/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    170
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D4_0_09f2/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D4_0_09f2/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D4_0_09f2/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    179
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D5_0_3a27/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D5_0_3a27/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D5_0_3a27/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    142
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D6_0_ee5b/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D6_0_ee5b/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D6_0_ee5b/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    198
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D7_0_bc7f/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D7_0_bc7f/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D7_0_bc7f/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    202
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D8_0_9a2f/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D8_0_9a2f/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D8_0_9a2f/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    180
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D9_0_4966/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D9_0_4966/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B09D9_0_4966/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    167
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_0_9e105/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_0_9e105/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_0_9e105/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_1_f03c3/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_1_f03c3/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_1_f03c3/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_2_717b7/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_2_717b7/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_2_717b7/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_3_5c8b2/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_3_5c8b2/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_3_5c8b2/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_4_15012/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_4_15012/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_4_15012/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_5_6cdf6/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_5_6cdf6/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_5_6cdf6/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_6_7ab11/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_6_7ab11/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/B10_6_7ab11/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-01_ba2e9/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-01_ba2e9/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-01_ba2e9/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    350
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-02_48b1e/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    9
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-02_48b1e/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-02_48b1e/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    401
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-03_77077/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    48
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-03_77077/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-03_77077/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    495
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-04_9b873/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-04_9b873/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-04_9b873/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    395
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-05_3d7e5/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-05_3d7e5/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-05_3d7e5/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    626
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-06_4e492/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    52
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-06_4e492/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P2-06_4e492/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    450
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-01_fb280/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    62
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-01_fb280/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-01_fb280/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    910
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-02_42619/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    52
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-02_42619/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-02_42619/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    601
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-03_97059/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-03_97059/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-03_97059/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    383
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-04_79cba/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    72
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-04_79cba/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-04_79cba/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    706
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-05_b6c86/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    52
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-05_b6c86/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-05_b6c86/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    500
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-06_f61e9/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    52
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-06_f61e9/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/C0P3-06_f61e9/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    534
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-01_0_6a1fc/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    72
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-01_0_6a1fc/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-01_0_6a1fc/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    677
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-01_0_d183e/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-01_0_d183e/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-01_0_d183e/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    369
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-02_0_4c817/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    22
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-02_0_4c817/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-02_0_4c817/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    130
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-02_0_68c6b/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    62
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-02_0_68c6b/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-02_0_68c6b/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    505
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-03_0_4971f/stderr.log",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    1
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-03_0_9f5bc/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    52
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-03_0_9f5bc/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-03_0_9f5bc/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    448
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-04_0_1335a/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-04_0_1335a/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-04_0_1335a/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    360
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-04_0_53a1b/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    62
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-04_0_53a1b/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-04_0_53a1b/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    522
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-05_0_0b4ab/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    32
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-05_0_0b4ab/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-05_0_0b4ab/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    286
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-05_0_b351e/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    32
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-05_0_b351e/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-05_0_b351e/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    199
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-06_0_5a8d3/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    32
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-06_0_5a8d3/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-06_0_5a8d3/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    243
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP2-06_0_d453a/stderr.log",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    1
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-01_0_5def5/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    52
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-01_0_5def5/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-01_0_5def5/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    450
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-01_0_60c0b/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    62
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-01_0_60c0b/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-01_0_60c0b/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    683
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-02_0_4a559/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    52
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-02_0_4a559/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-02_0_4a559/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    458
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-02_0_756f8/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    11
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-02_0_756f8/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-02_0_756f8/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    8
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-03_0_03817/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    62
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-03_0_03817/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-03_0_03817/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    613
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-03_0_7830e/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    11
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-03_0_7830e/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-03_0_7830e/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    8
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-04_0_a396c/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-04_0_a396c/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-04_0_a396c/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    351
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-04_0_e93d0/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    52
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-04_0_e93d0/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-04_0_e93d0/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    429
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-05_0_4a7e3/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    52
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-05_0_4a7e3/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-05_0_4a7e3/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    452
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-05_0_ed39e/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-05_0_ed39e/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-05_0_ed39e/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    396
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-06_0_2bb05/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-06_0_2bb05/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-06_0_2bb05/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    382
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-06_0_e9780/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    72
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-06_0_e9780/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP3-06_0_e9780/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    670
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-01_0_1bf71/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-01_0_1bf71/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-01_0_1bf71/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    385
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-01_0_4b15c/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    32
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-01_0_4b15c/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-01_0_4b15c/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    258
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-02_0_0f9d5/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-02_0_0f9d5/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-02_0_0f9d5/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    354
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-02_0_83af7/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-02_0_83af7/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-02_0_83af7/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    345
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-03_0_95dfa/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-03_0_95dfa/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-03_0_95dfa/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    439
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-03_0_9dd66/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-03_0_9dd66/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-03_0_9dd66/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    294
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-04_0_433ba/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-04_0_433ba/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-04_0_433ba/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    313
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-04_0_cfc36/stderr.log",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    1
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-05_0_35709/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-05_0_35709/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-05_0_35709/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    332
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-05_0_d1887/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    52
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-05_0_d1887/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-05_0_d1887/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    396
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-06_0_0aa46/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    52
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-06_0_0aa46/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-06_0_0aa46/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    423
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-06_0_eb35c/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-06_0_eb35c/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/CP4-06_0_eb35c/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    286
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/PILOT001_214912_03f8ec/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/PILOT001_214912_03f8ec/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/PILOT001_214912_03f8ec/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    151
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/PILOT001_215048_d50f60/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    9
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/PILOT001_215048_d50f60/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/PILOT001_215048_d50f60/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    162
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/PILOT001_215202_f8e00e/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/PILOT001_215202_f8e00e/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/PILOT001_215202_f8e00e/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    136
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/PILOT001_215326_4c0947/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    37
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/PILOT001_215326_4c0947/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/PILOT001_215326_4c0947/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    131
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_0171cc8d/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_0171cc8d/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_0171cc8d/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_12bd493b/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_12bd493b/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_12bd493b/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_13079987/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_13079987/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_13079987/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_1e431ef7/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_1e431ef7/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_1e431ef7/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_2ac24c88/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_2ac24c88/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_2ac24c88/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_45215677/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_45215677/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_45215677/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_5b9fa3ad/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_5b9fa3ad/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_5b9fa3ad/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_a1c1b6a2/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_a1c1b6a2/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_a1c1b6a2/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_a508bffb/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_a508bffb/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_a508bffb/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_b101ab1a/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_b101ab1a/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_b101ab1a/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_b1a1076c/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_b1a1076c/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_b1a1076c/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_caf9eaa2/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_caf9eaa2/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_caf9eaa2/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_d7c3045b/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_d7c3045b/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_d7c3045b/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/b05_DEFAULT.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    8
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/b05_T_clarify.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    11
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/b05_T_clarify_ignorecfg.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/b05_T_clarify_safe.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "multiagent_research/HMA_regresion_base.json",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    56,
+    58
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "multiagent_research/HMA_regresion_budget.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    62
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "multiagent_research/HMA_regresion_schema.json",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    60,
+    62
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "multiagent_research/reg_base_stdout.txt",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    5
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "REFERENCIA_OCULTA_DE_EXPERIMENTO",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/fa_A_referencia.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [],
+   "accion": "correcta solo si el experimento ya esta congelado (HMA-08 pendiente: NO debe publicarse)"
+  },
+  {
+   "categoria": "REFERENCIA_OCULTA_DE_EXPERIMENTO",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/fa_A_referencia_client.log",
+   "ocurrencias": 1,
+   "lineas_aprox": [],
+   "accion": "correcta solo si el experimento ya esta congelado (HMA-08 pendiente: NO debe publicarse)"
+  },
+  {
+   "categoria": "REFERENCIA_OCULTA_DE_EXPERIMENTO",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/fa_A_referencia_server.log",
+   "ocurrencias": 1,
+   "lineas_aprox": [],
+   "accion": "correcta solo si el experimento ya esta congelado (HMA-08 pendiente: NO debe publicarse)"
+  },
+  {
+   "categoria": "REFERENCIA_OCULTA_DE_EXPERIMENTO",
+   "gravedad": "LOW",
+   "archivo": "pilots/_ref_oculta/referencia.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [],
+   "accion": "correcta solo si el experimento ya esta congelado (HMA-08 pendiente: NO debe publicarse)"
+  },
+  {
+   "categoria": "REFERENCIA_OCULTA_DE_EXPERIMENTO",
+   "gravedad": "LOW",
+   "archivo": "pilots/b11/_ref/LEEME_G.txt",
+   "ocurrencias": 1,
+   "lineas_aprox": [],
+   "accion": "correcta solo si el experimento ya esta congelado (HMA-08 pendiente: NO debe publicarse)"
+  },
+  {
+   "categoria": "REFERENCIA_OCULTA_DE_EXPERIMENTO",
+   "gravedad": "LOW",
+   "archivo": "pilots/b11/_ref/_h.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [],
+   "accion": "correcta solo si el experimento ya esta congelado (HMA-08 pendiente: NO debe publicarse)"
+  },
+  {
+   "categoria": "REFERENCIA_OCULTA_DE_EXPERIMENTO",
+   "gravedad": "LOW",
+   "archivo": "pilots/b11/_ref/referencia_G.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [],
+   "accion": "correcta solo si el experimento ya esta congelado (HMA-08 pendiente: NO debe publicarse)"
+  },
+  {
+   "categoria": "REFERENCIA_OCULTA_DE_EXPERIMENTO",
+   "gravedad": "LOW",
+   "archivo": "pilots/b11/_ref/tests_P4-01.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [],
+   "accion": "correcta solo si el experimento ya esta congelado (HMA-08 pendiente: NO debe publicarse)"
+  },
+  {
+   "categoria": "REFERENCIA_OCULTA_DE_EXPERIMENTO",
+   "gravedad": "LOW",
+   "archivo": "pilots/b11/_ref/tests_P4-02.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [],
+   "accion": "correcta solo si el experimento ya esta congelado (HMA-08 pendiente: NO debe publicarse)"
+  },
+  {
+   "categoria": "REFERENCIA_OCULTA_DE_EXPERIMENTO",
+   "gravedad": "LOW",
+   "archivo": "pilots/b11/_ref/tests_P4-03.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [],
+   "accion": "correcta solo si el experimento ya esta congelado (HMA-08 pendiente: NO debe publicarse)"
+  },
+  {
+   "categoria": "REFERENCIA_OCULTA_DE_EXPERIMENTO",
+   "gravedad": "LOW",
+   "archivo": "pilots/b11/_ref/tests_P4-04.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [],
+   "accion": "correcta solo si el experimento ya esta congelado (HMA-08 pendiente: NO debe publicarse)"
+  },
+  {
+   "categoria": "REFERENCIA_OCULTA_DE_EXPERIMENTO",
+   "gravedad": "LOW",
+   "archivo": "pilots/b11/_ref/tests_P4-05.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [],
+   "accion": "correcta solo si el experimento ya esta congelado (HMA-08 pendiente: NO debe publicarse)"
+  },
+  {
+   "categoria": "REFERENCIA_OCULTA_DE_EXPERIMENTO",
+   "gravedad": "LOW",
+   "archivo": "pilots/b11/_ref/tests_P4-06.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [],
+   "accion": "correcta solo si el experimento ya esta congelado (HMA-08 pendiente: NO debe publicarse)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "adapters/hermes_clean.ps1",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    5,
+    6,
+    8
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "audit/AUDITOR_HMA07R.md",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    116,
+    120
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "audit/AUDITOR_HMA07R_RECHECK.md",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    16
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "audit/REPOSITORY_AUDIT.md",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    109
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "audit/watch_port_20128.ps1",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    5
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/b06_bench.py",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    6,
+    9
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/mem_release_probe.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    5
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/run_fa_compare.ps1",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    5
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "governance/ROLLBACK_Y_CAMBIOS.md",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    8,
+    14
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "multiagent_research/reg_base_stdout.txt",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "pilots/b08_real.py",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    7,
+    9
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "pilots/b09_20tareas.py",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    5,
+    7
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "pilots/b10_latencia.py",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    7,
+    9
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "pilots/b12_largo.py",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    4,
+    6
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "pilots/gen_cases.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    7
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "pilots/run_effort.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "pilots/run_pilots.py",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    6,
+    8
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "pilots/run_pilots_b11.py",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    6,
+    8
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "pilots/score.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    5
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "pilots/score_b11.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "reports/B03_tests_20261226.log",
+   "ocurrencias": 21,
+   "lineas_aprox": [
+    1,
+    4,
+    8
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "reports/PREFLIGHT_ultimo.json",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    23,
+    68
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "reports/PREFLIGHT_v2_ultimo.json",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    65,
+    141
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "reports/chat_export_20261226.md",
+   "ocurrencias": 7,
+   "lineas_aprox": [
+    19,
+    54,
+    409
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "scripts/B01_pull_qwen35_9b.ps1",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    3,
+    10
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "scripts/B02_privilegios_entorno.ps1",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    2,
+    5
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_PROYECTO_ABSOLUTA",
+   "gravedad": "LOW",
+   "archivo": "scripts/B02_v2_privilegios_entorno.ps1",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    2,
+    6
+   ],
+   "accion": "sustituir por rutas relativas en codigo (portabilidad)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/b06_A_ref_4k.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    110
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/b06_A_ref_4k_server.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    13,
+    20,
+    21
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/b06_A_ref_64k.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    110
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/b06_A_ref_64k_server.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    13,
+    20,
+    21
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/b06_B_fa_64k.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    110
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/b06_B_fa_64k_server.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    13,
+    20,
+    21
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/b06_C_fa_q8_64k.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    110
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/b06_C_fa_q8_64k_server.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    13,
+    20,
+    21
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/b06_bench.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    60
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/fa_A_referencia_server.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    12,
+    19,
+    20
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/fa_B_flash_server.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    12,
+    19,
+    20
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "benchmarks/fa_C_flash_q8_server.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    12,
+    19,
+    20
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "multiagent_research/HMA_01_CAPACIDADES_OFICIALES.md",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    2
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "multiagent_research/HMA_07_resultado.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    117
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "multiagent_research/INCIDENTE_HMA07.md",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    25,
+    33
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "pilots/b08_real.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    55
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "pilots/b09_20tareas.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    94
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "pilots/b11/raw/ollama_server.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    14,
+    21,
+    22
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "pilots/b12_largo.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    42
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "pilots/raw/ollama_server.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    13,
+    20,
+    21
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "pilots/raw/ollama_server_effort.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    15,
+    22,
+    23
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "pilots/raw12/ollama_server.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    13,
+    20,
+    21
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "pilots/raw12_v1_descartado_esquema_string/ollama_server.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    13,
+    20,
+    21
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "pilots/raw8/ollama_server.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    13,
+    20,
+    21
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "pilots/raw9/ollama_server.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    15,
+    22,
+    23
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "pilots/run_effort.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    13
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "pilots/run_pilots.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    56
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "pilots/run_pilots_b11.py",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    56
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "reports/00_INVENTARIO_SISTEMA.md",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    24,
+    29
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "reports/B07_ollama_server.log",
+   "ocurrencias": 3,
+   "lineas_aprox": [
+    15,
+    22,
+    23
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "reports/PREFLIGHT_ultimo.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    13
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "reports/PREFLIGHT_v2_ultimo.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    33
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "reports/chat_export_20261226.md",
+   "ocurrencias": 5,
+   "lineas_aprox": [
+    40,
+    42,
+    52
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  },
+  {
+   "categoria": "RUTA_USUARIO_WINDOWS",
+   "gravedad": "LOW",
+   "archivo": "scripts/B01_pull_qwen35_9b.ps1",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    9
+   ],
+   "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
+  }
+ ]
+}
