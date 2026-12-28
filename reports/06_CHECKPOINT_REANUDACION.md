@@ -75,3 +75,11 @@ Incidente HMA-07 documentado; proxy 16/16; regresion Hermes+proxy+MOCK PASS; pre
 - F01/F02/F04/F05/F06/F07/T01/D01 cerrados; F03 mitigado para HMA-08A/B (sin exenciones, red observada); G01/G02 decididos. Pruebas locales 146/146; matriz 148 requisitos (114 PASS, 30 PARTIAL, 2 BLOCKED, 2 DEFERRED, 0 FAIL), verificador NO independiente.
 - Estado: `READY_FOR_USER_AUTHORIZATION_HMA08A`. **No ejecutado**: hma_real.py, HMA-08A/B, HMA-09. Procedimiento: `multiagent_research/HMA_V2_PROCEDIMIENTO.md`; preparación: `HMA_08A_PREPARACION.md`.
 - Arranque de Cindy que funcionó: `Start-Process "C:\Program Files\Cindy\Cindy.exe"` desde PowerShell estándar (causa raíz de la elevación no demostrada).
+
+## 2026-12-27 (noche) — HMA-10 autonomía
+- Ventana V2 manual SUSPENDIDA por el titular; HMA-08A autorizado pero BLOQUEADO por aislamiento (puerta DENEGADO). Propuesta: `multiagent_research/HMA_AUTONOMIA_PROPUESTA.md` (E recomendada; R alternativa). Nada de red/cortafuegos/admin tocado.
+- Hecho local: `updates.check=false`; `adapters/mission_controller.py`; `multiagent_research/hma09_control.py` + 15 pruebas MOCK. Sin publicar.
+
+## 2026-12-27 (noche) — Opcion E preparada
+- Titular eligio E. Scripts candidatos en `sandbox_e/` (plan probado; nada aplicado). Verificador `adapters/isolation_e.py`, lanzador `adapters/sandbox_launch.py` (NO probados en ejecucion: el usuario no existe). Mision real Python+Ollama COMPLETED (3 inferencias, 18,4 s).
+- Siguiente: el titular ejecuta E_SETUP_ADMIN.ps1 -Apply y dice 'E aplicada'. HMA-08A sigue sin ejecutar; puerta DENEGADO.

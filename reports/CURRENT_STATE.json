@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-27T20:29:15-05:00",
+ "updated_at": "2026-12-27T21:28:35-05:00",
  "current_stage": "HMA-07R2 cerrado (correcciones F01-F07, T01, D01); HMA-08A preparado y SIN ejecutar",
- "current_task": "Esperar autorizacion del titular para HMA-08A en ventana V2 y revision externa de Monica del commit 809d02e",
- "status": "READY_FOR_USER_AUTHORIZATION_HMA08A",
+ "current_task": "Titular revisa sandbox_e/README_E.md y ejecuta E_SETUP_ADMIN.ps1 -Apply una vez (admin, misma cuenta que lanza Cindy); luego Cindy verifica con adapters/isolation_e.py y ejecuta HMA-08A (autorizado condicionado)",
+ "status": "E_PREPARADA__ESPERANDO_REVISION_Y_EJECUCION_ADMIN_DEL_TITULAR",
  "completed_stages": [
   "ETAPA_1",
   "ETAPA_2"
@@ -62,29 +62,14 @@
  ],
  "pending_decisions": [
   {
-   "id": "D1",
-   "decision": "autorizar HMA-08A (4 inferencias, 420 s, sintetico) y fecha de la ventana V2 (~15 min sin Internet)",
+   "id": "D6",
+   "decision": "revisar y ejecutar E_SETUP_ADMIN.ps1 -Apply (intervencion unica) y aceptar la limitacion E-L1 (loopback efimero >=49152) y la denegacion de archivos en E:\\ (opcional -ProtectD)",
    "ops": [
     "HMA-08A"
    ]
-  },
-  {
-   "id": "D2",
-   "decision": "revision externa (Monica) del commit de codigo 809d02e y del documental posterior",
-   "ops": []
-  },
-  {
-   "id": "D3",
-   "decision": "conservar o eliminar sandbox/hermes_home_hma07 (737 MiB) tras la auditoria",
-   "ops": []
-  },
-  {
-   "id": "D4",
-   "decision": "redisenar (o no) el mecanismo general de exenciones (F03, DEFERRED)",
-   "ops": []
   }
  ],
- "next_authorized_action": "Solo trabajo local sin modelo. NO ejecutar hma_real.py, HMA-08A/B/09, generar exenciones ni cambiar la red.",
+ "next_authorized_action": "Sin admin: verificar E tras \"E aplicada\"; lanzar como HermesSandbox; una unica ejecucion HMA-08A si la puerta da PASS. HMA-08B/HMA-09 NO autorizados.",
  "last_verified_checkpoint": "reports/06_CHECKPOINT_REANUDACION.md",
  "references": {
   "incidente": "multiagent_research/INCIDENTE_HMA07.md",
@@ -115,7 +100,7 @@
   "VIDEOS_10": "COMPLETED",
   "HMA-01..12": "COMPLETED",
   "HMA-07R": "IN_PROGRESS",
-  "HMA-08A": "BLOCKED",
+  "HMA-08A": "AUTHORIZED_NOT_RUN",
   "HMA-08B": "BLOCKED",
   "HMA-09": "NOT_TESTED",
   "HMA-13": "DEFERRED"
@@ -164,6 +149,20 @@
    "G01": "DECIDIDO",
    "G02": "DECIDIDO"
   },
-  "independencia": "NO_INDEPENDIENTE: verificador del implementador; revision externa pendiente (Monica)"
+  "independencia": "NO_INDEPENDIENTE: verificador del implementador; revision externa pendiente (Monica)",
+  "hma10": {
+   "controlador": "adapters/mission_controller.py",
+   "control_hma09": "multiagent_research/hma09_control.py",
+   "pruebas_mock": "15/15",
+   "updates_check_false": "aplicado y validado",
+   "regresion_afectadas": "33+18+16+11 OK",
+   "publicado": "NO (solo local)"
+  },
+  "hma10_E": {
+   "scripts": "sandbox_e/E_SETUP_ADMIN.ps1,E_ROLLBACK_ADMIN.ps1 (plan probado, nada creado)",
+   "verificador": "adapters/isolation_e.py (27 pruebas MOCK)",
+   "mision_real_python_ollama": "COMPLETED 3 inferencias 18.4 s RAM min 9.06 GiB",
+   "auditor": "audit/check_hma10.py 19/19"
+  }
  }
 }

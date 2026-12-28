@@ -59,8 +59,8 @@ def overlay_for(phase, proxy_port, model="qwen3.5:9b", context_length=65536):
             "agent": {"run_budget_seconds": t["run_budget_seconds"], "reasoning_effort": "none"},
             "delegation": {"max_concurrent_children": 1, "max_tasks_per_call": 2, "max_spawn_depth": 1, "child_timeout_seconds": t["child_timeout_seconds"], "oneshot_max_children": 2,
                            "max_iterations": t["child_max_iterations"], "inherit_mcp_toolsets": False},
-            "security": {"allow_lazy_installs": False}, "model_catalog": {"enabled": False}}
-ALLOWED_TOP = frozenset({"_config_version", "plugins", "_default_plugins_installed", "model", "agent", "delegation", "security", "model_catalog"})
+            "security": {"allow_lazy_installs": False}, "model_catalog": {"enabled": False}, "updates": {"check": False}}
+ALLOWED_TOP = frozenset({"_config_version", "plugins", "_default_plugins_installed", "model", "agent", "delegation", "security", "model_catalog", "updates"})
 def _walk_keys(o, path=""):
     if isinstance(o, dict):
         for k, v in o.items(): yield f"{path}.{k}" if path else str(k); yield from _walk_keys(v, f"{path}.{k}" if path else str(k))
@@ -81,6 +81,7 @@ def validate_effective(cfg, proxy_port, phase=None, model="qwen3.5:9b"):
     if g("model", "default") != model: e.append(f"modelo efectivo distinto de {model}")
     if "11434" in repr(cfg): e.append("referencia al Ollama principal (11434)")
     if g("security", "allow_lazy_installs") is not False: e.append("allow_lazy_installs no es false")
+    if g("updates", "check") is not False: e.append("updates.check (comprobacion pasiva de actualizaciones, red/git) no es false")
     if g("model_catalog", "enabled") is not False: e.append("model_catalog.enabled no es false (actualizacion de catalogos)")
     d = cfg.get("delegation", {})
     if d.get("max_concurrent_children") != 1 or d.get("max_spawn_depth") != 1: e.append("delegacion no limitada a 1/1")

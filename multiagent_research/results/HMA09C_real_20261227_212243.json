@@ -1,0 +1,128 @@
+{
+ "id": "HMA09C-REAL",
+ "fecha": "20261227_212243",
+ "alcance": "control funcional preliminar Python+Ollama; NO HMA-09 definitivo; NO Hermes",
+ "modelo": "qwen3.5:9b",
+ "caso": "sintetico de desarrollo (no HMA-08B)",
+ "estado": "COMPLETED",
+ "duracion_s": 18.4,
+ "inferencias": 3,
+ "tareas": [
+  {
+   "id": "doc",
+   "state": "COMPLETED",
+   "attempts": 1,
+   "error": null,
+   "history": []
+  },
+  {
+   "id": "quant",
+   "state": "COMPLETED",
+   "attempts": 1,
+   "error": null,
+   "history": []
+  },
+  {
+   "id": "cons",
+   "state": "COMPLETED",
+   "attempts": 1,
+   "error": null,
+   "history": []
+  }
+ ],
+ "llamadas": [
+  {
+   "tarea": "doc",
+   "s": 15.864,
+   "tokens": {
+    "prompt_tokens": 112,
+    "completion_tokens": 31,
+    "s": 15.86
+   }
+  },
+  {
+   "tarea": "quant",
+   "s": 0.999,
+   "tokens": {
+    "prompt_tokens": 122,
+    "completion_tokens": 28,
+    "s": 1.0
+   }
+  },
+  {
+   "tarea": "consolidacion",
+   "s": 1.49,
+   "tokens": {
+    "prompt_tokens": 122,
+    "completion_tokens": 47,
+    "s": 1.49
+   }
+  }
+ ],
+ "tokens_y_tiempos": [
+  {
+   "prompt_tokens": 112,
+   "completion_tokens": 31,
+   "s": 15.86
+  },
+  {
+   "prompt_tokens": 122,
+   "completion_tokens": 28,
+   "s": 1.0
+  },
+  {
+   "prompt_tokens": 122,
+   "completion_tokens": 47,
+   "s": 1.49
+  }
+ ],
+ "ram": {
+  "ram_inicial_gib": 15.0,
+  "minimo_observado_gib": 9.06,
+  "t_minimo_s": 17.418,
+  "t_cancelacion_s": null,
+  "t_liberacion_s": null,
+  "ram_final_gib": 10.36,
+  "memoria_recuperada_gib": 1.3,
+  "comprometida_max_gib": 35.22,
+  "limite_compromiso_gib": 55.93,
+  "muestras": 62,
+  "intervalo_s": 0.3,
+  "paginacion": "NO MUESTREADA por el guardian (sin contador barato en biblioteca estandar)",
+  "eventos": [
+   {
+    "t": 0.0,
+    "evento": "inicio",
+    "ram_disponible_gib": 15.0,
+    "comprometida_gib": 28.11,
+    "limite_gib": 55.93
+   }
+  ]
+ },
+ "modelo_residente_antes": [],
+ "modelo_residente_tras_descarga": [],
+ "tamano_ps_durante": [
+  [
+   "qwen3.5:9b",
+   5626753187,
+   5626753187
+  ]
+ ],
+ "resultados_validados": {
+  "doc": {
+   "claim_pct": 41,
+   "quote": "el metodo mejoro el resultado un 41 %"
+  },
+  "quant": {
+   "computed_pct": 35,
+   "formula": "(valor_final - valor_base) / valor_base * 100"
+  },
+  "cons": {
+   "contradiction": true,
+   "claim_pct": 41,
+   "computed_pct": 35,
+   "explanation": "El porcentaje calculado (35%) difiere del reclamado (41%)."
+  }
+ },
+ "verdad_independiente_pct": 35.0
+}

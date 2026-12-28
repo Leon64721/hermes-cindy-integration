@@ -58,7 +58,14 @@ if "--effective-config" in sys.argv:
     except Exception as _x: add("DELEGATION", "config_efectiva_plugins_y_delegacion", "BLOCKED", "config efectiva ilegible o con claves duplicadas: " + repr(_x)[:80])
 # NETWORK
 import netcheck as _nc, launch_authorization as _la
-_nr = _nc.observe(); add("NETWORK", "aislamiento_de_red_del_SO", _nr["estado"], _nr["detalle"] + " | OBSERVACION de un instante (no prevencion); se repite en la etapa B. Sin exenciones en el perfil experimental.")
+if os.environ.get("HMA_ISOLATION") == "E":   # modalidad E: PASS solo con evidencia estatica + sondas como HermesSandbox + controles positivos (isolation_e); sin ella BLOCKED
+    import isolation_e as _ie, sandbox_launch as _sl
+    try: _st, _items, _ex = _ie.run_all(lambda cmd, out: _sl.run_and_wait(cmd, timeout=30))
+    except Exception as _e: _st, _items, _ex = "BLOCKED", [("E_ejecucion", "BLOCKED", f"{type(_e).__name__}: {_e}")], {}
+    _bad = [f"{i[0]}: {i[2]}" for i in _items if i[1] != "PASS"]
+    add("NETWORK", "aislamiento_de_red_del_SO", _st, ("modalidad E verificada (" + str(len(_items)) + " comprobaciones) | limitaciones documentadas: " + "; ".join(x[:5] for x in _ie.LIMITACIONES)) if _st == "PASS" else ("modalidad E NO verificada: " + " | ".join(_bad[:4])))
+else:
+    _nr = _nc.observe(); add("NETWORK", "aislamiento_de_red_del_SO", _nr["estado"], _nr["detalle"] + " | OBSERVACION de un instante (no prevencion); se repite en la etapa B. Sin exenciones en el perfil experimental.")
 _ep = _arg_early("--endpoint", ""); _okep = (not _ep) or _ep == f"http://127.0.0.1:{_arg_early('--proxy-port', '0')}/v1"
 add("NETWORK", "endpoint_de_inferencia", "PASS" if _okep else "BLOCKED", ("127.0.0.1 (loopback) = el proxy autorizado; el proxy NO es aislamiento de red" if _okep else "endpoint distinto del proxy autorizado"))
 # RESOURCES

@@ -33,3 +33,4 @@ audit/*.PID
 # Evidencia administrativa privada (p. ej. copia minima del incidente): revisar y publicar solo a mano
 evidencia_privada/
 reports/evidencia_HMA07/
+sandbox_e/canary/
