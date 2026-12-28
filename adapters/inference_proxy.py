@@ -10,28 +10,36 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--listen-port", type=int, required=True); ap.add_argument("--upstream-port", type=int, required=True); ap.add_argument("--model", required=True)
 ap.add_argument("--exp", required=True); ap.add_argument("--log", required=True); ap.add_argument("--state", required=True)
 ap.add_argument("--max-inference", type=int, default=8); ap.add_argument("--max-probes", type=int, default=6); ap.add_argument("--max-meta", type=int, default=30)
-ap.add_argument("--allowed-tools", default=None, help="coma-separada; si se indica, una inferencia cuyo cuerpo anuncie otra herramienta se RECHAZA y cancela el experimento"); ap.add_argument("--digest", default=""); ap.add_argument("--upstream-pid", type=int, default=0); ap.add_argument("--max-violations", type=int, default=5); ap.add_argument("--deadline-s", type=float, default=1200.0); ap.add_argument("--cancel-file", default="")
+ap.add_argument("--allowed-tools", default=None, help="coma-separada; si se indica, una inferencia cuyo cuerpo anuncie otra herramienta se RECHAZA y cancela el experimento"); ap.add_argument("--digest", default=""); ap.add_argument("--strict", action="store_true", help="HMA-08: exige --digest, --upstream-pid y --allowed-tools; si falta alguno el proxy NO arranca"); ap.add_argument("--close-file", default=None, help="si existe: cierre ordenado NORMAL (rechaza peticiones nuevas, espera a las activas, estado=cerrado, termina)"); ap.add_argument("--upstream-pid", type=int, default=0); ap.add_argument("--max-violations", type=int, default=5); ap.add_argument("--deadline-s", type=float, default=1200.0); ap.add_argument("--cancel-file", default="")
 A = ap.parse_args()
 HOST = "127.0.0.1"; UP = (HOST, A.upstream_port); T0 = time.monotonic(); LOCK = threading.Lock(); SEM = threading.Semaphore(1)
 S = {"exp": A.exp, "inference_consumidas": 0, "inference_max": A.max_inference, "probes": 0, "meta": 0, "violaciones": 0, "rechazadas_presupuesto": 0, "rechazadas_plazo_o_cancelacion": 0,
-     "en_espera_max": 0, "ejecutando_max": 0, "_espera": 0, "_ejec": 0, "cancelado": False, "causa_cancelacion": "", "estado": "activo", "req": 0, "inicio": time.strftime("%Y-%m-%dT%H:%M:%S")}
+     "en_espera_max": 0, "ejecutando_max": 0, "_espera": 0, "_ejec": 0, "cancelado": False, "causa_cancelacion": "", "estado": "activo", "req": 0, "inicio": time.strftime("%Y-%m-%dT%H:%M:%S"), "controles": {"strict": bool(A.strict), "digest": bool(A.digest), "upstream_pid": bool(A.upstream_pid), "allowed_tools": bool((A.allowed_tools or "").strip())}}
 META = {("GET", "/v1/models"), ("GET", "/api/v1/models"), ("GET", "/api/tags"), ("GET", "/api/version"), ("GET", "/version"), ("GET", "/props"), ("GET", "/v1/props"), ("POST", "/api/show")}; INFER = ("POST", "/v1/chat/completions")   # GET = sondeos de metadatos de solo lectura que Hermes hace al arrancar
 FAILSAFE = {"on": False}
 def _failsafe(cause):
     FAILSAFE["on"] = True
     if not S["cancelado"]: S["cancelado"] = True; S["causa_cancelacion"] = cause
+SAVE_LOCK = threading.Lock()
 def save():
-    d = {k: v for k, v in S.items() if not k.startswith("_")}; d["transcurrido_s"] = round(time.monotonic() - T0, 1)
-    try:
-        tmp = A.state + ".tmp"
-        with open(tmp, "w", encoding="utf-8") as f: f.write(json.dumps(d, ensure_ascii=False)); f.flush(); os.fsync(f.fileno())
-        os.replace(tmp, A.state)
-    except Exception: _failsafe("fallo_al_guardar_estado")   # integridad del contador perdida: detener de forma segura
+    """Guarda el estado de forma atomica. Un lector concurrente (vigilante, verificador) puede impedir un instante el os.replace en Windows (PermissionError TRANSITORIO): se reintenta de forma acotada (12 x 40 ms).
+    Un fallo que persiste (disco lleno, ruta invalida, permisos) sigue activando la detencion segura: la integridad del contador se considera perdida."""
+    with SAVE_LOCK:
+        d = {k: v for k, v in S.items() if not k.startswith("_")}; d["transcurrido_s"] = round(time.monotonic() - T0, 1)
+        try:
+            tmp = A.state + ".tmp"
+            with open(tmp, "w", encoding="utf-8") as f: f.write(json.dumps(d, ensure_ascii=False)); f.flush(); os.fsync(f.fileno())
+            for _ in range(12):
+                try: os.replace(tmp, A.state); return
+                except PermissionError: time.sleep(0.04)
+            _failsafe("fallo_al_guardar_estado")
+        except Exception: _failsafe("fallo_al_guardar_estado")   # integridad del contador perdida: detener de forma segura
 def log(rec):
     try:
         with LOCK, open(A.log, "a", encoding="utf-8") as f: f.write(json.dumps(rec, ensure_ascii=False) + "\n")
     except Exception: _failsafe("fallo_al_escribir_evidencia")
 def expired(): return time.monotonic() - T0 > A.deadline_s
+def closing(): return bool(A.close_file) and os.path.exists(A.close_file)
 def cancelled():
     if S["cancelado"] or FAILSAFE["on"]: return True
     if A.cancel_file and os.path.exists(A.cancel_file): S["cancelado"] = True; S["causa_cancelacion"] = "archivo_de_cancelacion"; return True
@@ -69,6 +77,9 @@ class H(BaseHTTPRequestHandler):
             if expired() and not S["cancelado"]: S["cancelado"] = True; S["causa_cancelacion"] = "plazo_agotado"
             with LOCK: S["rechazadas_plazo_o_cancelacion"] += 1
             self._record(rid, "rechazada", "cancelado_o_plazo", t0, model, cause=S["causa_cancelacion"]); return self._reply(503, {"error": "experimento cancelado o plazo agotado"})
+        if closing():
+            with LOCK: S["rechazadas_plazo_o_cancelacion"] += 1
+            self._record(rid, "rechazada", "cierre_solicitado", t0, model, cause="cierre_ordenado"); return self._reply(503, {"error": "cierre ordenado solicitado por el lanzador"})
         if key == INFER and A.allowed_tools is not None and isinstance(body, dict):
             allowed = {x for x in A.allowed_tools.split(",") if x}; names = []
             for t_ in (body.get("tools") or []):
@@ -147,6 +158,9 @@ def netstat_listener(port):
         m = re.match(r"\s*TCP\s+127\.0\.0\.1:%d\s+\S+\s+LISTENING\s+(\d+)" % port, l)
         if m: return int(m.group(1))
 def startup_checks():
+    if A.strict:
+        faltan = [n for n, v in (("--digest", A.digest), ("--upstream-pid", A.upstream_pid), ("--allowed-tools", (A.allowed_tools or "").strip())) if not v]
+        if faltan: print("RECHAZADO: modo estricto sin " + ", ".join(faltan), flush=True); sys.exit(6)
     """Falla CERRADO: sin estado sucio previo (no se reinicia el presupuesto), identidad del upstream y digest completo del modelo."""
     if os.path.exists(A.state):
         try: prev = json.load(open(A.state, encoding="utf-8"))
@@ -164,8 +178,8 @@ def closer():
     t_c = None
     while True:
         time.sleep(0.5)
-        if (cancelled() or expired()) and t_c is None: t_c = time.monotonic(); S["estado"] = "cerrando"; save()
-        if t_c is not None and time.monotonic() - t_c > 5 and S["_ejec"] == 0 and S["_espera"] == 0:
+        if (cancelled() or expired() or closing()) and t_c is None: t_c = time.monotonic(); S["estado"] = "cerrando"; save()
+        if t_c is not None and time.monotonic() - t_c > (1 if (closing() and not cancelled() and not expired()) else 5) and S["_ejec"] == 0 and S["_espera"] == 0:
             S["estado"] = "cerrado"; save(); os._exit(0)
 if __name__ == "__main__":
     startup_checks()

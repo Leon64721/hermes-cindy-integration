@@ -60,18 +60,49 @@ def overlay_for(phase, proxy_port, model="qwen3.5:9b", context_length=65536):
             "delegation": {"max_concurrent_children": 1, "max_tasks_per_call": 2, "max_spawn_depth": 1, "child_timeout_seconds": t["child_timeout_seconds"], "oneshot_max_children": 2,
                            "max_iterations": t["child_max_iterations"], "inherit_mcp_toolsets": False},
             "security": {"allow_lazy_installs": False}, "model_catalog": {"enabled": False}}
-def validate_effective(cfg, proxy_port):
-    """Comprobaciones sobre la config EFECTIVA interpretada (no sobre el texto)."""
-    e = []
+ALLOWED_TOP = frozenset({"_config_version", "plugins", "_default_plugins_installed", "model", "agent", "delegation", "security", "model_catalog"})
+def _walk_keys(o, path=""):
+    if isinstance(o, dict):
+        for k, v in o.items(): yield f"{path}.{k}" if path else str(k); yield from _walk_keys(v, f"{path}.{k}" if path else str(k))
+    elif isinstance(o, list):
+        for x in o: yield from _walk_keys(x, path)
+def validate_effective(cfg, proxy_port, phase=None, model="qwen3.5:9b"):
+    """Comprobaciones sobre la config EFECTIVA interpretada (no sobre el texto). F05: lista blanca de claves raiz y propiedades obligatorias. Devuelve la lista de defectos (vacia = valida)."""
+    e = []; g = lambda *ks: _dig(cfg, ks)
+    unknown = sorted(set(cfg) - ALLOWED_TOP)
+    if unknown: e.append(f"claves raiz no previstas: {', '.join(unknown)}")
     for n in PLUGINS_A_DESACTIVAR:
         if n in (cfg.get("plugins", {}).get("enabled") or []): e.append(f"plugin habilitado: {n}")
         if n not in (cfg.get("plugins", {}).get("disabled") or []): e.append(f"plugin no desactivado: {n}")
-    if cfg.get("model", {}).get("base_url") != f"http://127.0.0.1:{proxy_port}/v1": e.append("model.base_url no apunta al proxy")
+    if cfg.get("plugins", {}).get("enabled"): e.append(f"plugins habilitados no previstos: {cfg['plugins']['enabled']}")
+    if g("plugins", "auto_update_check_hours") != 0 or g("plugins", "auto_apply") is not False: e.append("actualizacion automatica de plugins no desactivada")
+    if g("model", "base_url") != f"http://127.0.0.1:{proxy_port}/v1": e.append("model.base_url no apunta al proxy")
+    if g("model", "provider") != "custom": e.append("model.provider no es el proveedor local explicito (custom)")
+    if g("model", "default") != model: e.append(f"modelo efectivo distinto de {model}")
     if "11434" in repr(cfg): e.append("referencia al Ollama principal (11434)")
-    if cfg.get("security", {}).get("allow_lazy_installs") is not False: e.append("allow_lazy_installs no es false")
-    if cfg.get("delegation", {}).get("max_concurrent_children") != 1 or cfg.get("delegation", {}).get("max_spawn_depth") != 1: e.append("delegacion no limitada a 1/1")
+    if g("security", "allow_lazy_installs") is not False: e.append("allow_lazy_installs no es false")
+    if g("model_catalog", "enabled") is not False: e.append("model_catalog.enabled no es false (actualizacion de catalogos)")
+    d = cfg.get("delegation", {})
+    if d.get("max_concurrent_children") != 1 or d.get("max_spawn_depth") != 1: e.append("delegacion no limitada a 1/1")
+    if not isinstance(d.get("max_tasks_per_call"), int) or d.get("max_tasks_per_call") > 2 or not isinstance(d.get("oneshot_max_children"), int) or d.get("oneshot_max_children") > 2: e.append("mas de dos trabajadores permitidos")
+    if d.get("inherit_mcp_toolsets") is not False: e.append("delegation.inherit_mcp_toolsets no es false")
+    if not isinstance(d.get("child_timeout_seconds"), int) or not isinstance(d.get("max_iterations"), int): e.append("delegation sin child_timeout_seconds/max_iterations")
+    keys = list(_walk_keys(cfg))
+    if [k for k in keys if "mcp" in k.lower() and not k.endswith("inherit_mcp_toolsets")]: e.append("servidores MCP presentes")
+    if [k for k in keys if k.lower().split(".")[-1] in ("toolsets", "platform_toolsets", "tools", "enabled_toolsets")]: e.append("herramientas/toolsets generales heredables en la config")
     if "fallback_model" in cfg or "fallback" in repr(cfg).lower(): e.append("fallback presente")
+    if not isinstance(g("agent", "run_budget_seconds"), int): e.append("agent.run_budget_seconds ausente (se perderia el presupuesto base)")
+    if g("agent", "reasoning_effort") != "none": e.append("agent.reasoning_effort no es 'none' (valor esperado de las fases HMA-08)")
+    if phase in TIEMPOS:
+        t = TIEMPOS[phase]
+        if g("agent", "run_budget_seconds") != t["run_budget_seconds"]: e.append(f"run_budget_seconds distinto del de la fase {phase}")
+        if d.get("child_timeout_seconds") != t["child_timeout_seconds"] or d.get("max_iterations") != t["child_max_iterations"]: e.append(f"limites de hijos distintos de la fase {phase}")
     return e
+def _dig(o, ks):
+    for k in ks:
+        if not isinstance(o, dict) or k not in o: return None
+        o = o[k]
+    return o
 
 class ConfigGuard:
     """Escribe una config temporal y la RESTAURA siempre (excepcion, cancelacion, salida del proceso). Copia de respaldo en disco para recuperar tras un cierre brusco."""

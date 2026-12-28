@@ -2,7 +2,7 @@
 import http.client, json, os, socket, subprocess, sys, tempfile, threading, time, unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 HERE = os.path.dirname(os.path.abspath(__file__)); PROXY = os.path.join(HERE, "..", "adapters", "inference_proxy.py"); MODEL = "qwen3.5:9b"; DIG = "a" * 64
-UP, DECOY, PB = 11581, 11582, 11583; ST = {"mode": "ok", "digest": DIG, "resp_model": MODEL}; DEC = {"n": 0}; TMP = tempfile.mkdtemp(prefix="proxyhard_")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import _ports; UP, DECOY = _ports.free_port(), _ports.free_port(); ST = {"mode": "ok", "digest": DIG, "resp_model": MODEL}; DEC = {"n": 0}; TMP = tempfile.mkdtemp(prefix="proxyhard_")
 class Up(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
     def log_message(self, *a): pass
@@ -23,7 +23,7 @@ class Decoy(BaseHTTPRequestHandler):
     do_POST = do_GET
 def serve(cls, port): s = ThreadingHTTPServer(("127.0.0.1", port), cls); s.daemon_threads = True; threading.Thread(target=s.serve_forever, daemon=True).start(); return s
 def start(i, wait=True, **kw):
-    port = PB + i; log = f"{TMP}\\p{i}.jsonl"; st = kw.pop("state", f"{TMP}\\p{i}.json"); cf = f"{TMP}\\p{i}.cancel"
+    port = _ports.port_for(i); log = f"{TMP}\\p{i}.jsonl"; st = kw.pop("state", f"{TMP}\\p{i}.json"); cf = f"{TMP}\\p{i}.cancel"
     a = [sys.executable, "-I", PROXY, "--listen-port", str(port), "--upstream-port", str(UP), "--model", MODEL, "--exp", f"H{i}", "--log", log, "--state", st, "--cancel-file", cf]
     for k, v in kw.items(): a += [f"--{k.replace('_', '-')}", str(v)]
     p = subprocess.Popen(a, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)

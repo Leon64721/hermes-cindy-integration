@@ -2,8 +2,8 @@
 Los 12 casos de test_proxy.py (custom) se leen de su salida PASS/FAIL. Solo biblioteca estandar."""
 import ast, importlib.util, io, json, os, re, subprocess, sys, time, unittest
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-FILES = ["adapters/test_adapter_fixtures.py", "adapters/test_memguard.py", "adapters/test_regresion_lite.py", "adapters/test_config_compose.py", "adapters/test_launch_authorization.py", "multiagent_research/test_incidente_hma07.py", "multiagent_research/test_proxy_hardening.py", "reports/test_state.py"]
-COMP = {"test_adapter_fixtures": "adaptador", "test_memguard": "guardian", "test_regresion_lite": "perfil LITE", "test_config_compose": "configuracion", "test_launch_authorization": "autorizacion", "test_incidente_hma07": "incidente HMA-07", "test_proxy_hardening": "proxy (robustez)", "test_state": "estado", "test_proxy": "proxy (16 originales)"}
+FILES = ["adapters/test_hma07r2.py", "multiagent_research/test_integrado_simulado.py", "adapters/test_adapter_fixtures.py", "adapters/test_memguard.py", "adapters/test_regresion_lite.py", "adapters/test_config_compose.py", "adapters/test_launch_authorization.py", "multiagent_research/test_incidente_hma07.py", "multiagent_research/test_proxy_hardening.py", "reports/test_state.py"]
+COMP = {"test_hma07r2": "HMA-07R2 regresiones F01-F07/T01", "test_integrado_simulado": "simulacion integrada (MOCK)", "test_adapter_fixtures": "adaptador", "test_memguard": "guardian", "test_regresion_lite": "perfil LITE", "test_config_compose": "configuracion", "test_launch_authorization": "autorizacion", "test_incidente_hma07": "incidente HMA-07", "test_proxy_hardening": "proxy (robustez)", "test_state": "estado", "test_proxy": "proxy (16 originales)"}
 def static(path):
     src = open(os.path.join(ROOT, path), encoding="utf-8").read(); t = ast.parse(src); out = {}
     for c in ast.walk(t):
@@ -35,9 +35,12 @@ for f in FILES:
         name = tid.split(".")[-1]; s = st.get(name, {})
         inv.append({"id": f"{mod}::{name.replace('test_', '', 1)}", "archivo": f, "funcion": name, "componente": COMP[mod], "tipo_ejecucion": "unittest", "objetivo": s.get("docstring") or name.replace("test_", "").replace("_", " "), "resultado_esperado": "PASS",
                     "resultado_observado": row["estado"], "duracion_s": row["duracion_s"], "mensaje": row["mensaje"], "n_asserts": s.get("n_asserts"), "usa_mock": s.get("usa_mock"), "proceso_real": s.get("proceso_real"), "red_loopback": s.get("red_loopback"), "escribe_archivos": s.get("escribe_archivos"), "tipo_prueba": s.get("tipo"), "lineas": s.get("lineas")})
+# T01: independencia de orden. Los servidores de test_proxy_hardening (en ESTE proceso) siguen vivos: se re-ejecuta test_proxy.py DESPUES y debe pasar igual (antes fallaban 08 y 09 por colision de puertos).
+out2 = subprocess.run([sys.executable, "-W", "ignore", os.path.join(ROOT, "multiagent_research", "test_proxy.py")], capture_output=True, text=True, encoding="utf-8", errors="replace", cwd=ROOT, timeout=900).stdout
+casos2 = re.findall(r"^(PASS|FAIL)\s+(\S+)", out2, re.M); orden_inverso = {"casos": len(casos2), "pass": sum(1 for x in casos2 if x[0] == "PASS"), "fail": [n for st_, n in casos2 if st_ == "FAIL"]}
 tot = len(inv); c = {}
 for r in inv: c[r["resultado_observado"]] = c.get(r["resultado_observado"], 0) + 1
-summary = {"generado": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "total": tot, "por_resultado": c, "duracion_total_s": round(time.monotonic() - t_all, 1), "historico_comunicado": 95, "nota_orden": "test_proxy.py se ejecuta antes que el resto para evitar la colision de puertos con test_proxy_hardening.py (hallazgo H07R-AUD-T01: puertos solapados 11581/11582; corregir en una revision de codigo autorizada)"}
+summary = {"generado": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "total": tot, "por_resultado": c, "duracion_total_s": round(time.monotonic() - t_all, 1), "historico_comunicado": 95, "ejecucion_previa_hma07r": 97, "orden_inverso_test_proxy_tras_hardening": orden_inverso, "nota_orden": "T01 corregido en HMA-07R2: puertos efimeros; ya no hay dependencia de orden (ver orden_inverso_test_proxy_tras_hardening)"}
 sin_assert = [r["id"] for r in inv if r["tipo_ejecucion"] == "unittest" and not r["n_asserts"]]
 json.dump({"resumen": summary, "pruebas_sin_aserciones": sin_assert, "pruebas": inv}, open(os.path.join(ROOT, "audit", "TEST_INVENTORY.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 print(json.dumps(summary, ensure_ascii=False)); print("sin aserciones:", sin_assert)

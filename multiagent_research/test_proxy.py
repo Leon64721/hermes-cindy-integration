@@ -2,7 +2,7 @@
 import http.client, json, os, subprocess, sys, threading, time, tempfile, socket
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 HERM = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")); PROXY = HERM + r"\adapters\inference_proxy.py"; TMP = tempfile.mkdtemp(prefix="proxytest_")
-UPORT, DECOY, PBASE = 11571, 11572, 11573; MODEL = "qwen3.5:9b"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import _ports; UPORT, DECOY = _ports.free_port(), _ports.free_port(); MODEL = "qwen3.5:9b"
 ST = {"n": 0, "max": 0, "cur": 0, "mode": "ok", "lock": threading.Lock()}; DECOY_N = {"n": 0}
 class Up(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
@@ -37,7 +37,7 @@ class Decoy(BaseHTTPRequestHandler):
 def serve(cls, port):
     s = ThreadingHTTPServer(("127.0.0.1", port), cls); s.daemon_threads = True; threading.Thread(target=s.serve_forever, daemon=True).start(); return s
 def start_proxy(i, **kw):
-    port = PBASE + i; log = f"{TMP}\\p{i}.jsonl"; st = f"{TMP}\\p{i}.json"; cf = f"{TMP}\\p{i}.cancel"
+    port = _ports.port_for(i); log = f"{TMP}\\p{i}.jsonl"; st = f"{TMP}\\p{i}.json"; cf = f"{TMP}\\p{i}.cancel"
     a = [sys.executable, "-I", PROXY, "--listen-port", str(port), "--upstream-port", str(kw.pop("up", UPORT)), "--model", MODEL, "--exp", f"T{i}", "--log", log, "--state", st, "--cancel-file", cf]
     for k, v in kw.items(): a += [f"--{k.replace('_', '-')}", str(v)]
     p = subprocess.Popen(a, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -114,7 +114,7 @@ with1("05_modelo_diferente_rechazado", t5, 5); with1("06_destino_diferente_recha
 with1("07_endpoints_no_autorizados_rechazados", t7, 7); with1("08_timeout_controlado_en_curso", t8, 8, deadline_s=3)
 with1("09_cancelacion_controlada", t9, 9); with1("10_fallos_y_reintentos_contabilizados", t10, 10, max_inference=2)
 with1("11_streaming_incremental_y_tokens", t11, 11); with1("12_respuesta_interrumpida", t12, 12)
-with1("13_proveedor_no_disponible_sin_fallback", t13, 13, up=11579)
+with1("13_proveedor_no_disponible_sin_fallback", t13, 13, up=_ports.free_port())
 with1("14a_sondeos_sin_mensajes_no_consumen_inferencia", t_probe, 14); with1("14b_metadatos_contados_aparte", t_meta, 15)
 with1("14c_cierre_del_proceso_y_puerto", t_close, 16)
 fails = [k for k, v in R.items() if v["estado"] != "PASS"]

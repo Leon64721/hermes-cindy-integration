@@ -2,15 +2,17 @@ import json, os, sys, tempfile, threading, time, unittest, http.server
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import launch_authorization as la, stack_verify as sv
 NOW = 1_800_000_000.0
-EXP = {"fase": "compat", "perfil": "HERMES-ORCHESTRATOR", "modelo": "qwen3.5:9b", "proxy_port": 11592, "max_inference": 4, "deadline_s": 420, "config_sha256": "AAA"}
+# Las pruebas HEREDADAS del mecanismo de exenciones usan un perfil heredado (LEGACY): el perfil experimental HERMES-ORCHESTRATOR NO admite exenciones (F03); ver clase C.
+EXP = {"fase": "compat", "perfil": "LEGACY-WAIVER-TEST", "modelo": "qwen3.5:9b", "proxy_port": 11592, "max_inference": 4, "deadline_s": 420, "config_sha256": "AAA", "run_id": "r1", "endpoint": "http://127.0.0.1:11592/v1"}
+EXP_ORCH = dict(EXP, perfil="HERMES-ORCHESTRATOR")
 def rep(**ov):
-    det = {s: [{"comprobacion": "x1", "estado": "PASS", "detalle": ""}] for s in ("INFERENCE", "DEPENDENCIES", "DELEGATION", "NETWORK", "RESOURCES")}
+    det = {sec: [{"comprobacion": cid, "estado": "PASS", "detalle": ""} for cid in ids] for sec, ids in la.REQUIRED_A.items()}   # contrato completo: todas las obligatorias en PASS
     r = {"generado_epoch": NOW - 10, "contexto": dict(EXP), "secciones": {k: "PASS" for k in det}, "detalle": det}; r.update(ov); return r
 def with_state(r, sec, st, cid="chk_red"): r["detalle"][sec].append({"comprobacion": cid, "estado": st, "detalle": ""}); return r
 def WAIVER(fase, checks, dur=3600, **ov):
     w = {"fase": fase, "checks": checks, "autorizado_por": "titular", "creado_epoch": NOW, "expira_epoch": NOW + dur, "nonce": "a1b2c3d4e5f60718", "frase": la.WAIVER_PHRASE}; w.update(ov); w["sello"] = ov.get("sello", la.waiver_digest(w)); return w
 class A(unittest.TestCase):
-    def ok(self, r, w=(), exp=EXP): return la.authorize_stage_a(r, exp, w, now=NOW)
+    def ok(self, r, w=(), exp=EXP): return la.authorize_stage_a(la.seal_report(r) if isinstance(r, dict) and "_error" not in r else r, exp, w, now=NOW)
     def test_todo_pass_autoriza(self): self.assertTrue(self.ok(rep())[0])
     def test_warn_sin_exencion_no_autoriza_aunque_el_codigo_de_salida_fuera_cero(self):
         r = with_state(rep(), "NETWORK", "WARN"); ok, why = self.ok(r); self.assertFalse(ok); self.assertTrue(any("WARN sin exencion" in x for x in why))
@@ -48,7 +50,7 @@ class A(unittest.TestCase):
         self.assertFalse(self.ok(r, [WAIVER("compat", ["chk_red"], dur=3 * 24 * 3600)])[0])     # mas de 24 h
     def test_exencion_de_compat_no_vale_para_pilot_y_load_filtra(self):
         r = with_state(rep(), "NETWORK", "WARN"); w = WAIVER("compat", ["chk_red"])
-        self.assertFalse(la.authorize_stage_a(r, dict(EXP, fase="pilot"), [w], now=NOW)[0])
+        self.assertFalse(la.authorize_stage_a(la.seal_report(r), dict(EXP, fase="pilot"), [w], now=NOW)[0])
         p = os.path.join(tempfile.mkdtemp(), "w.json"); good = WAIVER("compat", ["chk_red"], dur=3600); bad = {k: v for k, v in good.items() if k != "sello"}
         json.dump({"waivers": [bad]}, open(p, "w")); self.assertEqual(la.load_waivers(p), [])   # sin sello nunca se carga
 
@@ -67,10 +69,10 @@ class B(unittest.TestCase):
     def tearDownClass(cls): cls.srv.shutdown()
     ENV = {"OLLAMA_NUM_PARALLEL": "1", "OLLAMA_MAX_LOADED_MODELS": "1", "OLLAMA_CONTEXT_LENGTH": "65536"}
     def run_sv(self, **kw):
-        env = dict(self.ENV, OLLAMA_HOST=f"127.0.0.1:{self.port}"); return sv.verify_stack("compat", self.port, self.port, os.getpid(), os.getpid(), launcher_env=env, **kw)
+        env = dict(self.ENV, OLLAMA_HOST=f"127.0.0.1:{self.port}"); return sv.verify_stack("compat", self.port, self.port, os.getpid(), os.getpid(), launcher_env=env, run_id="r1", **kw)
     def test_digest_incorrecto_bloquea(self):
         FakeOllama.digest = "0" * 64; r = self.run_sv(); FakeOllama.digest = sv.approved()["digest_sha256"]
-        self.assertTrue(any(c["id"] == "modelo_digest_completo" and c["estado"] == "BLOCKED" for c in r["checks"])); self.assertFalse(la.authorize_stage_b(r, {"fase": "compat"})[0])
+        self.assertTrue(any(c["id"] == "modelo_digest_completo" and c["estado"] == "BLOCKED" for c in r["checks"])); self.assertFalse(la.authorize_stage_b(r, {"fase": "compat", "run_id": "r1", "ollama_port": self.port, "proxy_port": self.port})[0])
     def test_pid_ajeno_bloquea(self):
         env = dict(self.ENV, OLLAMA_HOST=f"127.0.0.1:{self.port}"); r = sv.verify_stack("compat", self.port, self.port, 999999, 999999, launcher_env=env)
         self.assertTrue(any(c["estado"] == "BLOCKED" and "PID" in c["id"] for c in r["checks"]))

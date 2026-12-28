@@ -4,7 +4,7 @@ puertos libres, proxy con digest completo/PID/herramientas permitidas, etapa B (
 import ctypes, hashlib, json, os, re, shutil, subprocess, sys, threading, time, urllib.request
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "adapters")); sys.path.insert(0, HERE)
-import cindy_hermes as ch, b04_run_mock as b4, memguard as mg, hma_paths as hp, config_compose as cc, launch_authorization as la, stack_verify as sv, hma_launch_gate as gate
+import cindy_hermes as ch, b04_run_mock as b4, memguard as mg, hma_paths as hp, config_compose as cc, launch_authorization as la, stack_verify as sv, hma_launch_gate as gate, hma_lifecycle as lc, netcheck
 MODE = sys.argv[1] if len(sys.argv) > 1 else "compat"
 if MODE not in cc.TIEMPOS: sys.exit("modo invalido (compat|pilot)")
 R = HERE; PD = os.path.join(R, "pilot_hma08"); OP, PP = gate.OLLAMA_PORT, gate.PROXY_PORT; T = cc.TIEMPOS[MODE]; MAXI, DEADLINE = T["max_inference"], T["proxy_deadline_s"]
@@ -46,7 +46,8 @@ def main():
     ok, why, rep, b = gate.evaluate(MODE); r["autorizacion_etapa_A"] = {"permitido": ok, "motivos": why, "config_sha256": b["expected"]["config_sha256"], "preflight_secciones": (rep or {}).get("secciones")}
     if not ok: return blocked(r, "autorizacion_etapa_A_denegada", motivos=why)
     if mg.read_windows()[0] < 8: return blocked(r, "RAM")
-    SL = os.path.join(R, f"real_{MODE}_ollama_server.log"); PLOG = os.path.join(R, f"real_{MODE}_proxy.jsonl"); PST = os.path.join(R, f"real_{MODE}_proxy_state.json"); MGL = os.path.join(R, f"real_{MODE}_memguard.json")
+    RUN_ID = b["expected"]["run_id"]; SL = os.path.join(R, f"real_{MODE}_ollama_server.log"); PLOG = os.path.join(R, f"real_{MODE}_proxy.jsonl"); PST = os.path.join(R, f"real_{MODE}_proxy_state.json"); MGL = os.path.join(R, f"real_{MODE}_memguard.json"); CLOSEF = PST + ".close"
+    if os.path.exists(CLOSEF): os.remove(CLOSEF)     # archivo de cierre propio de una ejecucion anterior
     if os.path.exists(PST):
         try: prev = json.load(open(PST, encoding="utf-8")).get("estado")
         except Exception: prev = "ilegible"
@@ -56,7 +57,7 @@ def main():
     archive_previous(PST, PLOG, SL, MGL)
     home = ch.HERMES_HOME; cfgp = os.path.join(home, "config.yaml"); hma07 = hp.HERMES_HOME_HMA07
     pre = {"test": fp(home + r"\installs"), "hma07": fp(hma07 + r"\installs"), "py": fp(GLOBAL + r"\tools"), "hermes": fp(GLOBAL + r"\hermes-agent")}; dns0 = dns()
-    procs = []; guard = None; hproc = None; cancel = threading.Event(); smp = None; approved = sv.approved()
+    procs = []; px_ref = [None]; guard = None; hproc = None; cancel = threading.Event(); smp = None; approved = sv.approved()
     cg = cc.ConfigGuard(cfgp)
     try:
         with cg:
@@ -71,10 +72,10 @@ def main():
                 except Exception: time.sleep(1)
             else: raise RuntimeError("Ollama temporal no arranca")
             px = subprocess.Popen([sys.executable, "-I", os.path.join(hp.ADAPTERS, "inference_proxy.py"), "--listen-port", str(PP), "--upstream-port", str(OP), "--model", "qwen3.5:9b", "--exp", EXP, "--log", PLOG, "--state", PST,
-                                   "--max-inference", str(MAXI), "--deadline-s", str(DEADLINE), "--digest", approved["digest_sha256"], "--upstream-pid", str(srv.pid), "--allowed-tools", "delegate_task"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL); procs.append(px); r["proxy_pid"] = px.pid
+                                   "--max-inference", str(MAXI), "--deadline-s", str(DEADLINE), "--digest", approved["digest_sha256"], "--upstream-pid", str(srv.pid), "--allowed-tools", "delegate_task", "--strict", "--close-file", CLOSEF], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL); procs.append(px); px_ref[0] = px; r["proxy_pid"] = px.pid
             time.sleep(2.0)
             if px.poll() is not None: raise RuntimeError(f"el proxy se nego a arrancar (codigo {px.returncode}: estado sucio, PID o digest): ABORTO sin ir directo a Ollama")
-            sb = sv.verify_stack(MODE, OP, PP, srv.pid, px.pid, launcher_env=env, state_path=PST, expected_budget=MAXI); ok_b, why_b = la.authorize_stage_b(sb, {"fase": MODE}); r["etapa_B"] = {"permitido": ok_b, "motivos": why_b, "checks": sb["checks"]}
+            sb = sv.verify_stack(MODE, OP, PP, srv.pid, px.pid, launcher_env=env, state_path=PST, expected_budget=MAXI, run_id=RUN_ID); ok_b, why_b = la.authorize_stage_b(sb, lc.stage_b_expected(MODE, RUN_ID, OP, PP)); r["etapa_B"] = {"permitido": ok_b, "motivos": why_b, "checks": sb["checks"]}
             if not ok_b: raise RuntimeError("etapa B denegada: " + "; ".join(why_b))
             smp = b4.Sampler(); smp.start()
             qf = os.path.join(hp.WORKSPACE_SYNTH, "hma_real_query.txt"); open(qf, "w", encoding="utf-8").write(query())
@@ -84,7 +85,9 @@ def main():
             def watch():
                 while hproc.poll() is None:
                     try:
-                        st = json.load(open(PST, encoding="utf-8")); over = time.monotonic() - t0 > DEADLINE + 20
+                        st = lc.read_state(PST)
+                        if not st: raise ValueError("estado del proxy ilegible tras reintentos")
+                        over = time.monotonic() - t0 > DEADLINE + 20
                         if st.get("cancelado") or st.get("rechazadas_presupuesto", 0) > 0 or cancel.is_set() or over:
                             subprocess.run(["taskkill", "/T", "/F", "/PID", str(hproc.pid)], capture_output=True); r["abortado_por_vigilancia"] = True
                             r["causa_abort"] = "presupuesto" if st.get("rechazadas_presupuesto", 0) else ("memoria" if cancel.is_set() else ("proxy:" + str(st.get("causa_cancelacion")) if st.get("cancelado") else "tiempo")); return
@@ -96,7 +99,7 @@ def main():
             except subprocess.TimeoutExpired: r["timeout"] = True; subprocess.run(["taskkill", "/T", "/F", "/PID", str(hproc.pid)], capture_output=True); out, err = hproc.communicate()
             r["duracion_s"] = round(time.monotonic() - t0, 1); time.sleep(1.5); smp.stop.set()
             s = out.decode("utf-8", "replace"); open(os.path.join(R, f"real_{MODE}_stdout.txt"), "w", encoding="utf-8").write(s); r["returncode"] = hproc.returncode; r["stderr_primeras"] = err.decode("utf-8", "replace").strip().splitlines()[:4]; r["stdout_sha256"] = hashlib.sha256(out).hexdigest()
-            st = json.load(open(PST, encoding="utf-8")); r["proxy"] = st; r["proxy_registros"] = [json.loads(l) for l in open(PLOG, encoding="utf-8")] if os.path.exists(PLOG) else []
+            st = lc.read_state(PST); r["proxy"] = st; r["proxy_registros"] = [json.loads(l) for l in open(PLOG, encoding="utf-8")] if os.path.exists(PLOG) else []
             r["ollama_chat_posts"] = len(re.findall(r'POST\s+"/v1/chat/completions"', open(SL, encoding="utf-8", errors="replace").read()))
             try:   # contexto efectivo: solo observable con el modelo cargado
                 ps = json.load(urllib.request.urlopen(f"http://127.0.0.1:{OP}/api/ps", timeout=5)).get("models", []); r["contexto_efectivo_observado"] = [m.get("context_length") for m in ps if m.get("name") == "qwen3.5:9b"]
@@ -121,6 +124,8 @@ def main():
         if guard:
             try: guard.stop(); r["ram_min_libre_gib"] = getattr(guard, "min_avail", None)
             except Exception: pass
+        if px_ref[0] is not None: r["cierre_proxy"] = lc.finish_proxy(px_ref[0], CLOSEF, PST)      # F06: cierre ordenado normal; forzado solo si no cierra
+        r["red_tras_ejecucion"] = {k: v for k, v in netcheck.observe().items() if k in ("estado", "defecto_v4", "defecto_v6")}
         for pr_ in reversed(procs):
             try: pr_.terminate(); pr_.wait(8)
             except Exception:

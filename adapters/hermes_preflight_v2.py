@@ -54,11 +54,13 @@ add("DELEGATION", "bloque_delegation_en_config", "INFO", "presente" if "delegati
 add("DELEGATION", "herramientas_padre_e_hijos_efectivas", "INFO", "se hacen cumplir EN EJECUCION por el proxy (--allowed-tools delegate_task: otra herramienta anunciada = rechazo + cancelacion); este preflight no lanza Hermes")
 if "--effective-config" in sys.argv:
     try:
-        import config_compose as _cc; _cfg = _cc.load_unique(cfg_text()); _e = _cc.validate_effective(_cfg, int(_arg_early("--proxy-port", "0"))); add("DELEGATION", "config_efectiva_plugins_y_delegacion", "PASS" if not _e else "BLOCKED", "plugins innecesarios desactivados, delegacion 1/1, sin fallback ni 11434" if not _e else "; ".join(_e))
+        import config_compose as _cc; _cfg = _cc.load_unique(cfg_text()); _e = _cc.validate_effective(_cfg, int(_arg_early("--proxy-port", "0")), _arg_early("--phase", None)); add("DELEGATION", "config_efectiva_plugins_y_delegacion", "PASS" if not _e else "BLOCKED", "plugins innecesarios desactivados, delegacion 1/1, sin fallback ni 11434" if not _e else "; ".join(_e))
     except Exception as _x: add("DELEGATION", "config_efectiva_plugins_y_delegacion", "BLOCKED", "config efectiva ilegible o con claves duplicadas: " + repr(_x)[:80])
 # NETWORK
-add("NETWORK", "aislamiento_de_red_del_SO", "WARN", "SIN aislamiento de red del sistema operativo (cortafuegos requiere administrador). La ausencia de conexiones externas NO esta garantizada: solo mitigada (variable de bloqueo de instalaciones, proxies muertos, config) y observada (netstat + cache DNS)")
-add("NETWORK", "endpoint_de_inferencia", "PASS", "127.0.0.1 (loopback); el proxy NO es aislamiento de red")
+import netcheck as _nc, launch_authorization as _la
+_nr = _nc.observe(); add("NETWORK", "aislamiento_de_red_del_SO", _nr["estado"], _nr["detalle"] + " | OBSERVACION de un instante (no prevencion); se repite en la etapa B. Sin exenciones en el perfil experimental.")
+_ep = _arg_early("--endpoint", ""); _okep = (not _ep) or _ep == f"http://127.0.0.1:{_arg_early('--proxy-port', '0')}/v1"
+add("NETWORK", "endpoint_de_inferencia", "PASS" if _okep else "BLOCKED", ("127.0.0.1 (loopback) = el proxy autorizado; el proxy NO es aislamiento de red" if _okep else "endpoint distinto del proxy autorizado"))
 # RESOURCES
 a = mg.read_windows()[0]
 add("RESOURCES", "ram_disponible", "PASS" if a >= 8 else ("WARN" if a >= 6 else "BLOCKED"), f"{a:.1f} GiB")
@@ -73,9 +75,9 @@ res = {k: ("BLOCKED" if any(x["estado"] == "BLOCKED" for x in v) else ("WARN" if
 glob = "BLOCKED" if "BLOCKED" in res.values() else ("WARN" if "WARN" in res.values() else "PASS")
 def _arg(n, d=None, cast=str):
     return cast(sys.argv[sys.argv.index(n) + 1]) if n in sys.argv else d
-ctx = {"fase": _arg("--phase", "diagnostico"), "perfil": _arg("--profile", "HERMES-ORCHESTRATOR"), "modelo": _arg("--model", MODEL), "proxy_port": _arg("--proxy-port", 0, int), "max_inference": _arg("--max-inference", 0, int), "deadline_s": _arg("--deadline-s", 0, int), "config_sha256": _arg("--config-sha256", "")}
+ctx = {"fase": _arg("--phase", "diagnostico"), "perfil": _arg("--profile", "HERMES-ORCHESTRATOR"), "modelo": _arg("--model", MODEL), "proxy_port": _arg("--proxy-port", 0, int), "max_inference": _arg("--max-inference", 0, int), "deadline_s": _arg("--deadline-s", 0, int), "config_sha256": _arg("--config-sha256", ""), "run_id": _arg("--run-id", ""), "endpoint": _arg("--endpoint", "")}
 out = {"fecha": time.strftime("%Y-%m-%dT%H:%M:%S"), "generado_epoch": time.time(), "contexto": ctx, "secciones": res, "estado_global": glob, "detalle": S, "autorizacion_operativa": "NO CONCEDIDA por el diagnostico"}
-json.dump(out, open(H + r"\reports\PREFLIGHT_v2_ultimo.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+_dest = _arg("--out", H + r"\reports\PREFLIGHT_v2_ultimo.json"); json.dump(_la.seal_report(out), open(_dest, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 for sec, v in S.items():
     print(f"== PREFLIGHT {sec}: {res[sec]}")
     for x in v: print(f"   {x['estado']:8} {x['comprobacion']:52} {x['detalle'][:150]}")
