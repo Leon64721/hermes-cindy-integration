@@ -156,6 +156,6 @@ class Integrado(Base):
         self.assertEqual(open(cfgp, "rb").read(), antes); self.assertTrue(cg.identical)
     def test_el_lanzador_real_usa_los_mismos_controles(self):
         src = open(os.path.join(HERE, "hma_real.py"), encoding="utf-8").read()
-        for tok in ('"--strict"', '"--close-file"', "lc.finish_proxy", "lc.stage_b_expected", "run_id=RUN_ID", '"--allowed-tools"', '"--digest"', '"--upstream-pid"', "netcheck.observe"): self.assertIn(tok, src, tok)
+        for tok in ('"--strict"', '"--close-file"', "lc.finish_proxy", "lc.stage_b_expected", "run_id=RUN_ID", '"--allowed-tools"', '"--digest"', '"--upstream-pid"', "netcheck.observe", "red_reconectada_o_no_observable"): self.assertIn(tok, src, tok)
         self.assertLess(src.index("gate.evaluate(MODE)"), src.index("subprocess.Popen([hp.OLLAMA_EXE")); self.assertLess(src.index("authorize_stage_b(sb"), src.index("hproc = subprocess.Popen"))
 if __name__ == "__main__": unittest.main(verbosity=1)

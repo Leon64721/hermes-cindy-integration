@@ -82,6 +82,7 @@ def main():
             e = ch.build_env(); dead = "http://127.0.0.1:9"; e.update({"HTTP_PROXY": dead, "HTTPS_PROXY": dead, "NO_PROXY": "127.0.0.1,localhost", "no_proxy": "127.0.0.1,localhost"}); assert e.get("HERMES_DISABLE_LAZY_INSTALLS") == "1"
             cmd = [ch.HERMES_EXE, "chat", "--query-file", qf, "--format", "stream-json", "--provider", "custom", "--base-url", f"http://127.0.0.1:{PP}/v1", "-m", "qwen3.5:9b", "--max-turns", str(T["max_turns"]), "--ignore-rules", "-t", "delegation"]
             t0 = time.monotonic(); hproc = subprocess.Popen(cmd, env=e, cwd=ch.ALLOWED_ROOTS[0], stdout=subprocess.PIPE, stderr=subprocess.PIPE, stdin=subprocess.DEVNULL); r["hermes_pid"] = hproc.pid
+            tick = [0]; bad_net = [0]
             def watch():
                 while hproc.poll() is None:
                     try:
@@ -93,6 +94,11 @@ def main():
                             r["causa_abort"] = "presupuesto" if st.get("rechazadas_presupuesto", 0) else ("memoria" if cancel.is_set() else ("proxy:" + str(st.get("causa_cancelacion")) if st.get("cancelado") else "tiempo")); return
                     except Exception:
                         subprocess.run(["taskkill", "/T", "/F", "/PID", str(hproc.pid)], capture_output=True); r["abortado_por_vigilancia"] = True; r["causa_abort"] = "estado_del_proxy_ilegible"; return   # pierde integridad -> detener
+                    tick[0] += 1
+                    if tick[0] % 5 == 0:      # el aislamiento se OBSERVA durante toda la ejecucion: si la red vuelve (ruta por defecto) o no puede observarse dos veces seguidas, se detiene a Hermes
+                        nr = netcheck.observe(); bad_net[0] = bad_net[0] + 1 if nr["estado"] != "PASS" else 0
+                        if bad_net[0] >= 2:
+                            subprocess.run(["taskkill", "/T", "/F", "/PID", str(hproc.pid)], capture_output=True); r["abortado_por_vigilancia"] = True; r["causa_abort"] = "red_reconectada_o_no_observable:" + nr["estado"]; return
                     time.sleep(1)
             threading.Thread(target=watch, daemon=True).start()
             try: out, err = hproc.communicate(timeout=DEADLINE + 40); r["timeout"] = False
