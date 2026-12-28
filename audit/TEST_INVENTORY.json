@@ -1,13 +1,19 @@
 {
  "resumen": {
-  "generado": "2026-12-27T17:12:29-0500",
-  "total": 97,
+  "generado": "2026-12-27T20:26:34-0500",
+  "total": 146,
   "por_resultado": {
-   "PASS": 97
+   "PASS": 146
   },
-  "duracion_total_s": 66.8,
+  "duracion_total_s": 167.5,
   "historico_comunicado": 95,
-  "nota_orden": "test_proxy.py se ejecuta antes que el resto para evitar la colision de puertos con test_proxy_hardening.py (hallazgo H07R-AUD-T01: puertos solapados 11581/11582; corregir en una revision de codigo autorizada)"
+  "ejecucion_previa_hma07r": 97,
+  "orden_inverso_test_proxy_tras_hardening": {
+   "casos": 16,
+   "pass": 16,
+   "fail": []
+  },
+  "nota_orden": "T01 corregido en HMA-07R2: puertos efimeros; ya no hay dependencia de orden (ver orden_inverso_test_proxy_tras_hardening)"
  },
  "pruebas_sin_aserciones": [],
  "pruebas": [
@@ -31,7 +37,8 @@
    "lineas": null,
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
-    "H07R-08-001"
+    "H07R-08-001",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -62,7 +69,8 @@
    "lineas": null,
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
-    "H07R-08-001"
+    "H07R-08-001",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -93,7 +101,8 @@
    "lineas": null,
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
-    "H07R-08-001"
+    "H07R-08-001",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -124,7 +133,8 @@
    "lineas": null,
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
-    "H07R-08-001"
+    "H07R-08-001",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -155,7 +165,8 @@
    "lineas": null,
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
-    "H07R-08-001"
+    "H07R-08-001",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -187,7 +198,8 @@
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
     "H07R-08-001",
-    "H07R-08-009"
+    "H07R-08-009",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -218,7 +230,8 @@
    "lineas": null,
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
-    "H07R-08-001"
+    "H07R-08-001",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -250,7 +263,8 @@
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
     "H07R-08-001",
-    "H07R-08-005"
+    "H07R-08-005",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -282,7 +296,8 @@
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
     "H07R-08-001",
-    "H07R-08-005"
+    "H07R-08-005",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -313,7 +328,8 @@
    "lineas": null,
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
-    "H07R-08-001"
+    "H07R-08-001",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -334,7 +350,7 @@
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
    "duracion_s": null,
-   "mensaje": "primer fragmento a 0.00s, total 3.01s (incremental); tokens registrados 11/7",
+   "mensaje": "primer fragmento a 0.03s, total 3.03s (incremental); tokens registrados 11/7",
    "n_asserts": null,
    "usa_mock": true,
    "proceso_real": true,
@@ -344,7 +360,8 @@
    "lineas": null,
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
-    "H07R-08-001"
+    "H07R-08-001",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -375,7 +392,8 @@
    "lineas": null,
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
-    "H07R-08-001"
+    "H07R-08-001",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -407,7 +425,8 @@
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
     "H07R-08-001",
-    "H07R-08-007"
+    "H07R-08-007",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -439,7 +458,8 @@
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
     "H07R-08-001",
-    "H07R-08-008"
+    "H07R-08-008",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -471,7 +491,8 @@
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
     "H07R-08-001",
-    "H07R-08-008"
+    "H07R-08-008",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -502,13 +523,1323 @@
    "lineas": null,
    "nota": "duracion del script completo: 25.8 s",
    "requisitos_asociados": [
-    "H07R-08-001"
+    "H07R-08-001",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
     "proceso real",
     "mock/simulacion",
     "loopback",
+    "escritura de archivos"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_hma07r2::F01_cada_comprobacion_obligatoria_de_la_pila_es_necesaria",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F01_cada_comprobacion_obligatoria_de_la_pila_es_necesaria",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F01 cada comprobacion obligatoria de la pila es necesaria",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 3,
+   "requisitos_asociados": [
+    "H07R-04-009",
+    "H07R2-02-003"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F01_etapa_B_vacia_o_con_un_solo_check_rechazada",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F01_etapa_B_vacia_o_con_un_solo_check_rechazada",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F01 etapa B vacia o con un solo check rechazada",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 5,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 4,
+   "requisitos_asociados": [
+    "H07R-04-009",
+    "H07R2-02-003"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F01_informe_de_la_pila_de_otra_ejecucion_o_puertos",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F01_informe_de_la_pila_de_otra_ejecucion_o_puertos",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F01 informe de la pila de otra ejecucion o puertos",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 3,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 3,
+   "requisitos_asociados": [
+    "H07R-04-009",
+    "H07R2-02-003"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F01_un_estado_distinto_de_PASS_en_la_pila_bloquea",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F01_un_estado_distinto_de_PASS_en_la_pila_bloquea",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F01 un estado distinto de PASS en la pila bloquea",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 3,
+   "requisitos_asociados": [
+    "H07R-04-009",
+    "H07R2-02-003"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F02_cada_comprobacion_obligatoria_de_la_etapa_A_es_necesaria",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F02_cada_comprobacion_obligatoria_de_la_etapa_A_es_necesaria",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F02 cada comprobacion obligatoria de la etapa A es necesaria",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.001,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 4,
+   "requisitos_asociados": [
+    "H07R2-02-002"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F02_cualquier_estado_no_pass_en_cualquier_comprobacion_deniega",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F02_cualquier_estado_no_pass_en_cualquier_comprobacion_deniega",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F02 cualquier estado no pass en cualquier comprobacion deniega",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 3,
+   "requisitos_asociados": [
+    "H07R2-02-004"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F02_el_contexto_de_cada_campo_debe_coincidir",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F02_el_contexto_de_cada_campo_debe_coincidir",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F02 el contexto de cada campo debe coincidir",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.001,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 3,
+   "requisitos_asociados": [
+    "H07R2-02-001",
+    "H07R2-02-005"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F02_expected_incompleto_o_ausente_rechazado",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F02_expected_incompleto_o_ausente_rechazado",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F02 expected incompleto o ausente rechazado",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 5,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 3,
+   "requisitos_asociados": [
+    "H07R2-02-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F02_informe_sin_sello_modificado_o_futuro_o_antiguo",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F02_informe_sin_sello_modificado_o_futuro_o_antiguo",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F02 informe sin sello modificado o futuro o antiguo",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 4,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 4,
+   "requisitos_asociados": [
+    "H07R2-02-004"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F02_secciones_vacias_rechazadas",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F02_secciones_vacias_rechazadas",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F02 secciones vacias rechazadas",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 2,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 3,
+   "requisitos_asociados": [
+    "H07R2-02-002"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F03_aislamiento_solo_pasa_si_la_red_se_observa_sin_ruta_por_defecto",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F03_aislamiento_solo_pasa_si_la_red_se_observa_sin_ruta_por_defecto",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F03 aislamiento solo pasa si la red se observa sin ruta por defecto",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 2,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 2,
+   "requisitos_asociados": [
+    "H07R-04-010",
+    "H07R2-03-004"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F03_el_perfil_experimental_ignora_una_exencion_valida",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F03_el_perfil_experimental_ignora_una_exencion_valida",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F03 el perfil experimental ignora una exencion valida",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 4,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "positiva",
+   "lineas": 6,
+   "requisitos_asociados": [
+    "H07R-04-010",
+    "H07R2-03-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::base_completa_autoriza",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_base_completa_autoriza",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "base completa autoriza",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 2,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "positiva",
+   "lineas": 1,
+   "requisitos_asociados": [],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::cada_defecto_se_detecta",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_cada_defecto_se_detecta",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "cada defecto se detecta",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.098,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": true,
+   "escribe_archivos": false,
+   "tipo_prueba": "positiva",
+   "lineas": 11,
+   "requisitos_asociados": [
+    "H07R2-04-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [
+    "loopback"
+   ],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::config_valida_en_ambas_fases",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_config_valida_en_ambas_fases",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "config valida en ambas fases",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.008,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "positiva",
+   "lineas": 2,
+   "requisitos_asociados": [
+    "H07R2-04-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::sin_modificar_la_config_global",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_sin_modificar_la_config_global",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "sin modificar la config global",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.006,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": true,
+   "tipo_prueba": "negativa",
+   "lineas": 4,
+   "requisitos_asociados": [
+    "H07R2-04-003"
+   ],
+   "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
+   "dependencias": [
+    "escritura de archivos"
+   ],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::una_sola_seccion_agent_conserva_run_budget_y_detecta_duplicado",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_una_sola_seccion_agent_conserva_run_budget_y_detecta_duplicado",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "una sola seccion agent conserva run budget y detecta duplicado",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.004,
+   "mensaje": "",
+   "n_asserts": 3,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "positiva",
+   "lineas": 3,
+   "requisitos_asociados": [
+    "H07R2-04-002"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F06_cierre_ordenado_normal_deja_estado_cerrado_y_permite_la_siguiente_ejecucion",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F06_cierre_ordenado_normal_deja_estado_cerrado_y_permite_la_siguiente_ejecucion",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F06 cierre ordenado normal deja estado cerrado y permite la siguiente ejecucion",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 3.949,
+   "mensaje": "",
+   "n_asserts": 5,
+   "usa_mock": false,
+   "proceso_real": true,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "positiva",
+   "lineas": 9,
+   "requisitos_asociados": [
+    "H07R2-05-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [
+    "proceso real"
+   ],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F06_durante_el_cierre_las_peticiones_nuevas_se_rechazan",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F06_durante_el_cierre_las_peticiones_nuevas_se_rechazan",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F06 durante el cierre las peticiones nuevas se rechazan",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.676,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": true,
+   "escribe_archivos": true,
+   "tipo_prueba": "negativa",
+   "lineas": 13,
+   "requisitos_asociados": [
+    "H07R2-05-001"
+   ],
+   "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
+   "dependencias": [
+    "loopback",
+    "escritura de archivos"
+   ],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F06_si_no_cierra_se_finaliza_solo_el_proceso_propio_y_se_registra",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F06_si_no_cierra_se_finaliza_solo_el_proceso_propio_y_se_registra",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F06 si no cierra se finaliza solo el proceso propio y se registra",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 1.314,
+   "mensaje": "",
+   "n_asserts": 3,
+   "usa_mock": false,
+   "proceso_real": true,
+   "red_loopback": false,
+   "escribe_archivos": true,
+   "tipo_prueba": "negativa",
+   "lineas": 3,
+   "requisitos_asociados": [
+    "H07R2-05-001"
+   ],
+   "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
+   "dependencias": [
+    "proceso real",
+    "escritura de archivos"
+   ],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F06_un_lector_concurrente_no_provoca_la_detencion_segura_del_proxy",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F06_un_lector_concurrente_no_provoca_la_detencion_segura_del_proxy",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "Regresion del defecto hallado en HMA-07R2: en Windows un lector del estado podia impedir el os.replace y el proxy se auto-cancelaba ('fallo_al_guardar_estado'); el vigilante tambien abortaba por 'estado ilegible'.",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 4.266,
+   "mensaje": "",
+   "n_asserts": 3,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": true,
+   "escribe_archivos": true,
+   "tipo_prueba": "negativa",
+   "lineas": 20,
+   "requisitos_asociados": [
+    "H07R2-05-001",
+    "H07R2-05-004"
+   ],
+   "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
+   "dependencias": [
+    "loopback",
+    "escritura de archivos"
+   ],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F07_digest_incorrecto_o_pid_ajeno_impide_arrancar",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F07_digest_incorrecto_o_pid_ajeno_impide_arrancar",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F07 digest incorrecto o pid ajeno impide arrancar",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.549,
+   "mensaje": "",
+   "n_asserts": 2,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 3,
+   "requisitos_asociados": [
+    "H07R2-05-002"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F07_estricto_completo_arranca_y_declara_sus_controles",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F07_estricto_completo_arranca_y_declara_sus_controles",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F07 estricto completo arranca y declara sus controles",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 2.023,
+   "mensaje": "",
+   "n_asserts": 3,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "positiva",
+   "lineas": 10,
+   "requisitos_asociados": [
+    "H07R2-05-002"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::F07_modo_estricto_exige_digest_pid_y_herramientas",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_F07_modo_estricto_exige_digest_pid_y_herramientas",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "F07 modo estricto exige digest pid y herramientas",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 1.817,
+   "mensaje": "",
+   "n_asserts": 2,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "positiva",
+   "lineas": 9,
+   "requisitos_asociados": [
+    "H07R2-05-002"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::formato_desconocido_o_vacio_no_es_evidencia",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_formato_desconocido_o_vacio_no_es_evidencia",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "formato desconocido o vacio no es evidencia",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 2,
+   "requisitos_asociados": [
+    "H07R2-03-004"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::ipv6_por_defecto_es_warn_aunque_ipv4_este_cortada",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_ipv6_por_defecto_es_warn_aunque_ipv4_este_cortada",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "ipv6 por defecto es warn aunque ipv4 este cortada",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "positiva",
+   "lineas": 1,
+   "requisitos_asociados": [
+    "H07R2-03-004"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::no_modifica_nada",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_no_modifica_nada",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "no modifica nada",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 5,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 2,
+   "requisitos_asociados": [
+    "H07R2-10-003"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::observe_acepta_un_ejecutor_sintetico",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_observe_acepta_un_ejecutor_sintetico",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "observe acepta un ejecutor sintetico",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "positiva",
+   "lineas": 1,
+   "requisitos_asociados": [],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::ruta_por_defecto_activa_es_warn",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_ruta_por_defecto_activa_es_warn",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "ruta por defecto activa es warn",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 2,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "positiva",
+   "lineas": 1,
+   "requisitos_asociados": [
+    "H07R2-03-004"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::sin_ruta_por_defecto_pasa_y_la_persistente_no_cuenta",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_sin_ruta_por_defecto_pasa_y_la_persistente_no_cuenta",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "sin ruta por defecto pasa y la persistente no cuenta",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 1,
+   "requisitos_asociados": [
+    "H07R2-03-004"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::asignacion_sin_repeticiones_y_sin_puertos_reservados",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_asignacion_sin_repeticiones_y_sin_puertos_reservados",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "asignacion sin repeticiones y sin puertos reservados",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.008,
+   "mensaje": "",
+   "n_asserts": 2,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 2,
+   "requisitos_asociados": [
+    "H07R2-06-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::las_dos_suites_pasan_ejecutadas_a_la_vez",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_las_dos_suites_pasan_ejecutadas_a_la_vez",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "Prueba real de independencia: ambas suites en PARALELO (antes colisionaban 11581/11582). Cada una con su propio proceso y puertos efimeros.",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 26.508,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": true,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "positiva",
+   "lineas": 5,
+   "requisitos_asociados": [
+    "H07R2-06-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [
+    "proceso real"
+   ],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_hma07r2::las_suites_no_usan_puertos_fijos_ni_comparten_rangos",
+   "archivo": "adapters/test_hma07r2.py",
+   "funcion": "test_las_suites_no_usan_puertos_fijos_ni_comparten_rangos",
+   "componente": "HMA-07R2 regresiones F01-F07/T01",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "las suites no usan puertos fijos ni comparten rangos",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.001,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": false,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 4,
+   "requisitos_asociados": [
+    "H07R2-06-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [],
+   "comprueba_condicion_real_o_simulada": "REAL (funcion/proceso propio)"
+  },
+  {
+   "id": "test_integrado_simulado::config_candidata_invalida_no_llega_al_preflight",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_config_candidata_invalida_no_llega_al_preflight",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "config candidata invalida no llega al preflight",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.002,
+   "mensaje": "",
+   "n_asserts": 2,
+   "usa_mock": true,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 5,
+   "requisitos_asociados": [
+    "H07R2-02-007",
+    "H07R2-08-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [
+    "mock/simulacion"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::dos_ejecuciones_tienen_run_id_y_archivo_distintos",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_dos_ejecuciones_tienen_run_id_y_archivo_distintos",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "dos ejecuciones tienen run id y archivo distintos",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.036,
+   "mensaje": "",
+   "n_asserts": 1,
+   "usa_mock": true,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 2,
+   "requisitos_asociados": [
+    "H07R-04-011",
+    "H07R2-02-005",
+    "H07R2-08-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [
+    "mock/simulacion"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::flujo_correcto_autoriza_con_preflight_de_esta_ejecucion",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_flujo_correcto_autoriza_con_preflight_de_esta_ejecucion",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "flujo correcto autoriza con preflight de esta ejecucion",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.01,
+   "mensaje": "",
+   "n_asserts": 3,
+   "usa_mock": true,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "positiva",
+   "lineas": 2,
+   "requisitos_asociados": [
+    "H07R2-08-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [
+    "mock/simulacion"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::informe_anterior_al_lanzamiento_deniega",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_informe_anterior_al_lanzamiento_deniega",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "informe anterior al lanzamiento deniega",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.009,
+   "mensaje": "",
+   "n_asserts": 2,
+   "usa_mock": true,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 1,
+   "requisitos_asociados": [
+    "H07R-04-011",
+    "H07R2-02-006",
+    "H07R2-08-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [
+    "mock/simulacion"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::informe_de_otra_ejecucion_deniega",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_informe_de_otra_ejecucion_deniega",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "informe de otra ejecucion deniega",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.011,
+   "mensaje": "",
+   "n_asserts": 2,
+   "usa_mock": true,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 1,
+   "requisitos_asociados": [
+    "H07R-04-011",
+    "H07R2-02-005",
+    "H07R2-08-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [
+    "mock/simulacion"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::red_con_aviso_deniega_sin_exencion_posible",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_red_con_aviso_deniega_sin_exencion_posible",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "red con aviso deniega sin exencion posible",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.011,
+   "mensaje": "",
+   "n_asserts": 2,
+   "usa_mock": true,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": true,
+   "tipo_prueba": "negativa",
+   "lineas": 2,
+   "requisitos_asociados": [
+    "H07R2-03-004",
+    "H07R2-08-001"
+   ],
+   "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
+   "dependencias": [
+    "mock/simulacion",
+    "escritura de archivos"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::sin_informe_de_esta_ejecucion_deniega_y_no_reutiliza_un_historico",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_sin_informe_de_esta_ejecucion_deniega_y_no_reutiliza_un_historico",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "sin informe de esta ejecucion deniega y no reutiliza un historico",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.005,
+   "mensaje": "",
+   "n_asserts": 2,
+   "usa_mock": true,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 3,
+   "requisitos_asociados": [
+    "H07R-04-011",
+    "H07R2-02-006",
+    "H07R2-02-007",
+    "H07R2-08-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [
+    "mock/simulacion"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::subproceso_con_codigo_invalido_deniega",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_subproceso_con_codigo_invalido_deniega",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "subproceso con codigo invalido deniega",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.005,
+   "mensaje": "",
+   "n_asserts": 2,
+   "usa_mock": true,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 1,
+   "requisitos_asociados": [
+    "H07R-04-011",
+    "H07R2-02-006",
+    "H07R2-08-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [
+    "mock/simulacion"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::cancelacion_por_archivo_y_cierre",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_cancelacion_por_archivo_y_cierre",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "cancelacion por archivo y cierre",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 5.921,
+   "mensaje": "",
+   "n_asserts": 4,
+   "usa_mock": true,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": true,
+   "tipo_prueba": "positiva",
+   "lineas": 7,
+   "requisitos_asociados": [
+    "H07R2-05-001",
+    "H07R2-08-001"
+   ],
+   "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
+   "dependencias": [
+    "mock/simulacion",
+    "escritura de archivos"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::ciclo_completo_normal",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_ciclo_completo_normal",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "ciclo completo normal",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 1.935,
+   "mensaje": "",
+   "n_asserts": 13,
+   "usa_mock": true,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": true,
+   "tipo_prueba": "positiva",
+   "lineas": 16,
+   "requisitos_asociados": [
+    "H07R2-05-001",
+    "H07R2-08-001"
+   ],
+   "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
+   "dependencias": [
+    "mock/simulacion",
+    "escritura de archivos"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::el_lanzador_real_usa_los_mismos_controles",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_el_lanzador_real_usa_los_mismos_controles",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "el lanzador real usa los mismos controles",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.0,
+   "mensaje": "",
+   "n_asserts": 3,
+   "usa_mock": true,
+   "proceso_real": true,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 4,
+   "requisitos_asociados": [
+    "H07R2-02-007",
+    "H07R2-05-005",
+    "H07R2-08-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [
+    "proceso real",
+    "mock/simulacion"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::etapa_B_deniega_si_faltan_controles_o_hay_ruta_o_run_id_ajeno",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_etapa_B_deniega_si_faltan_controles_o_hay_ruta_o_run_id_ajeno",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "etapa B deniega si faltan controles o hay ruta o run id ajeno",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 3.988,
+   "mensaje": "",
+   "n_asserts": 5,
+   "usa_mock": true,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 10,
+   "requisitos_asociados": [
+    "H07R2-05-002",
+    "H07R2-08-001",
+    "H07R2-08-004"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [
+    "mock/simulacion"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::herramienta_no_autorizada_cancela_y_el_cierre_es_ordenado",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_herramienta_no_autorizada_cancela_y_el_cierre_es_ordenado",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "herramienta no autorizada cancela y el cierre es ordenado",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 5.926,
+   "mensaje": "",
+   "n_asserts": 6,
+   "usa_mock": true,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 7,
+   "requisitos_asociados": [
+    "H07R2-05-001",
+    "H07R2-08-001",
+    "H07R2-08-004"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [
+    "mock/simulacion"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::plazo_total_agotado",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_plazo_total_agotado",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "plazo total agotado",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 8.508,
+   "mensaje": "",
+   "n_asserts": 3,
+   "usa_mock": true,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": false,
+   "tipo_prueba": "positiva",
+   "lineas": 6,
+   "requisitos_asociados": [
+    "H07R2-05-001",
+    "H07R2-08-001"
+   ],
+   "condiciones_iniciales": "datos sinteticos en memoria",
+   "dependencias": [
+    "mock/simulacion"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::proveedor_caido_cuenta_presupuesto_y_no_hay_fallback",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_proveedor_caido_cuenta_presupuesto_y_no_hay_fallback",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "proveedor caido cuenta presupuesto y no hay fallback",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 4.282,
+   "mensaje": "",
+   "n_asserts": 3,
+   "usa_mock": true,
+   "proceso_real": true,
+   "red_loopback": true,
+   "escribe_archivos": false,
+   "tipo_prueba": "negativa",
+   "lineas": 14,
+   "requisitos_asociados": [
+    "H07R2-05-003",
+    "H07R2-08-001"
+   ],
+   "condiciones_iniciales": "servidor simulado loopback",
+   "dependencias": [
+    "proceso real",
+    "mock/simulacion",
+    "loopback"
+   ],
+   "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
+  },
+  {
+   "id": "test_integrado_simulado::restauracion_tras_excepcion_durante_la_ejecucion",
+   "archivo": "multiagent_research/test_integrado_simulado.py",
+   "funcion": "test_restauracion_tras_excepcion_durante_la_ejecucion",
+   "componente": "simulacion integrada (MOCK)",
+   "tipo_ejecucion": "unittest",
+   "objetivo": "restauracion tras excepcion durante la ejecucion",
+   "resultado_esperado": "PASS",
+   "resultado_observado": "PASS",
+   "duracion_s": 0.002,
+   "mensaje": "",
+   "n_asserts": 2,
+   "usa_mock": true,
+   "proceso_real": false,
+   "red_loopback": false,
+   "escribe_archivos": true,
+   "tipo_prueba": "positiva",
+   "lineas": 6,
+   "requisitos_asociados": [
+    "H07R2-04-003",
+    "H07R2-08-001"
+   ],
+   "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
+   "dependencias": [
+    "mock/simulacion",
     "escritura de archivos"
    ],
    "comprueba_condicion_real_o_simulada": "SIMULADA (MOCK)"
@@ -522,7 +1853,7 @@
    "objetivo": "01 valido",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.01,
+   "duracion_s": 0.025,
    "mensaje": "",
    "n_asserts": 6,
    "usa_mock": true,
@@ -549,7 +1880,7 @@
    "objetivo": "02 json invalido",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.008,
+   "duracion_s": 0.01,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": true,
@@ -576,7 +1907,7 @@
    "objetivo": "03 incompleto esquema",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.009,
+   "duracion_s": 0.008,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": true,
@@ -603,7 +1934,7 @@
    "objetivo": "03b sin evento result",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.007,
+   "duracion_s": 0.008,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": true,
@@ -657,7 +1988,7 @@
    "objetivo": "05 error de proceso",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.011,
+   "duracion_s": 0.008,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": true,
@@ -684,7 +2015,7 @@
    "objetivo": "05b result con error",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.008,
+   "duracion_s": 0.009,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": true,
@@ -820,7 +2151,7 @@
    "objetivo": "09 interrupcion",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.008,
+   "duracion_s": 0.009,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": true,
@@ -874,7 +2205,7 @@
    "objetivo": "11 concurrencia",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.113,
+   "duracion_s": 0.142,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": true,
@@ -929,7 +2260,7 @@
    "objetivo": "13 comando seguro y salida es dato",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.009,
+   "duracion_s": 0.01,
    "mensaje": "",
    "n_asserts": 10,
    "usa_mock": true,
@@ -957,7 +2288,7 @@
    "objetivo": "14 runner real timeout y limite",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 3.679,
+   "duracion_s": 3.767,
    "mensaje": "",
    "n_asserts": 3,
    "usa_mock": true,
@@ -1053,7 +2384,7 @@
    "objetivo": "no inicia escalon en hold",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.202,
+   "duracion_s": 0.201,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": false,
@@ -1076,7 +2407,7 @@
    "objetivo": "normal sin cancelacion",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.403,
+   "duracion_s": 0.404,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": false,
@@ -1125,7 +2456,7 @@
    "objetivo": "entorno hacia hermes sin proveedores",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.107,
+   "duracion_s": 0.105,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": true,
@@ -1151,7 +2482,7 @@
    "objetivo": "payload efectivo cero herramientas y no ejecuta",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 3.492,
+   "duracion_s": 3.708,
    "mensaje": "",
    "n_asserts": 6,
    "usa_mock": true,
@@ -1188,7 +2519,8 @@
    "tipo_prueba": "positiva",
    "lineas": 5,
    "requisitos_asociados": [
-    "H07R-05-002"
+    "H07R-05-002",
+    "H07R2-04-002"
    ],
    "condiciones_iniciales": "datos sinteticos en memoria",
    "dependencias": [],
@@ -1263,7 +2595,8 @@
    "tipo_prueba": "positiva",
    "lineas": 3,
    "requisitos_asociados": [
-    "H07R-05-001"
+    "H07R-05-001",
+    "H07R2-04-002"
    ],
    "condiciones_iniciales": "datos sinteticos en memoria",
    "dependencias": [],
@@ -1278,7 +2611,7 @@
    "objetivo": "plugins desactivados y sin reinstalacion",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.004,
+   "duracion_s": 0.006,
    "mensaje": "",
    "n_asserts": 3,
    "usa_mock": false,
@@ -1303,7 +2636,7 @@
    "objetivo": "precedencia del overlay sobre la base",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.004,
+   "duracion_s": 0.005,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": false,
@@ -1328,7 +2661,7 @@
    "objetivo": "recuperacion tras cierre brusco",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.005,
+   "duracion_s": 0.012,
    "mensaje": "",
    "n_asserts": 3,
    "usa_mock": false,
@@ -1338,7 +2671,8 @@
    "tipo_prueba": "negativa",
    "lineas": 4,
    "requisitos_asociados": [
-    "H07R-05-003"
+    "H07R-05-003",
+    "H07R2-04-003"
    ],
    "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
    "dependencias": [
@@ -1355,7 +2689,7 @@
    "objetivo": "restauracion normal identica",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.007,
+   "duracion_s": 0.008,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": false,
@@ -1365,7 +2699,8 @@
    "tipo_prueba": "positiva",
    "lineas": 4,
    "requisitos_asociados": [
-    "H07R-05-003"
+    "H07R-05-003",
+    "H07R2-04-003"
    ],
    "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
    "dependencias": [
@@ -1382,7 +2717,7 @@
    "objetivo": "restauracion tras cancelacion",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.003,
+   "duracion_s": 0.004,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": false,
@@ -1392,7 +2727,8 @@
    "tipo_prueba": "positiva",
    "lineas": 6,
    "requisitos_asociados": [
-    "H07R-05-003"
+    "H07R-05-003",
+    "H07R2-04-003"
    ],
    "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
    "dependencias": [
@@ -1419,7 +2755,8 @@
    "tipo_prueba": "negativa",
    "lineas": 6,
    "requisitos_asociados": [
-    "H07R-05-003"
+    "H07R-05-003",
+    "H07R2-04-003"
    ],
    "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
    "dependencias": [
@@ -1436,7 +2773,7 @@
    "objetivo": "validacion efectiva detecta defectos",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.006,
+   "duracion_s": 0.007,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": false,
@@ -1750,7 +3087,7 @@
    "objetivo": "contexto diferido y erroneo",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.301,
+   "duracion_s": 0.594,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": true,
@@ -1779,7 +3116,7 @@
    "objetivo": "digest incorrecto bloquea",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.125,
+   "duracion_s": 0.295,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": true,
@@ -1807,7 +3144,7 @@
    "objetivo": "otro modelo cargado bloquea",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.126,
+   "duracion_s": 0.284,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": true,
@@ -1835,7 +3172,7 @@
    "objetivo": "pid ajeno bloquea",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.125,
+   "duracion_s": 0.281,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": false,
@@ -1889,7 +3226,7 @@
    "objetivo": "puerto principal rechazado y entorno incorrecto",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 2.201,
+   "duracion_s": 2.341,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": false,
@@ -1915,7 +3252,7 @@
    "objetivo": "puertos libres",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.015,
+   "duracion_s": 0.022,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": false,
@@ -1964,7 +3301,7 @@
    "objetivo": "el entorno hma07 no se ha modificado desde el incidente",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.247,
+   "duracion_s": 0.353,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": false,
@@ -2035,7 +3372,7 @@
    "objetivo": "preflight bloquea un home nuevo o hma07",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.132,
+   "duracion_s": 0.321,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": false,
@@ -2058,7 +3395,7 @@
    "objetivo": "preflight no convierte network en pass",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.138,
+   "duracion_s": 0.285,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": false,
@@ -2081,7 +3418,7 @@
    "objetivo": "cancelacion de una solicitud en cola y de la activa",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 2.939,
+   "duracion_s": 2.93,
    "mensaje": "",
    "n_asserts": 4,
    "usa_mock": true,
@@ -2091,7 +3428,8 @@
    "tipo_prueba": "positiva",
    "lineas": 7,
    "requisitos_asociados": [
-    "H07R-08-005"
+    "H07R-08-005",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
    "dependencias": [
@@ -2109,7 +3447,7 @@
    "objetivo": "cierre ordenado marca cerrado y termina el proceso",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 5.79,
+   "duracion_s": 5.821,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": true,
@@ -2119,7 +3457,8 @@
    "tipo_prueba": "positiva",
    "lineas": 2,
    "requisitos_asociados": [
-    "H07R-08-006"
+    "H07R-08-006",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
    "dependencias": [
@@ -2137,7 +3476,7 @@
    "objetivo": "digest incorrecto rechaza el arranque y correcto arranca",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.759,
+   "duracion_s": 0.832,
    "mensaje": "",
    "n_asserts": 3,
    "usa_mock": true,
@@ -2147,7 +3486,8 @@
    "tipo_prueba": "negativa",
    "lineas": 3,
    "requisitos_asociados": [
-    "H07R-08-002"
+    "H07R-08-002",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "datos sinteticos en memoria",
    "dependencias": [
@@ -2174,7 +3514,8 @@
    "tipo_prueba": "negativa",
    "lineas": 2,
    "requisitos_asociados": [
-    "H07R-08-009"
+    "H07R-08-009",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "servidor simulado loopback",
    "dependencias": [
@@ -2192,7 +3533,7 @@
    "objetivo": "estado sucio no reinicia el presupuesto",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.316,
+   "duracion_s": 0.32,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": true,
@@ -2202,7 +3543,8 @@
    "tipo_prueba": "negativa",
    "lineas": 3,
    "requisitos_asociados": [
-    "H07R-08-006"
+    "H07R-08-006",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
    "dependencias": [
@@ -2220,7 +3562,7 @@
    "objetivo": "fallo al escribir evidencia detiene de forma segura",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 1.815,
+   "duracion_s": 1.854,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": true,
@@ -2230,7 +3572,8 @@
    "tipo_prueba": "positiva",
    "lineas": 4,
    "requisitos_asociados": [
-    "H07R-08-004"
+    "H07R-08-004",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "fixtures sinteticas en directorio temporal",
    "dependencias": [
@@ -2248,7 +3591,7 @@
    "objetivo": "fallo al guardar estado detiene de forma segura",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 1.009,
+   "duracion_s": 1.02,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": true,
@@ -2258,7 +3601,8 @@
    "tipo_prueba": "positiva",
    "lineas": 3,
    "requisitos_asociados": [
-    "H07R-08-004"
+    "H07R-08-004",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "datos sinteticos en memoria",
    "dependencias": [
@@ -2275,7 +3619,7 @@
    "objetivo": "herramienta no autorizada se rechaza y cancela",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 1.482,
+   "duracion_s": 1.536,
    "mensaje": "",
    "n_asserts": 6,
    "usa_mock": true,
@@ -2285,7 +3629,8 @@
    "tipo_prueba": "negativa",
    "lineas": 6,
    "requisitos_asociados": [
-    "H07R-08-008"
+    "H07R-08-008",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "datos sinteticos en memoria",
    "dependencias": [
@@ -2302,7 +3647,7 @@
    "objetivo": "modelo de la respuesta distinto cancela el experimento",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 1.933,
+   "duracion_s": 1.949,
    "mensaje": "",
    "n_asserts": 3,
    "usa_mock": true,
@@ -2312,7 +3657,8 @@
    "tipo_prueba": "positiva",
    "lineas": 3,
    "requisitos_asociados": [
-    "H07R-08-002"
+    "H07R-08-002",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "datos sinteticos en memoria",
    "dependencias": [
@@ -2329,7 +3675,7 @@
    "objetivo": "pid del upstream ajeno rechaza",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.812,
+   "duracion_s": 0.646,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": true,
@@ -2339,7 +3685,8 @@
    "tipo_prueba": "negativa",
    "lineas": 3,
    "requisitos_asociados": [
-    "H07R-08-003"
+    "H07R-08-003",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "datos sinteticos en memoria",
    "dependencias": [
@@ -2356,7 +3703,7 @@
    "objetivo": "si el proxy desaparece no hay continuacion directa",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 2.378,
+   "duracion_s": 2.401,
    "mensaje": "",
    "n_asserts": 3,
    "usa_mock": true,
@@ -2366,7 +3713,8 @@
    "tipo_prueba": "negativa",
    "lineas": 3,
    "requisitos_asociados": [
-    "H07R-08-007"
+    "H07R-08-007",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "datos sinteticos en memoria",
    "dependencias": [
@@ -2383,7 +3731,7 @@
    "objetivo": "terminacion inesperada deja estado activo y no se reinicia",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 1.394,
+   "duracion_s": 1.344,
    "mensaje": "",
    "n_asserts": 4,
    "usa_mock": true,
@@ -2393,7 +3741,8 @@
    "tipo_prueba": "negativa",
    "lineas": 5,
    "requisitos_asociados": [
-    "H07R-08-006"
+    "H07R-08-006",
+    "H07R2-05-003"
    ],
    "condiciones_iniciales": "datos sinteticos en memoria",
    "dependencias": [
@@ -2410,7 +3759,7 @@
    "objetivo": "escritura atomica y relectura",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.347,
+   "duracion_s": 0.53,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": false,
@@ -2437,7 +3786,7 @@
    "objetivo": "estado nuevo coherente",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.321,
+   "duracion_s": 0.536,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": false,
@@ -2462,7 +3811,7 @@
    "objetivo": "etapa actual no puede estar completada",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.32,
+   "duracion_s": 0.559,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": false,
@@ -2485,7 +3834,7 @@
    "objetivo": "faltan campos",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.343,
+   "duracion_s": 0.505,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": false,
@@ -2510,7 +3859,7 @@
    "objetivo": "operacion completada y pendiente a la vez se detecta",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.351,
+   "duracion_s": 0.532,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": false,
@@ -2535,7 +3884,7 @@
    "objetivo": "Datos SINTETICOS en un directorio temporal: un cierre brusco deja un .tmp truncado; el estado vigente sigue siendo valido y la siguiente escritura lo reemplaza.",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.378,
+   "duracion_s": 0.546,
    "mensaje": "",
    "n_asserts": 4,
    "usa_mock": false,
@@ -2562,7 +3911,7 @@
    "objetivo": "una lista historica no reanuda una tarea completada",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.318,
+   "duracion_s": 0.538,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": false,
@@ -2587,7 +3936,7 @@
    "objetivo": "videos no pendientes ni B08 a B11",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.64,
+   "duracion_s": 1.099,
    "mensaje": "",
    "n_asserts": 2,
    "usa_mock": false,
@@ -2612,7 +3961,7 @@
    "objetivo": "zona horaria obligatoria",
    "resultado_esperado": "PASS",
    "resultado_observado": "PASS",
-   "duracion_s": 0.314,
+   "duracion_s": 0.527,
    "mensaje": "",
    "n_asserts": 1,
    "usa_mock": false,

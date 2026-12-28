@@ -16,3 +16,19 @@ Commit auditado: el primero de la rama `review/hma07r-preflight-safety` (impleme
 ## Lo que no es un hallazgo (observado y descartado)
 - `hma_real.py` no se ejecutó: sus atributos externos (`Sampler.ext/seen`, `MemGuard.min_avail`, `ConfigGuard.identical`, `ch.ALLOWED_ROOTS`) existen (comprobado por lectura); eso **no** sustituye a una ejecución (RUNTIME_NOT_TESTED).
 - Las tres consultas `GET /v1/models/mock-model` rechazadas siguen clasificadas PROTECTION_WORKED/COMPATIBILITY_WARNING.
+
+## Estado tras HMA-07R2 (2026-12-27) — ver `HMA07R2_HALLAZGOS.csv`
+| ID | Estado | Corrección (commit `HMA-07R2: cierre de hallazgos…`) |
+|---|---|---|
+| F01 | CERRADO | ids obligatorios de la pila por puertos, run_id, rechazo de vacío/ajeno |
+| F02 | CERRADO | `REQUIRED_CTX` completo + `REQUIRED_A` por sección + informe sellado |
+| F03 | MITIGADO (alcance HMA-08A/B); rediseño DEFERRED | perfil experimental sin exenciones; red observada, no declarada |
+| F04 | CERRADO | informe por run_id, código de salida, integridad, posterior al lanzamiento |
+| F05 | CERRADO | `validate_effective` con lista blanca y 20 comprobaciones |
+| F06 | CERRADO | `--close-file` + `finish_proxy` |
+| F07 | CERRADO | `--strict` (exit 6) y controles exigidos en la etapa B |
+| T01 | CERRADO | puertos efímeros; suites en paralelo y en orden inverso |
+| D01 (nuevo) | CERRADO | guardado del estado con cerrojo y reintentos; lectura con reintentos (el defecto se encontró al repetir una prueba intermitente) |
+| G01 | DECIDIDO | caso invalidado para evaluación ciega; nuevo caso obligatorio antes de HMA-08B |
+| G02 | DECIDIDO | B11: `PUBLIC_HISTORICAL_BENCHMARK` / `NOT_VALID_FOR_FUTURE_BLIND_EVALUATION` |
+Los cierres son `UNIT_TEST`/`MOCK_VERIFIED`. Siguen **RUNTIME_NOT_TESTED**: `hma_real.py` extremo a extremo, *tool calling* real de qwen3.5:9b, importación de plugins y comportamiento de Hermes sin red.

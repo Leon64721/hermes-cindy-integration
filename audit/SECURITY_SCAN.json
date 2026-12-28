@@ -1,10 +1,10 @@
 {
  "referencia": "--worktree",
- "fecha": "2026-12-27T17:15:13-0500",
- "archivos_escaneados": 1022,
+ "fecha": "2026-12-27T20:23:47-0500",
+ "archivos_escaneados": 1036,
  "resumen": {
   "MEDIUM/CORREO_ELECTRONICO": 2,
-  "LOW/IDENTIFICADOR_DE_SESION": 335,
+  "LOW/IDENTIFICADOR_DE_SESION": 338,
   "LOW/REFERENCIA_OCULTA_DE_EXPERIMENTO": 13,
   "LOW/RUTA_PROYECTO_ABSOLUTA": 27,
   "LOW/RUTA_USUARIO_WINDOWS": 34
@@ -3223,6 +3223,37 @@
   {
    "categoria": "IDENTIFICADOR_DE_SESION",
    "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_5b9fa3ad/result.json",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    12
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_5b9fa3ad/stderr.log",
+   "ocurrencias": 2,
+   "lineas_aprox": [
+    1,
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
+   "archivo": "audit/tasks/REG_5b9fa3ad/stdout.jsonl",
+   "ocurrencias": 1,
+   "lineas_aprox": [
+    3
+   ],
+   "accion": "sintetico; revisar si identifica una sesion real"
+  },
+  {
+   "categoria": "IDENTIFICADOR_DE_SESION",
+   "gravedad": "LOW",
    "archivo": "audit/tasks/REG_a1c1b6a2/result.json",
    "ocurrencias": 1,
    "lineas_aprox": [
@@ -3832,8 +3863,8 @@
    "archivo": "reports/PREFLIGHT_v2_ultimo.json",
    "ocurrencias": 2,
    "lineas_aprox": [
-    63,
-    139
+    65,
+    141
    ],
    "accion": "sustituir por rutas relativas en codigo (portabilidad)"
   },
@@ -4230,7 +4261,7 @@
    "archivo": "reports/PREFLIGHT_v2_ultimo.json",
    "ocurrencias": 1,
    "lineas_aprox": [
-    31
+    33
    ],
    "accion": "sustituir por variables/rutas relativas en documentos publicos (revela nombre de usuario)"
   },

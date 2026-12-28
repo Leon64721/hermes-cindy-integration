@@ -4,7 +4,9 @@
  "referencia_sha256": "cef44abdf7ead1cb7f568605ef4141448e7a10f8e7e6f36b6f6d4c2bc82a7c43",
  "caso_publico_sha256": "c808f288aec63fb0e1e489fd37ca2e94041cf9e7f3f146462a4c690ee990825b",
  "publicada_en_github": "PARCIAL: el archivo de la referencia NO esta publicado, pero multiagent_research/pilot_hma08/gen_caso.py (commit 2c15d55, rama main) contiene sus errores sembrados y descripciones; permite reconstruirla",
- "estado": "COMPROMETIDA_PARA_CEGAMIENTO_PUBLICO",
+ "estado": "INVALIDADA_PARA_EVALUACION_CIEGA__CASO_PUBLICO_DE_DESARROLLO",
  "accion_requerida": "antes de HMA-08B generar un caso NUEVO (otra semilla/valores/errores) y registrar su hash; el generador nuevo se guarda solo en _ref/ (ignorado). Main no se modifica sin autorizacion expresa.",
- "detectado": "HMA-07R, verificacion previa a publicar la rama"
+ "detectado": "HMA-07R, verificacion previa a publicar la rama",
+ "decision_titular": "HMA-07R2 §7 (2026-12-27): el caso HMA-08 original queda INVALIDADO para evaluacion ciega y se conserva solo como caso publico de desarrollo y regresion. gen_caso.py permanece retirado de la rama de revision. No se reescribe el historial de main. No bloquea HMA-08A (prueba funcional no ciega).",
+ "antes_de_HMA-08B": "preparar un caso sintetico NUEVO con referencia independiente, no publicada y congelada (hash registrado) antes de ejecutar; no publicar generadores, parametros ni soluciones"
 }

@@ -68,3 +68,10 @@ Incidente HMA-07 documentado; proxy 16/16; regresion Hermes+proxy+MOCK PASS; pre
 - **No ejecutado**: `hma_real.py` (compat/pilot), HMA-08A/B, HMA-09. Bloqueo vigente: NETWORK (sin aislamiento de red del SO) + falta de autorización del titular. `python multiagent_research/hma_launch_gate.py compat` → DENEGADO.
 - Arranque de Cindy sin elevación: `Start-Process "C:\Program Files\Cindy\Cindy.exe"` desde PowerShell estándar (causa raíz de la elevación: no demostrada).
 - Pendiente del titular: D1 riesgo de red (V1/V2/V3), D2 destino de `hermes_home_hma07`, D3 aprobar push.
+
+---
+## Actualización 2026-12-27 (noche) — HMA-07R2
+- Rama `review/hma07r-preflight-safety` (PR #1 borrador); código HMA-07R2: `809d02e` y `72cf30a`; main intacta `2c15d55`.
+- F01/F02/F04/F05/F06/F07/T01/D01 cerrados; F03 mitigado para HMA-08A/B (sin exenciones, red observada); G01/G02 decididos. Pruebas locales 146/146; matriz 148 requisitos (114 PASS, 30 PARTIAL, 2 BLOCKED, 2 DEFERRED, 0 FAIL), verificador NO independiente.
+- Estado: `READY_FOR_USER_AUTHORIZATION_HMA08A`. **No ejecutado**: hma_real.py, HMA-08A/B, HMA-09. Procedimiento: `multiagent_research/HMA_V2_PROCEDIMIENTO.md`; preparación: `HMA_08A_PREPARACION.md`.
+- Arranque de Cindy que funcionó: `Start-Process "C:\Program Files\Cindy\Cindy.exe"` desde PowerShell estándar (causa raíz de la elevación no demostrada).

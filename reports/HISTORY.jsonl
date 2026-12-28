@@ -35,3 +35,4 @@
 {"ts": "2026-12-27", "project": "hermes", "kind": "migracion", "id": "STATE_V1_TO_V2", "status": "COMPLETED", "summary": "estado migrado a v2; v1 conservado en local/backup_private", "source": "reports/migrate_state.py"}
 {"ts": "2026-12-27T15:54:10-0500", "project": "hermes", "kind": "hito", "id": "HMA-07R", "status": "IN_PROGRESS", "summary": "auditoria integral, correcciones y revision de auditor independiente (7 brechas atendidas); sin push; sin ejecucion real", "source": "multiagent_research/HMA_07R_AUDITORIA_INTEGRAL.md"}
 {"ts": "2026-12-27T17:15:20-05:00", "event": "HMA07R_AUDIT_LOCAL_COMPLETE", "status": "INFO", "detail": "97/97 pruebas; 99 requisitos (PASS 68, PARTIAL 25, FAIL 4, BLOCKED 2); hallazgos F01-F07,T01,G01 registrados; push de rama pendiente de confirmacion del titular"}
+{"ts": "2026-12-27T20:29:15-05:00", "evento": "HMA-07R2 cerrado", "status": "READY_FOR_USER_AUTHORIZATION_HMA08A", "commit_codigo": "809d02e"}

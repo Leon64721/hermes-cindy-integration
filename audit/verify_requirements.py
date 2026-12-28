@@ -11,6 +11,7 @@ def rd(p): return open(os.path.join(ROOT, p), encoding="utf-8", errors="replace"
 TI = json.load(open("audit/TEST_INVENTORY.json", encoding="utf-8")); TEST = {t["id"]: t["resultado_observado"] for t in TI["pruebas"]}
 HEAD_FILES = set(git("ls-tree", "-r", "--name-only", "HEAD").split("\n")); COMMITS = git("rev-list", "--reverse", BASE + "..HEAD").split()
 IMPL = COMMITS[0] if COMMITS else "NO_COMMIT"
+IMPL2 = (git("log", "--format=%H", "--grep=^HMA-07R2: cierre de hallazgos", BASE + "..HEAD").split() or ["PENDIENTE"])[0]   # commit de codigo de HMA-07R2
 START = time.mktime(time.strptime("2026-12-27", "%Y-%m-%d"))
 def newest(root, skip=("__pycache__", ".git")):
     n = 0
@@ -58,16 +59,29 @@ def check(c):
         if k == "state_valid":
             import state_tools as st; e = st.validate(json.load(open("reports/CURRENT_STATE.json", encoding="utf-8"))); return not e, f"errores: {e}"
         if k == "state_has_projects": d = json.load(open("reports/CURRENT_STATE.json", encoding="utf-8")); return {"hermes", "videos", "papers"} <= set(d["projects"]), "hermes/videos/papers"
-        if k in ("policy_a_empty_rejected", "policy_a_expected_incomplete_rejected", "policy_b_empty_rejected"):
-            import launch_authorization as la; now_ = time.time(); ctx = {"fase": "compat", "perfil": "p", "modelo": "m", "proxy_port": 1, "max_inference": 4, "deadline_s": 420, "config_sha256": "a"}
-            if k == "policy_b_empty_rejected": ok_, _ = la.authorize_stage_b({"fase": "compat", "generado_epoch": now_, "checks": []}, {"fase": "compat"}, now=now_); return (not ok_), "informe de pila vacio " + ("rechazado" if not ok_ else "ACEPTADO (fail-open)")
-            rep = {"contexto": ctx, "generado_epoch": now_, "secciones": {}, "detalle": {s_: [] for s_ in ("INFERENCE", "DEPENDENCIES", "DELEGATION", "NETWORK", "RESOURCES")}}
-            if k == "policy_a_empty_rejected": ok_, _ = la.authorize_stage_a(rep, dict(ctx), now=now_); return (not ok_), "secciones vacias " + ("rechazadas" if not ok_ else "ACEPTADAS (fail-open)")
-            rep["detalle"] = {s_: [{"estado": "PASS", "comprobacion": "c"}] for s_ in rep["detalle"]}; ok_, _ = la.authorize_stage_a(rep, {"fase": "compat"}, now=now_); return (not ok_), "expected incompleto " + ("rechazado" if not ok_ else "ACEPTADO (fail-open)")
-        if k == "waiver_bound_to":
-            import inspect, launch_authorization as la; return a[0] in inspect.getsource(la.waiver_digest), f"sello de la exencion incluye '{a[0]}'"
+        if k in ("policy_a_empty_rejected", "policy_a_expected_incomplete_rejected", "policy_b_empty_rejected", "orch_ignores_waiver"):
+            import launch_authorization as la; now_ = time.time(); ctx = {"fase": "compat", "perfil": "HERMES-ORCHESTRATOR", "modelo": "m", "proxy_port": 1, "max_inference": 4, "deadline_s": 420, "config_sha256": "a", "run_id": "r", "endpoint": "e"}
+            full = {s_: [{"comprobacion": c_, "estado": "PASS", "detalle": ""} for c_ in ids] for s_, ids in la.REQUIRED_A.items()}
+            mk = lambda det: la.seal_report({"contexto": dict(ctx), "generado_epoch": now_, "secciones": {s_: "PASS" for s_ in det}, "detalle": det})
+            if k == "policy_b_empty_rejected": ok_, _ = la.authorize_stage_b({"fase": "compat", "run_id": "r", "generado_epoch": now_, "checks": []}, {"fase": "compat", "run_id": "r", "ollama_port": 1, "proxy_port": 2}, now=now_); return (not ok_), "informe de pila vacio " + ("rechazado" if not ok_ else "ACEPTADO (fail-open)")
+            if k == "policy_a_empty_rejected": ok_, _ = la.authorize_stage_a(mk({s_: [] for s_ in full}), dict(ctx), now=now_); return (not ok_), "secciones vacias " + ("rechazadas" if not ok_ else "ACEPTADAS (fail-open)")
+            if k == "policy_a_expected_incomplete_rejected": ok_, _ = la.authorize_stage_a(mk(full), {"fase": "compat"}, now=now_); return (not ok_), "expected incompleto " + ("rechazado" if not ok_ else "ACEPTADO (fail-open)")
+            full["NETWORK"][0]["estado"] = "WARN"; w = {"fase": "compat", "checks": [full["NETWORK"][0]["comprobacion"]], "autorizado_por": "titular", "creado_epoch": now_, "expira_epoch": now_ + 3600, "nonce": "a1b2c3d4e5f60718", "frase": la.WAIVER_PHRASE}; w["sello"] = la.waiver_digest(w)
+            ok_, _ = la.authorize_stage_a(mk(full), dict(ctx), [w], now=now_); return (not ok_) and la.waiver_valid(w, now_), "el perfil experimental " + ("ignora" if not ok_ else "ACEPTA") + " una exencion valida"
         if k == "gate_checks_returncode":
-            src = rd("multiagent_research/hma_launch_gate.py"); return "returncode" in src.split("def run_preflight")[1].split("def evaluate")[0], "run_preflight comprueba el codigo de salida"
+            src = rd("multiagent_research/hma_launch_gate.py"); fn = src.split("def run_preflight")[1].split("def evaluate")[0]; return ("rc not in (0, 1)" in fn and "run_id" in fn and "generado_epoch" in fn), "run_preflight valida codigo de salida, run_id y marca temporal"
+        if k == "git_ancestor": return subprocess.run(["git", "merge-base", "--is-ancestor", a[0], "HEAD"]).returncode == 0, f"{a[0][:8]} es ancestro de HEAD"
+        if k == "git_log_has": return a[0] in git("log", "--format=%s", f"{BASE}..HEAD"), f"mensaje de commit con '{a[0][:40]}'"
+        if k == "inv_summary":
+            inv = json.load(open("audit/TEST_INVENTORY.json", encoding="utf-8"))["resumen"]; tot = inv["total"]; okp = inv["por_resultado"].get("PASS", 0) == tot and tot >= a[0] and not inv["orden_inverso_test_proxy_tras_hardening"]["fail"] and inv["orden_inverso_test_proxy_tras_hardening"]["casos"] == 16
+            return okp, f"{inv['por_resultado']} de {tot}; orden inverso {inv['orden_inverso_test_proxy_tras_hardening']}"
+        if k == "tests_superset_of_commit":
+            old = json.loads(git("show", f"{a[0]}:audit/TEST_INVENTORY.json")); new = json.load(open("audit/TEST_INVENTORY.json", encoding="utf-8")); o = {x["id"] for x in old["pruebas"]}; n = {x["id"] for x in new["pruebas"]}
+            return o <= n, f"{len(o)} pruebas del commit {a[0][:8]}; faltan {sorted(o - n)[:5]}"
+        if k == "csv_rows_ge": return sum(1 for _ in csv.reader(open(a[0], encoding="utf-8"))) - 1 >= a[1], f"{a[0]} con >= {a[1]} filas"
+        if k == "remote_contains":
+            out = subprocess.run(["git", "ls-remote", "origin", f"refs/heads/{a[0]}"], capture_output=True, text=True).stdout.split(); tip = out[0] if out else ""
+            return bool(tip) and subprocess.run(["git", "merge-base", "--is-ancestor", a[1], tip]).returncode == 0 and tip == git("rev-parse", "HEAD").strip(), f"remoto {a[0]} tip {tip[:8]} contiene {a[1][:8]} y es igual al HEAD local"
         if k == "no_abs_paths": bad = [f for f in a[0] if re.search(r"E:\\\\?PROYECTOS|C:\\\\?Users|LEON6", rd(f))]; return not bad, f"{len(bad)} archivos con ruta absoluta {bad}"
     except Exception as e: return False, f"{k}: excepcion {type(e).__name__}: {e}"
     return False, f"comprobacion desconocida {k}"
@@ -91,8 +105,8 @@ for r in spec.L:
     if result == "PASS" and not r["auto"] and tg is None and r["evidence_level"] in ("SELF_ATTESTED", "EXTERNAL_PENDING"): result = "PARTIAL"
     reviewer = "verify_requirements.py (determinista, escrito por el implementador)"
     indep = "NO_INDEPENDIENTE (script del implementador); revision independiente previa: audit/AUDITOR_HMA07R.md (subagente, version anterior a las 7 correcciones); INDEPENDENT_HUMAN_OR_MODEL_REVIEW_PENDING (Monica)"
-    out.append({**{k: v for k, v in r.items() if k != "auto"}, "result": result, "checks_ejecutados": det, "implementation_commit": IMPL, "reviewer": reviewer, "review_independence": indep, "last_verified_at": now})
-json.dump({"generado": now, "baseline": BASE, "implementation_commit": IMPL, "head": git("rev-parse", "HEAD").strip(), "total": len(out), "requisitos": out}, open("audit/HMA07R_REQUIREMENTS.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    out.append({**{k: v for k, v in r.items() if k != "auto"}, "result": result, "checks_ejecutados": det, "implementation_commit": (IMPL2 if r["requirement_id"].startswith("H07R2") else IMPL), "reviewer": reviewer, "review_independence": indep, "last_verified_at": now})
+json.dump({"generado": now, "baseline": BASE, "implementation_commit": IMPL, "implementation_commit_hma07r2": IMPL2, "head": git("rev-parse", "HEAD").strip(), "total": len(out), "requisitos": out}, open("audit/HMA07R_REQUIREMENTS.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 F = ["requirement_id", "source_section", "requirement_summary", "requirement_type", "priority", "acceptance_criteria", "implementation_files", "evidence_files", "test_ids", "result", "evidence_level", "implementation_commit", "reviewer", "review_independence", "limitation", "corrective_action", "last_verified_at"]
 with open("audit/HMA07R_TRACEABILITY.csv", "w", encoding="utf-8", newline="") as f:
     w = csv.DictWriter(f, fieldnames=F, extrasaction="ignore"); w.writeheader(); [w.writerow(r) for r in out]

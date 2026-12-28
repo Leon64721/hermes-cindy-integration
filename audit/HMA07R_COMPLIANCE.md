@@ -1,19 +1,19 @@
 # HMA-07R — Cumplimiento de requisitos (matriz permanente)
-Generado 2026-12-27T17:15:05-0500 por `audit/verify_requirements.py`. Datos: `HMA07R_REQUIREMENTS.json`, `HMA07R_TRACEABILITY.csv`.
+Generado 2026-12-27T20:28:34-0500 por `audit/verify_requirements.py`. Datos: `HMA07R_REQUIREMENTS.json`, `HMA07R_TRACEABILITY.csv`.
 
 > **Independencia:** esta matriz la produjo un verificador **determinista escrito por el implementador**. **No es una revisión independiente.** Estado: `INDEPENDENT_HUMAN_OR_MODEL_REVIEW_PENDING`. Existe una revisión independiente previa (`AUDITOR_HMA07R.md`, subagente) hecha sobre la versión anterior a las 7 correcciones; la revisión externa de Mónica está pendiente.
 
 ## Resumen
 | Estado | Requisitos |
 |---|---|
-| PASS | 68 |
-| PARTIAL | 25 |
-| FAIL | 4 |
+| PASS | 114 |
+| PARTIAL | 30 |
+| FAIL | 0 |
 | BLOCKED | 2 |
 | NOT_TESTED | 0 |
 | NOT_APPLICABLE | 0 |
-| DEFERRED | 0 |
-| **Total (denominador completo, sin exclusiones)** | **99** |
+| DEFERRED | 2 |
+| **Total (denominador completo, sin exclusiones)** | **148** |
 
 Un `PASS` exige comprobación automática o prueba acorde; los requisitos de **conducta** (no ejecutar, no abrir, no ampliar permisos) se verifican por ausencia de artefactos cuando es posible y quedan **PARTIAL** (autoatestación) cuando no. Ningún requisito se ha excluido del denominador.
 
@@ -40,6 +40,23 @@ El mensaje original (recuperado íntegro; copia privada local no publicada, sha2
 | §17 Control de cambios | R15 | H07R-17-* |
 | §18 Entregable final | R16 | H07R-18-* |
 
+## HMA-07R2 (mensaje de 14 secciones, 2026-12-27): requisitos H07R2-NN-xxx, `source_section` = 100+NN
+| Sección | Contenido | Requisitos |
+|---|---|---|
+| §1 | autorización y límites | 3 |
+| §2 | F01/F02/F04 autorización estricta | 7 |
+| §3 | F03 exenciones/aislamiento | 5 |
+| §4 | F05 configuración | 3 |
+| §5 | F06/F07 proxy y ciclo de vida | 5 |
+| §6 | puertos y suite | 3 |
+| §7 | G01/G02 | 3 |
+| §8 | simulación integrada | 5 |
+| §9 | preparación HMA-08A | 3 |
+| §10 | V2 | 4 |
+| §11 | auditor | 3 |
+| §12 | publicación | 3 |
+| §13 | cierre | 2 |
+
 ## Requisitos no PASS (con limitación y acción)
 | ID | Resultado | Limitación | Acción |
 |---|---|---|---|
@@ -55,7 +72,6 @@ El mensaje original (recuperado íntegro; copia privada local no publicada, sha2
 | H07R-02-004 | PARTIAL | Analisis estatico por patrones; 7 archivos de referencia de un experimento cerrado no analizados; lectura integral manual solo de los archivos de seguridad (ver FILE_REVIEW_COVERAGE) |  |
 | H07R-03-001 | PARTIAL | 'importado' e 'inicializado' no observados en ejecucion (NOT_TESTED) |  |
 | H07R-03-004 | PARTIAL | Diseno; no ejecutado |  |
-| H07R-04-002 | FAIL | Hallazgo H07R-AUD-F02: la politica de etapa A acepta un informe con secciones vacias y un `expected` incompleto (fail-open) | Revision de codigo: exigir ids de comprobacion obligatorios y expected completo |
 | H07R-04-004 | PARTIAL | El 'aislamiento' es una comprobacion WARN del preflight; no hay prueba que la ate al contenido de la evidencia de aislamiento |  |
 | H07R-04-006 | PARTIAL | Sin prueba automatica de la salida de v1 |  |
 | H07R-06-001 | PARTIAL | Semantica leida del codigo de Hermes (inferida); 'un timeout de hijo no cancela al coordinador' no probado en ejecucion |  |
@@ -71,9 +87,13 @@ El mensaje original (recuperado íntegro; copia privada local no publicada, sha2
 | H07R-18-003 | BLOCKED | NETWORK_BLOCKED y USER_AUTHORIZATION_PENDING | Decision del titular |
 | H07R-06-004 | PARTIAL | Respuestas por lectura de codigo; no medidas en ejecucion |  |
 | H07R-17-004 | PARTIAL | Autorizacion llego despues; el push posterior depende de la confirmacion del modo automatico |  |
-| H07R-04-009 | FAIL | Hallazgo H07R-AUD-F01 (fail-open con checks vacios) | Revision de codigo autorizada: lista de ids obligatorios y rechazo de lista vacia |
-| H07R-04-010 | FAIL | Hallazgo H07R-AUD-F03: el sello cubre fase, checks, caducidad, nonce y frase; no la config ni el presupuesto; no hay registro de uso ni uso unico | Revision de codigo autorizada |
-| H07R-04-011 | FAIL | Hallazgo H07R-AUD-F04 (lectura de PREFLIGHT_v2_ultimo.json fijo sin comprobar el subproceso; mitigado por contexto + 300 s) | Revision de codigo autorizada |
+| H07R-04-010 | PARTIAL | Mitigado SOLO para el alcance HMA-08A/B. El redisenno general (ligadura de la exencion a config/modelo/presupuesto, uso unico, registro) queda DEFERRED por decision del titular (HMA-07R2 §3) | Fase posterior si se necesitan exenciones |
+| H07R2-01-003 | PARTIAL | Instalacion de dependencias: autoatestacion (solo biblioteca estandar + PyYAML ya instalado; ningun requirements nuevo) |  |
+| H07R2-03-005 | DEFERRED | DEFERRED por decision expresa del titular (HMA-07R2 §3, 2026-12-27) |  |
+| H07R2-05-005 | PARTIAL | Verificado por analisis estatico del lanzador; su ejecucion es RUNTIME_NOT_TESTED |  |
+| H07R2-07-002 | DEFERRED | DEFERRED a HMA-08B por decision del titular (HMA-07R2 §7) |  |
+| H07R2-09-002 | PARTIAL | Analisis estatico; el comportamiento en ejecucion es RUNTIME_NOT_TESTED |  |
+| H07R2-11-003 | PARTIAL | Conducta del implementador; revision externa pendiente (Monica) |  |
 
 ## Estados coexistentes (§18 del titular)
 | Estado | Valor |

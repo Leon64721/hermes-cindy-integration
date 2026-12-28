@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-27T17:15:20-05:00",
- "current_stage": "ETAPA_3",
- "current_task": "HMA-07R: auditoria posterior completada localmente; rama con commit de implementacion pendiente de push; 4 requisitos FAIL (fail-open F01-F04) a la espera de autorizacion de revision de codigo",
- "status": "AUDIT_PARTIAL",
+ "updated_at": "2026-12-27T20:29:15-05:00",
+ "current_stage": "HMA-07R2 cerrado (correcciones F01-F07, T01, D01); HMA-08A preparado y SIN ejecutar",
+ "current_task": "Esperar autorizacion del titular para HMA-08A en ventana V2 y revision externa de Monica del commit 809d02e",
+ "status": "READY_FOR_USER_AUTHORIZATION_HMA08A",
  "completed_stages": [
   "ETAPA_1",
   "ETAPA_2"
@@ -45,61 +45,46 @@
     "HMA-08A",
     "HMA-08B"
    ],
-   "causa": "NETWORK: sin aislamiento de red del SO, WARN sin exencion del titular; ademas el titular no autorizo ejecutar hma_real.py"
+   "causa": "ejecucion real NO autorizada: requiere frase expresa del titular y ventana V2 (red desconectada y atendida); hoy la puerta deniega por ruta por defecto activa (correcto)"
   },
   {
-   "id": "F01-F04",
-   "descripcion": "fail-open y ligadura de la exencion: requiere revision de codigo autorizada",
-   "ops": [
-    "HMA-08A",
-    "HMA-08B"
-   ]
+   "id": "RUNTIME",
+   "ops": [],
+   "causa": "RUNTIME_NOT_TESTED: hma_real.py extremo a extremo, tool calling real de qwen3.5:9b, plugins no importados, comportamiento de Hermes sin red"
   },
   {
-   "id": "G01",
-   "descripcion": "gen_caso.py (referencia HMA-08) sigue en main; generar caso nuevo antes de HMA-08B",
+   "id": "G01-08B",
    "ops": [
-    "HMA-08A",
     "HMA-08B"
-   ]
+   ],
+   "causa": "HMA-08B necesita un caso ciego NUEVO con referencia no publicada y congelada"
   }
  ],
  "pending_decisions": [
   {
    "id": "D1",
-   "decision": "aceptar (o no) el riesgo residual de red para HMA-08A (y por separado HMA-08B)",
+   "decision": "autorizar HMA-08A (4 inferencias, 420 s, sintetico) y fecha de la ventana V2 (~15 min sin Internet)",
    "ops": [
-    "HMA-08A",
-    "HMA-08B"
+    "HMA-08A"
    ]
   },
   {
    "id": "D2",
-   "decision": "destino de hermes_home_hma07 (391 MiB): conservar / evidencia + borrar"
+   "decision": "revision externa (Monica) del commit de codigo 809d02e y del documental posterior",
+   "ops": []
   },
   {
    "id": "D3",
-   "decision": "aprobar el siguiente push publico (rama review/hma07r-preflight-safety)"
+   "decision": "conservar o eliminar sandbox/hermes_home_hma07 (737 MiB) tras la auditoria",
+   "ops": []
   },
   {
    "id": "D4",
-   "decision": "HMA-09 requiere diseno y autorizacion independientes (generador independiente)",
-   "ops": [
-    "HMA-09"
-   ]
-  },
-  {
-   "id": "D5",
-   "decision": "PAPER-008-v2: confirmar alcance de revalidacion con costes OANDA",
-   "proyecto": "papers"
-  },
-  {
-   "id": "D6",
-   "decision": "hipotesis liquidacion del yen USDJPY: pre-registrar o no (no se ha hecho)",
-   "proyecto": "papers"
+   "decision": "redisenar (o no) el mecanismo general de exenciones (F03, DEFERRED)",
+   "ops": []
   }
  ],
- "next_authorized_action": "1) push de la rama review/hma07r-preflight-safety cuando el titular lo confirme; 2) commit documental y su push; 3) esperar revision de Monica y decision del titular sobre F01-F07/G01. NO ejecutar hma_real.py, HMA-08A/B/09 ni crear exenciones",
+ "next_authorized_action": "Solo trabajo local sin modelo. NO ejecutar hma_real.py, HMA-08A/B/09, generar exenciones ni cambiar la red.",
  "last_verified_checkpoint": "reports/06_CHECKPOINT_REANUDACION.md",
  "references": {
   "incidente": "multiagent_research/INCIDENTE_HMA07.md",
@@ -137,7 +122,8 @@
  },
  "projects": {
   "hermes": {
-   "estado": "ETAPA_3 en curso"
+   "estado": "HMA-07R2 cerrado; HMA-08A preparado, no ejecutado",
+   "arranque_cindy": "Start-Process \"C:\\Program Files\\Cindy\\Cindy.exe\" desde PowerShell estandar (causa raiz de la elevacion NO demostrada)"
   },
   "videos": {
    "completados": 10,
@@ -152,14 +138,32 @@
   }
  },
  "audit_state": {
-  "IMPLEMENTATION_COMPLETE": true,
-  "UNIT_TESTS_PASS": "97/97 re-ejecutadas",
-  "AUDIT_PARTIAL": true,
-  "AUDIT_PASS": false,
-  "RUNTIME_NOT_TESTED": true,
-  "NETWORK_BLOCKED": true,
-  "USER_AUTHORIZATION_PENDING": true,
-  "INDEPENDENT_HUMAN_OR_MODEL_REVIEW_PENDING": true,
-  "requisitos": "99: PASS 68, PARTIAL 25, FAIL 4, BLOCKED 2"
+  "rama": "review/hma07r-preflight-safety",
+  "main": "2c15d558ee1bd6641e41d8878c83de2de071a575",
+  "pr": "#1 borrador",
+  "commit_codigo_hma07r2": "809d02e996381bd3be2f60aad6b48994815fea7e",
+  "requisitos": {
+   "total": 148,
+   "PASS": 114,
+   "PARTIAL": 30,
+   "BLOCKED": 2,
+   "DEFERRED": 2,
+   "FAIL": 0
+  },
+  "pruebas_locales": "146/146 PASS (97 previas + 49 nuevas)",
+  "hallazgos": {
+   "F01": "CERRADO",
+   "F02": "CERRADO",
+   "F03": "MITIGADO (rediseno DEFERRED)",
+   "F04": "CERRADO",
+   "F05": "CERRADO",
+   "F06": "CERRADO",
+   "F07": "CERRADO",
+   "T01": "CERRADO",
+   "D01": "CERRADO",
+   "G01": "DECIDIDO",
+   "G02": "DECIDIDO"
+  },
+  "independencia": "NO_INDEPENDIENTE: verificador del implementador; revision externa pendiente (Monica)"
  }
 }
